@@ -1,0 +1,158 @@
+{
+ "A1": {
+  "escondidos": [
+   22,
+   24
+  ],
+  "pasta": [
+   236,
+   238
+  ],
+  "seg": 59,
+  "estouro": false,
+  "linhas": 55
+ },
+ "A2": {
+  "escondidos": [
+   19,
+   19
+  ],
+  "pasta": [
+   356,
+   356
+  ],
+  "seg": 53,
+  "estouro": false,
+  "linhas": 220
+ },
+ "A3": {
+  "escondidos": [
+   84,
+   86
+  ],
+  "pasta": [
+   84,
+   86
+  ],
+  "seg": 306,
+  "estouro": false,
+  "linhas": 218
+ },
+ "A4": {
+  "escondidos": [
+   10,
+   12
+  ],
+  "pasta": [
+   132,
+   134
+  ],
+  "seg": 63,
+  "estouro": false,
+  "linhas": 52
+ },
+ "A5": {
+  "escondidos": [
+   28,
+   28
+  ],
+  "pasta": [
+   62,
+   62
+  ],
+  "seg": 109,
+  "estouro": false,
+  "linhas": 169
+ },
+ "A6": {
+  "escondidos": [
+   49,
+   49
+  ],
+  "pasta": [
+   305,
+   305
+  ],
+  "seg": 71,
+  "estouro": false,
+  "linhas": 46
+ },
+ "B1": {
+  "escondidos": [
+   23,
+   27
+  ],
+  "pasta": [
+   78,
+   82
+  ],
+  "seg": 458,
+  "estouro": false,
+  "linhas": 59
+ },
+ "B2": {
+  "escondidos": [
+   3,
+   3
+  ],
+  "pasta": [
+   114,
+   114
+  ],
+  "seg": 155,
+  "estouro": false,
+  "linhas": 21
+ },
+ "B3": {
+  "escondidos": [
+   88,
+   92
+  ],
+  "pasta": [
+   4579,
+   4581
+  ],
+  "seg": 541,
+  "estouro": false,
+  "linhas": 143
+ },
+ "B4": {
+  "escondidos": [
+   24,
+   24
+  ],
+  "pasta": [
+   88,
+   88
+  ],
+  "seg": 165,
+  "estouro": false,
+  "linhas": 12
+ },
+ "B5": {
+  "escondidos": [
+   62,
+   63
+  ],
+  "pasta": [
+   318,
+   319
+  ],
+  "seg": 200,
+  "estouro": false,
+  "linhas": 104
+ },
+ "B6": {
+  "escondidos": [
+   47,
+   47
+  ],
+  "pasta": [
+   293,
+   293
+  ],
+  "seg": 244,
+  "estouro": false,
+  "linhas": 53
+ }
+}

@@ -1,0 +1,36 @@
+# pclab-bancada
+
+Bancada de modelos de linguagem locais numa estação doméstica brasileira: **duas RTX 5060 Ti 16 GB** (Blackwell, sm_120, PCIe x8/x8), Ryzen 7 9800X3D, ~60 GB de RAM DDR5, NVMe 990 PRO, monitor na GPU integrada. Tudo roda offline.
+
+O objetivo é escolher, por medida e não por tabela de fabricante, qual modelo local é confiável para programar em produtos reais (Next.js/TypeScript).
+
+## A régua
+
+- **P4**: 12 bugs reais, tirados do histórico de dois repositórios privados (A e B, 6 bugs cada), com **testes escondidos** que o modelo não vê. O agente (o [pi](https://pi.dev)) recebe o relato do bug, lê o código, corrige e pode rodar testes. Nota = testes escondidos que passam. Também contamos os testes da pasta (para pegar quem quebra o vizinho), o tempo e as linhas mudadas.
+- **15 minutos por bug** (900 s). Estourou, conta o que ficou.
+- **P4 curta** (uma hora): os bugs A1, A3, A4 e B6, que mais separam os modelos. Máximo 169.
+- **Régua de recursos**: VRAM, RAM, CPU e leitura do SSD no máximo **75% pelo pico** (exceções anotadas: até 80–85% em alguns MoE). Cada rodada tem um vigia (`scripts/vigia.sh`) que derruba o modelo se uma placa passar de 83 °C, se as duas somarem mais de 350 W por 6 s, ou se aparecer erro Xid do driver.
+- Um modelo nas placas por vez.
+
+## O que está aqui
+
+| | |
+|---|---|
+| `RANKING.md` | a tabela, gerada a partir dos resultados |
+| `resultados/*.json` | nota por bug (código A1–B6), testes da pasta, segundos, estouro e linhas mudadas |
+| `scripts/rodar.py` | o executor da P4 (precisa dos repositórios e dos testes, que não são públicos) |
+| `scripts/vigia.sh` | vigia de temperatura, consumo e Xid |
+| `scripts/vel.py` | teste de velocidade (código, texto, JSON e um prompt de 44 mil tokens) |
+| `scripts/montar.py` | gera `resultados/` e `RANKING.md` |
+
+## O que NÃO está aqui, de propósito
+
+Os relatos dos bugs, os testes escondidos, os diffs e os logs. Eles vêm de código de clientes e contêm segredos de teste. A ligação entre os códigos A1–B6 e os commits reais fica fora do repositório.
+
+## Leituras até agora (novembro de 2026)
+
+- **Signal 2** (ajuste do Qwen3.8-Flash-Next) é o melhor custo-benefício para código: nota máxima no menor tempo.
+- **Hy4-Flash** resolve mais bugs por inteiro, mas é ~3× mais lento.
+- A **LoRA do pi** no Qwen3.8-27B, sem pensar, perdeu 5 pontos para o mesmo peso pensando: no nosso código, a economia de tokens custou acerto.
+- **Quantização de 4 bits** do Flash, com um terço dos experts vindo do SSD, foi 3× mais lenta e não ganhou da de 3 bits.
+- Benchmarks de fabricante (SWE-bench, Terminal Bench) não previram a ordem do nosso ranking.
