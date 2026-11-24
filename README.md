@@ -1,4 +1,4 @@
-<p align="center"><span style="font-size:96px">ж</span></p>
+<h1 align="center">ж</h1>
 
 # drujba
 
