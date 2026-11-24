@@ -18,6 +18,7 @@ O objetivo é escolher, por medida e não por tabela de fabricante, qual modelo 
 - **P4 curta** (uma hora): os bugs A1, A3, A4 e B6, que mais separam os modelos. Máximo 169.
 - **Régua de recursos**: VRAM, RAM, CPU e leitura do SSD no máximo **75% pelo pico** (exceções anotadas: até 80–85% em alguns MoE). Cada rodada tem um vigia (`scripts/vigia.sh`) que derruba o modelo se uma placa passar de 83 °C, se as duas somarem mais de 350 W por 6 s, ou se aparecer erro Xid do driver.
 - Um modelo nas placas por vez.
+- Perfil de energia do sistema: **Performance** desde 24/11/2026 16:58 (as rodadas anteriores foram em Balanced; os modelos que dependem de CPU serão refeitos).
 
 ## O que está aqui
 
