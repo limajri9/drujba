@@ -13,12 +13,13 @@
 
 | Arena | Para quem | Prova | Peso |
 |---|---|---|---|
-| **Estúdio** | pequeno estúdio de software | **P4**: 12 bugs reais de dois produtos Next.js/TypeScript, testes escondidos | 35% |
+| **Estúdio** | pequeno estúdio de software | **P4**: 12 bugs reais de dois produtos Next.js/TypeScript, testes escondidos | 30% |
 | **Atendimento especializado** | sindicatos e associações | **A3G**: 142 perguntas de associado (régua interna de atendimento): acertar o fato, escalar quando deve, não inventar, não expor detalhe técnico | 25% |
-| **Raciocínio em português** | todos | **P2**: 20 problemas em PT-BR (contas, lógica, regimento) | 15% |
+| **Raciocínio em português** | todos | **P2**: 20 problemas em PT-BR (contas, lógica, regimento) | 10% |
 | **Agente com ferramentas** | todos | **P3**: tarefas em PT-BR pelo Hermes, nota contra a fonte | 15% |
 | **Balcão** (nova) | microempresário e vendas | **PV**: 10 tarefas de negócio: proposta comercial, resposta a cliente insatisfeito, cobrança educada, preço com margem (a conta é conferida por programa), resumo de planilha, post de divulgação | 10% |
-| Exibição | — | **Pagoda**: um jogo inteiro numa resposta (não pontua) | — |
+| **Criação** (nova) | estúdio criativo, vitrine, marketing visual | **Ryū**: numa cena voxel pronta (pagode de 5 andares, 21.679 voxels, Three.js), pôr um dragão ryū voando em volta do pagode sem tocar em nada do mundo. Correção por programa: mundo estático idêntico byte a byte, só cores da paleta, teto de 32 mil voxels, abre sem erro no navegador sem tela, dragão inteiro no quadro e em movimento, sem colidir com nuvens. A beleza é nota à parte, dada pelo júri humano | 10% |
+| Exibição | — | **Pagoda Defense**: um jogo inteiro numa resposta (não pontua) | — |
 
 ## Como a nota é contada
 
@@ -38,9 +39,12 @@
 - **Públicas:** as notas, as penalidades, o consumo e a configuração de cada motor.
 - **Privados:** os bugs, as perguntas do A3G e os textos de associados. A régua não pode virar treino de ninguém, e o conteúdo é de cliente.
 - **A PV (Balcão)** pode ser 100% pública, porque será escrita do zero, com empresas fictícias.
+- **A cena do Ryū** fica privada (a origem do arquivo não está documentada); publicamos as notas, as checagens e as imagens dos resultados.
+- Referência do Ryū: o Flash IQ3_S fez em 12/10/2026, com 1.233 voxels (22.912 no total), 0 erros e o mundo intacto.
 
 ## Decisões em aberto
 
 1. Arenas e pesos acima.
 2. Escrever a PV (Balcão): 10 tarefas, rubrica e checagem automática das contas.
-3. Nome da competição e quando o repositório vira público.
+3. Transformar o Ryū em prova com tempo-limite (proposta: 45 min) e o verificador genérico.
+4. Nome da competição e quando o repositório vira público.
