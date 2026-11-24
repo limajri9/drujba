@@ -14,3 +14,11 @@ Prova: numa cena voxel pronta (WebGL2 puro, pagode de 5 andares, 21.679 voxels),
 | teto de 32.000 voxels no contador | 5 |
 
 Calibração (24/11/2026): original contra ele mesmo = 0 pixels de diferença, nota 55 (sem dragão); o dragão feito pelo Qwen3.8-Flash-Next IQ3_S em 12/10/2026 (1.233 voxels) = 100. A beleza é nota à parte, do júri humano.
+
+## Resultados (24/11/2026)
+| Modelo | Nota | Tempo | Dragão |
+|---|---|---|---|
+| Qwen3.8-27B UD-Q5_K_S + LoRA think-pi (pensando) | **100** | 526 s | 782 voxels, verde, ao lado do pagode |
+| Maxwell-V1-Flash (tentativa 1, limite 16k) | 55 | 490 s | nenhum (resposta cortada no limite, arquivo intacto) |
+| Maxwell-V1-Flash (tentativa 2, limite 32k) | 55 | 1.572 s | nenhum (idem) |
+| Referência: Qwen3.8-Flash-Next IQ3_S (12/10) | 100 | — | 1.233 voxels, vermelho, serpenteante |
