@@ -1,4 +1,4 @@
-# Competição de IA local — proposta (rascunho, 24/11/2026)
+# ж drujba — competição de IA local (aprovada em 24/11/2026)
 
 **Propósito:** IA local para quem não tem datacenter: pequenos estúdios de tecnologia, microempresários, vendas e suporte em sistemas especializados de **sindicatos e associações**. A pergunta da competição não é "quem gera mais tokens por segundo". É **"quem entrega trabalho certo, numa máquina que um pequeno negócio consegue ter"**.
 
@@ -42,9 +42,7 @@
 - **A cena do Ryū** fica privada (a origem do arquivo não está documentada); publicamos as notas, as checagens e as imagens dos resultados.
 - Referência do Ryū: o Flash IQ3_S fez em 12/10/2026, com 1.233 voxels (22.912 no total), 0 erros e o mundo intacto.
 
-## Decisões em aberto
+## Decisões
 
-1. Arenas e pesos acima.
-2. Escrever a PV (Balcão): 10 tarefas, rubrica e checagem automática das contas.
-3. Transformar o Ryū em prova com tempo-limite (proposta: 45 min) e o verificador genérico.
-4. Nome da competição e quando o repositório vira público.
+- Aprovados em 24/11/2026: arenas, pesos, a PV (Balcão) e o Ryū. Nome: **drujba (ж)**.
+- Em aberto: quando o repositório vira público.

@@ -1,4 +1,11 @@
-# pclab-bancada
+<p align="center"><span style="font-size:96px">ж</span></p>
+
+# drujba
+
+> **«Дружба дружбой, а табачок врозь»** — *drujba drujboi, a tabatchok vroz*: "amizade é amizade, mas o tabaco é separado". O nosso "amigos, amigos, negócios à parte".
+>
+> Aqui os modelos são amigos de todo mundo, mas a nota é separada: cada um mostra o que entrega.
+
 
 Bancada de modelos de linguagem locais numa estação doméstica brasileira: **duas RTX 5060 Ti 16 GB** (Blackwell, sm_120, PCIe x8/x8), Ryzen 7 9800X3D, ~60 GB de RAM DDR5, NVMe 990 PRO, monitor na GPU integrada. Tudo roda offline.
 
