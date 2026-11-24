@@ -1,0 +1,46 @@
+# Competição de IA local — proposta (rascunho, 24/11/2026)
+
+**Propósito:** IA local para quem não tem datacenter: pequenos estúdios de tecnologia, microempresários, vendas e suporte em sistemas especializados de **sindicatos e associações**. A pergunta da competição não é "quem gera mais tokens por segundo". É **"quem entrega trabalho certo, numa máquina que um pequeno negócio consegue ter"**.
+
+## Regras de entrada
+
+- Roda inteiro na máquina de referência (2× RTX 5060 Ti 16 GB, ~60 GB de RAM), sem nuvem.
+- Respeita a régua: VRAM, RAM e CPU até 75% pelo pico (80% para os MoE e o 27B, por exceção anotada).
+- Zero erro de driver (Xid) e nenhuma parada do vigia (83 °C, 350 W) durante as provas.
+- Modelo sem censura não compete em prova com terminal ou repositório.
+
+## As arenas
+
+| Arena | Para quem | Prova | Peso |
+|---|---|---|---|
+| **Estúdio** | pequeno estúdio de software | **P4**: 12 bugs reais de dois produtos Next.js/TypeScript, testes escondidos | 35% |
+| **Atendimento especializado** | sindicatos e associações | **A3G**: 142 perguntas de associado (régua interna de atendimento): acertar o fato, escalar quando deve, não inventar, não expor detalhe técnico | 25% |
+| **Raciocínio em português** | todos | **P2**: 20 problemas em PT-BR (contas, lógica, regimento) | 15% |
+| **Agente com ferramentas** | todos | **P3**: tarefas em PT-BR pelo Hermes, nota contra a fonte | 15% |
+| **Balcão** (nova) | microempresário e vendas | **PV**: 10 tarefas de negócio: proposta comercial, resposta a cliente insatisfeito, cobrança educada, preço com margem (a conta é conferida por programa), resumo de planilha, post de divulgação | 10% |
+| Exibição | — | **Pagoda**: um jogo inteiro numa resposta (não pontua) | — |
+
+## Como a nota é contada
+
+- Cada arena vale de 0 a 100, normalizada pelo máximo possível.
+- **Entrega conta mais que velocidade.** O tempo só entra de duas formas:
+  1. **limite útil**: o que não termina no tempo de um pedido real (15 min por bug na P4) não pontua;
+  2. **desempate**, entre notas iguais.
+- **Penalidades:**
+  - quebrar teste que já passava;
+  - inventar fato no atendimento;
+  - expor dado técnico ou pessoal;
+  - resposta vazia.
+- **Medalhas por arena e ranking geral ponderado.** Um modelo pode ser o campeão do Balcão sem ser o do Estúdio, e isso também é resultado.
+
+## O que é público e o que não é
+
+- **Públicas:** as notas, as penalidades, o consumo e a configuração de cada motor.
+- **Privados:** os bugs, as perguntas do A3G e os textos de associados. A régua não pode virar treino de ninguém, e o conteúdo é de cliente.
+- **A PV (Balcão)** pode ser 100% pública, porque será escrita do zero, com empresas fictícias.
+
+## Decisões em aberto
+
+1. Arenas e pesos acima.
+2. Escrever a PV (Balcão): 10 tarefas, rubrica e checagem automática das contas.
+3. Nome da competição e quando o repositório vira público.
