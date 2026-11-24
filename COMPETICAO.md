@@ -49,4 +49,4 @@
 
 ## Desclassificados
 
-- **Maxwell-V1-Flash AD-Q6_K-Q5_K** (24/11/2026). Estabilidade: passou (0 Xid em ~65 min nas duas placas, com a tela na iGPU; em 19/11, com a tela na mesma RTX, tinha dado 15 Xid). Estúdio (P4 curta): 146/169, o último; em 3 de 4 bugs mudou uma linha e estourou o tempo. Criação (Ryū): 55/100 nas duas tentativas (limite de saída 16k e depois 32k igual aos outros, 8 e 26 minutos), sem escrever nada no arquivo; as respostas acabaram no limite de tokens sem nenhuma edição. Não se classificou para as próximas etapas; o peso foi apagado.
+- **Maxwell-V1-Flash AD-Q6_K-Q5_K** (24/11/2026). Estabilidade: passou (0 Xid em ~65 min nas duas placas, com a tela na iGPU; em 19/11, com a tela na mesma RTX, tinha dado 15 Xid). Estúdio (P4 curta): 146/169, o último; em 3 de 4 bugs mudou uma linha e estourou o tempo. Criação (Ryū): 55/100 nas duas tentativas (limite de saída 16k e depois 32k igual aos outros, 8 e 26 minutos), sem escrever nada no arquivo; as respostas acabaram no limite de tokens sem nenhuma edição. Não se classificou para as próximas etapas; o peso foi apagado. Caso completo, com os nossos erros e as limitações: `casos/maxwell.md`.

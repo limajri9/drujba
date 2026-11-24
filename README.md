@@ -34,6 +34,7 @@ O objetivo é escolher, por medida e não por tabela de fabricante, qual modelo 
 | `scripts/montar.py` | gera `resultados/` e `RANKING.md` |
 | `balcao/` | arena Balcão: 10 tarefas de negócio (empresas fictícias) e o corretor automático |
 | `ryu/` | arena Criação: enunciado e verificador do dragão (a cena é privada) |
+| `casos/` | casos de uso: o 27B guardião de 3 para 5 bits; o Maxwell, estável e desclassificado |
 
 ## O que NÃO está aqui, de propósito
 
