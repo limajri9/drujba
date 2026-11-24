@@ -1,0 +1,16 @@
+# Ryū — arena Criação
+
+Prova: numa cena voxel pronta (WebGL2 puro, pagode de 5 andares, 21.679 voxels), o agente acrescenta um dragão ryū voando em volta do pagode, em até 45 minutos. Enunciado em `enunciado.md`. A cena original não é publicada (origem não documentada).
+
+`verificar.mjs` dá a nota por programa, comparando o candidato com o original no mesmo instante simulado (1/60 s por quadro, acaso com semente fixa, UI escondida):
+| Item | Pontos |
+|---|---|
+| abre sem erro no console | 20 |
+| mundo estático (`buildWorld`) idêntico | 20 |
+| dragão visível (≥ 1.500 pixels de diferença nos dois instantes) | 20 |
+| em movimento (as duas máscaras mudam ≥ 20%) | 15 |
+| inteiro no quadro (1280×800) | 10 |
+| nenhuma cor fora da paleta no arquivo | 10 |
+| teto de 32.000 voxels no contador | 5 |
+
+Calibração (24/11/2026): original contra ele mesmo = 0 pixels de diferença, nota 55 (sem dragão); o dragão feito pelo Qwen3.8-Flash-Next IQ3_S em 12/10/2026 (1.233 voxels) = 100. A beleza é nota à parte, do júri humano.

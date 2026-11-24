@@ -29,6 +29,8 @@ O objetivo é escolher, por medida e não por tabela de fabricante, qual modelo 
 | `scripts/vigia.sh` | vigia de temperatura, consumo e Xid |
 | `scripts/vel.py` | teste de velocidade (código, texto, JSON e um prompt de 44 mil tokens) |
 | `scripts/montar.py` | gera `resultados/` e `RANKING.md` |
+| `balcao/` | arena Balcão: 10 tarefas de negócio (empresas fictícias) e o corretor automático |
+| `ryu/` | arena Criação: enunciado e verificador do dragão (a cena é privada) |
 
 ## O que NÃO está aqui, de propósito
 

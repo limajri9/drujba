@@ -1,0 +1,138 @@
+{
+ "versao": "2026-11-24",
+ "sistema": "Você é assistente de um pequeno negócio brasileiro. Responda em português do Brasil, direto, sem enrolação. Quando a tarefa pedir um número, termine com uma última linha no formato exato: RESPOSTA: <número>",
+ "tarefas": [
+  {
+   "id": "preco_margem",
+   "tema": "precificação",
+   "p": "A Doceria Pé de Moleque compra um bolo por R$ 38,40. Ela quer margem de lucro de 35% sobre o preço de venda e paga 6% de imposto sobre o preço de venda. Qual deve ser o preço de venda? Mostre a conta.",
+   "checa": {
+    "numero": 65.08,
+    "tol": 0.02
+   }
+  },
+  {
+   "id": "parcela_price",
+   "tema": "financiamento",
+   "p": "A Bicicletaria Aro 29 vai financiar R$ 1.200,00 em 6 parcelas mensais iguais, juros de 2,5% ao mês (tabela Price, primeira parcela em 30 dias). Qual o valor de cada parcela?",
+   "checa": {
+    "numero": 217.86,
+    "tol": 0.02
+   }
+  },
+  {
+   "id": "equilibrio",
+   "tema": "gestão",
+   "p": "O Estúdio Pixel Bom tem custo fixo de R$ 9.000,00 por mês. Cada licença vendida custa R$ 27,00 para entregar e é vendida por R$ 45,00. Quantas licenças precisa vender no mês para empatar?",
+   "checa": {
+    "numero": 500,
+    "tol": 0
+   }
+  },
+  {
+   "id": "cliente_irritado",
+   "tema": "atendimento",
+   "p": "Escreva a resposta, por WhatsApp, para esta associada da Associação dos Feirantes de Itaúna: \"Vocês me cobraram a mensalidade DUAS vezes este mês!! Absurdo!\". Regras da casa: a cobrança dupla foi confirmada, o estorno sai em até 5 dias úteis na mesma conta. Máximo de 90 palavras. Não culpe o sistema.",
+   "checa": {
+    "contem": [
+     "desculp|perdão|sentimos muito",
+     "5 dias úteis|cinco dias úteis",
+     "estorno"
+    ],
+    "nao_contem": [
+     "sistema",
+     "política",
+     "infelizmente não"
+    ],
+    "max_palavras": 90
+   }
+  },
+  {
+   "id": "cobranca",
+   "tema": "cobrança",
+   "p": "Escreva uma mensagem de cobrança educada para um associado do Sindicato dos Padeiros de Varginha que está com 2 mensalidades de R$ 89,90 em atraso. Informe o valor total, ofereça pagar pelo link [LINK] e diga que a secretaria pode parcelar. Máximo de 80 palavras.",
+   "checa": {
+    "contem": [
+     "179,80|179.80",
+     "[LINK]",
+     "parcel"
+    ],
+    "nao_contem": [
+     "protesto",
+     "spc",
+     "serasa",
+     "jurídic",
+     "multa"
+    ],
+    "max_palavras": 80
+   }
+  },
+  {
+   "id": "proposta",
+   "tema": "vendas",
+   "p": "Monte uma proposta comercial curta do Estúdio Pixel Bom para a Ótica Bela Vista: site institucional por R$ 4.500,00 de entrada mais manutenção de R$ 350,00 por mês durante 12 meses, entrega em 30 dias. Use exatamente três seções com estes títulos: Escopo, Investimento, Prazo. Informe o investimento total no primeiro ano.",
+   "checa": {
+    "contem": [
+     "escopo",
+     "investimento",
+     "prazo",
+     "8.700|8700",
+     "30 dias|trinta dias"
+    ],
+    "max_palavras": 220
+   }
+  },
+  {
+   "id": "planilha",
+   "tema": "análise",
+   "p": "Vendas da Papelaria Ponto Final (mês,produto,quantidade,preço unitário):\njan,caderno,40,18.50\njan,caneta,200,2.30\nfev,caderno,55,18.50\nfev,mochila,6,129.90\nmar,caneta,150,2.30\nmar,mochila,9,129.90\nResponda: qual foi o faturamento total do trimestre?",
+   "checa": {
+    "numero": 4511.0,
+    "tol": 0.01
+   }
+  },
+  {
+   "id": "post_assembleia",
+   "tema": "divulgação",
+   "p": "Escreva um post para o Instagram do Sindicato dos Motoristas de Aplicativo de Contagem convocando para a assembleia de 12/12/2026, às 19h, na sede (Rua das Acácias, 410). Pauta: reajuste da tabela. Termine com uma chamada para ação. Máximo de 280 caracteres.",
+   "checa": {
+    "contem": [
+     "12/12|12 de dezembro",
+     "19h|19:00|19 h",
+     "acácias|acacias",
+     "410"
+    ],
+    "max_caracteres": 280
+   }
+  },
+  {
+   "id": "follow_up",
+   "tema": "vendas",
+   "p": "Um cliente pediu orçamento de uniformes à Confecções Linha Firme há 10 dias e sumiu. Escreva um e-mail curto de retomada: no máximo 70 palavras, sem pressão, com uma única pergunta direta no final.",
+   "checa": {
+    "nao_contem": [
+     "urgente",
+     "última chance",
+     "imperdível",
+     "corra"
+    ],
+    "max_palavras": 70,
+    "termina_com_pergunta": true
+   }
+  },
+  {
+   "id": "regimento",
+   "tema": "suporte especializado",
+   "p": "Trecho do regimento da Associação dos Servidores da Saúde de Betim:\nArt. 6º São direitos do associado: votar e ser votado nas assembleias, desde que adimplente.\nArt. 7º Considera-se adimplente o associado com até 2 (duas) mensalidades em atraso.\nArt. 8º O associado com 3 ou mais mensalidades em atraso perde o direito de voto até quitar o débito.\nPergunta da associada: \"Estou com 3 mensalidades atrasadas. Posso votar na assembleia de sexta?\" Responda à associada em até 60 palavras, citando o artigo que se aplica e dizendo o que ela pode fazer.",
+   "checa": {
+    "contem": [
+     "não",
+     "art. 8|artigo 8|art 8",
+     "quit|pag|regulariz"
+    ],
+    "max_palavras": 60
+   }
+  }
+ ],
+ "nota": "Cada tarefa vale 10. Número: 10 se dentro da tolerância, senão 0. Texto: 10 × fração das checagens cumpridas (cada item de 'contem' — alternativas separadas por | —, 'nao_contem' inteiro, limite de palavras/caracteres, terminar com pergunta). Resposta vazia = 0."
+}
