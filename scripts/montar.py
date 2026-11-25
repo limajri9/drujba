@@ -16,18 +16,25 @@ AQUI = Path(__file__).resolve().parent.parent
 CURTA = ["A1", "A3", "A4", "B6"]  # os 4 bugs da P4 de uma hora
 
 # rótulo na bancada -> descrição pública. Só rodadas com 900 s por bug (a régua do ranking).
-MODELOS = {
-    "hy4-60": ("Hy4-Flash Maya-S", "Project Maya v1.1.76", "duas, VRAM 85%", "high"),
-    "flash-60": ("Qwen3.8-Flash-Next IQ3_S (ISTA GSQ-RCO)", "Strata 0.2.13.1 (uma placa)", "uma", "medium"),
-    "signal2-60": ("Signal 2 Flash Next Gyro-S", "Strata 0.2.13.1", "uma (20/11)", "medium"),
-    "27b-60": ("Qwen3.8-27B UD-Q4_K_M, sem LoRA", "llama.cpp 1.0 + MTP", "duas", "medium"),
-    "27bpi-60": ("Qwen3.8-27B UD-Q4_K_M + LoRA pi", "llama.cpp 1.0 + MTP", "duas", "off"),
-    "ink-60": ("Inkling 2 Mini SQ-20", "Strata 0.2.21", "duas", "medium"),
-    "ud-60": ("Qwen3.8-Flash-Next UD-Q4_K_XL", "Strata 0.2.21 + SSD", "duas, 80%", "medium"),
-    "k2c-60": ("K2 Horizon (k2-mova), experts na CPU", "llama.cpp b12017", "duas", "medium→high"),
-    "minic-60": ("MiniCPM-V 4.7 Q6 (KV int8, 96K)", "Strata 0.2.13.1 + patch KV int8", "uma", "medium"),
-    "hemc-60": ("Hemmingway-1 IQ3_XS", "llama.cpp 0.9", "duas", "medium"),
-    "maxc-60": ("Maxwell-V1-Flash AD-Q6_K-Q5_K", "llama.cpp 1.0 + porte maxwell-moe", "duas", "medium"),
+MODELOS = {   # rótulo(s) na bancada -> (nome, motor, placas, pensar, agente). Vários rótulos = rodadas da mesma configuração.
+    ("gmpi", "gmpi2"): ("GUARDIÃO: Qwen3.8-27B UD-Q5_K_S, sem LoRA", "llama.cpp 1.0 + MTP", "duas, 80%", "medium", "pi"),
+    ("tpq5", "tpq5r2"): ("Qwen3.8-27B UD-Q5_K_S + LoRA think-pi", "llama.cpp 1.0 + MTP", "duas, 80%", "medium", "pi"),
+    ("herher", "herher2"): ("Qwen3.8-27B UD-Q5_K_S + LoRA hermes", "llama.cpp 1.0 + MTP", "duas, 80%", "desligado", "Hermes"),
+    ("signal2",): ("Signal 2 Flash Next Gyro-S", "Strata 0.2.13.1", "uma (20/11)", "medium", "pi"),
+    ("flash",): ("Qwen3.8-Flash-Next IQ3_S (ISTA GSQ-RCO)", "Strata 0.2.13.1", "uma", "medium", "pi"),
+    ("hy4",): ("Hy4-Flash Maya-S", "Project Maya v1.1.76", "duas, 85%", "high", "pi"),
+    ("27b",): ("Qwen3.8-27B UD-Q4_K_M, sem LoRA", "llama.cpp 1.0 + MTP", "duas", "medium", "pi"),
+    ("27bpi",): ("Qwen3.8-27B UD-Q4_K_M + LoRA pi-adapted", "llama.cpp 1.0 + MTP", "duas", "desligado", "pi"),
+    ("gmher",): ("Qwen3.8-27B UD-Q5_K_S, sem LoRA", "llama.cpp 1.0 + MTP", "duas, 80%", "medium", "Hermes"),
+    ("glpi",): ("Qwen3.8-27B UD-Q5_K_S, sem LoRA (TRAVOU: laço, nenhuma edição)", "llama.cpp 1.0 + MTP", "duas, 80%", "low", "pi"),
+    ("glher",): ("Qwen3.8-27B UD-Q5_K_S, sem LoRA (TRAVOU: laço, nenhuma edição)", "llama.cpp 1.0 + MTP", "duas, 80%", "low", "Hermes"),
+    ("tpq4",): ("Qwen3.8-27B UD-Q4_K_M + LoRA think-pi", "llama.cpp 1.0 + MTP", "duas", "medium", "pi"),
+    ("ink",): ("Inkling 2 Mini SQ-20", "Strata 0.2.21", "duas", "medium", "pi"),
+    ("ud",): ("Qwen3.8-Flash-Next UD-Q4_K_XL", "Strata 0.2.21 + SSD", "duas, 80%", "medium", "pi"),
+    ("k2c",): ("K2 Horizon (k2-mova), experts na CPU", "llama.cpp b12017", "duas", "medium→high", "pi"),
+    ("minic",): ("MiniCPM-V 4.7 Q6 (KV int8, 96K)", "Strata 0.2.13.1 + patch KV int8", "uma", "medium", "pi"),
+    ("hemc",): ("Hemmingway-1 IQ3_XS", "llama.cpp 0.9", "duas", "medium", "pi"),
+    ("maxc",): ("Maxwell-V1-Flash AD-Q6_K-Q5_K (DESCLASSIFICADO)", "llama.cpp 1.0 + porte maxwell-moe", "duas", "medium", "pi"),
 }
 
 
@@ -45,27 +52,33 @@ def carregar(rot):
 def main():
     (AQUI / "resultados").mkdir(exist_ok=True)
     linhas = []
-    for rot, (nome, motor, placas, pensar) in MODELOS.items():
-        d = carregar(rot)
-        if not d:
+    for rots, (nome, motor, placas, pensar, agente) in MODELOS.items():
+        rodadas = []
+        for r in rots:
+            d = carregar(r + "-60")
+            if not d:
+                continue
+            (AQUI / "resultados" / f"{r}-60.json").write_text(json.dumps(dict(sorted(d.items())), indent=1) + "\n")
+            rodadas.append(d)
+        if not rodadas:
             continue
-        (AQUI / "resultados" / f"{rot}.json").write_text(json.dumps(dict(sorted(d.items())), indent=1) + "\n")
-        c = [d[b] for b in CURTA if b in d]
-        curta = sum(x["escondidos"][0] for x in c) if len(c) == 4 else None
-        seg_c = sum(x["seg"] for x in c) if len(c) == 4 else None
-        inteira = sum(x["escondidos"][0] for x in d.values()) if len(d) == 12 else None
-        inteiros = sum(x["escondidos"][0] == x["escondidos"][1] for x in d.values()) if len(d) == 12 else None
-        linhas.append((curta or 0, nome, motor, placas, pensar, curta, seg_c, inteira, inteiros,
-                       sum(x["estouro"] for x in d.values())))
+        def curta(d):
+            c = [d[b] for b in CURTA if b in d]
+            return sum(x["escondidos"][0] for x in c) if len(c) == 4 else None
+        inteiras = [sum(x["escondidos"][0] for x in d.values()) for d in rodadas if len(d) == 12]
+        inteiros = [sum(x["escondidos"][0] == x["escondidos"][1] for x in d.values()) for d in rodadas if len(d) == 12]
+        minutos = [round(sum(x["seg"] for x in d.values()) / 60) for d in rodadas if len(d) == 12]
+        c = curta(rodadas[0])
+        media = round(sum(inteiras) / len(inteiras), 1) if inteiras else None
+        linhas.append((media if media is not None else (c or 0) * 474 / 169, nome, motor, placas, pensar, agente, c, inteiras, media, inteiros, minutos))
     linhas.sort(key=lambda x: -x[0])
     out = ["# Ranking — P4 (bugs reais, testes escondidos, 15 min por bug)", "",
-           "Gerado por `scripts/montar.py`. Máximo: 169 nos 4 bugs da P4 curta (A1, A3, A4, B6); 474 nos 12.", "",
-           "| # | Modelo | Motor | Placas | Pensar | P4 curta /169 | tempo | P4 inteira /474 | bugs inteiros | estouros |",
-           "|---|---|---|---|---|---|---|---|---|---|"]
-    for i, (_, nome, motor, placas, pensar, curta, seg, inteira, inteiros, est) in enumerate(linhas, 1):
-        out.append(f"| {i} | {nome} | {motor} | {placas} | {pensar} | {curta if curta is not None else '—'} | "
-                   f"{round(seg / 60) if seg else '—'} min | {inteira if inteira is not None else '—'} | "
-                   f"{inteiros if inteiros is not None else '—'} | {est} |")
+           "Gerado por `scripts/montar.py`. P4 inteira: 12 bugs, máximo 474. P4 curta: A1, A3, A4, B6, máximo 169. Quem tem duas rodadas mostra as duas e a média.", "",
+           "| # | Modelo | Motor | Placas | Pensar | Agente | P4 inteira (rodadas) | Média | Bugs inteiros | Minutos | P4 curta |",
+           "|---|---|---|---|---|---|---|---|---|---|---|"]
+    for i, (_, nome, motor, placas, pensar, agente, c, inteiras, media, inteiros, minutos) in enumerate(linhas, 1):
+        out.append(f"| {i} | {nome} | {motor} | {placas} | {pensar} | {agente} | {' / '.join(map(str, inteiras)) or '—'} | "
+                   f"{media if media is not None else '—'} | {' / '.join(map(str, inteiros)) or '—'} | {' / '.join(map(str, minutos)) or '—'} | {c if c is not None else '—'} |")
     (AQUI / "RANKING.md").write_text("\n".join(out) + "\n")
     print("\n".join(out))
 

@@ -14,14 +14,28 @@
 
 Referências na mesma régua: Signal 2 Flash 459 (40 min), Qwen3.8-Flash-Next IQ3_S 459 (70 min), Hy4-Flash 455 (120 min).
 
-## Decisão (24/11/2026)
+## A disputa do posto (noite de 24 para 25/11/2026)
 
-O **UD-Q5_K_S** virou o peso oficial do 27B, em **duas versões**, cada uma com o adaptador treinado para o seu agente:
+Todos no mesmo peso **UD-Q5_K_S**, P4 completa, duas rodadas para os finalistas. Pela primeira vez a P4 rodou também pelo agente **Hermes** (mesmo enunciado, mesma pasta, mesmos testes escondidos, só terminal e arquivos).
 
-- **pi** (agente de código): LoRA `think-pi`, pensando (medium), temperatura 0,8, top-p 1,0;
-- **Hermes** (assistente): LoRA `hermes-adapted`, **sem pensar** (a ficha do adaptador pede assim), mesma amostragem.
+| Competidor | Agente | Rodadas | Média | Bugs inteiros | Minutos |
+|---|---|---|---|---|---|
+| **sem LoRA, pensando medium** | pi | 460 / 452 | **456** | 7 / 7 | 54 / 53 |
+| LoRA `think-pi`, pensando medium | pi | 453 / 457 | 455 | 7 / 7 | 45 / 57 |
+| LoRA `hermes`, sem pensar | Hermes | 456 / 454 | 455 | 4 / 5 | **34** / 61 |
+| sem LoRA, medium | Hermes | 442 | — | 3 | 153 |
+| sem LoRA, **low** | pi | 417 | — | 0 | 180 |
+| sem LoRA, **low** | Hermes | 417 | — | 0 | 180 |
 
-As duas leem o mesmo arquivo de peso e o mesmo cabeçote MTP. O Q4 foi apagado.
+- **Campeão: sem LoRA, pensando medium, pelo pi** (maior média, mais bugs inteiros). A diferença para os outros dois finalistas é de 1 ponto: empate técnico. A variação entre duas rodadas iguais chegou a 8 pontos.
+- **Em low, o 27B sem LoRA não funciona como agente:** nos dois agentes ele lê arquivos grandes, enche o contexto de 64K, resume e recomeça, sem nenhuma edição em 15 minutos (417 = o que já passava).
+- **Pelo Hermes, o modelo sem LoRA trava no repositório grande:** o Hermes não resume a conversa quando o contexto enche. A LoRA `hermes` resolve isso: pensa zero e termina rápido.
+
+## Decisão (25/11/2026)
+
+- **Guardião = Qwen3.8-27B UD-Q5_K_S sem LoRA, pensando medium, pelo pi** (temperatura 1,0, top-p 0,95, top-k 20).
+- **Hermes = o mesmo peso com a LoRA `hermes`, sem pensar** (o assistente do dia a dia, o mais rápido).
+- O peso Q4 e a versão de 3 bits saíram da máquina.
 
 ## Lições
 

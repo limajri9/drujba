@@ -37,6 +37,11 @@ for h in casos:
         if real:
             env=dict(os.environ); env.pop('PI_CODING_AGENT_DIR',None)
             cmd=[real,'-p','--no-session',PED.format(txt=txt)]
+        elif os.environ.get('AGENTE')=='hermes':   # drujba 24/11: o mesmo bug pelo agente Hermes (terminal + arquivos), sem persona nem regras pessoais
+            base=json.load(open(R/'agent'/'models.json'))['providers'][prov]['baseUrl']
+            env=dict(os.environ); env.pop('PI_CODING_AGENT_DIR',None)
+            cmd=['hermes','chat','-q',PED.format(txt=txt),'--oneshot','-Q','--ignore-user-config','--ignore-rules','--provider','custom',
+                 '--base-url',base,'-m',mod,'-t','terminal,file','--reasoning',os.environ.get('THINKING','medium'),'--in',str(d),'--yolo','--max-turns','100']
         else:
             cmd=['pi','-p','--no-session','--provider',prov,'--model',mod,'--thinking',os.environ.get('THINKING','medium'),'--no-skills','--no-prompt-templates','--no-mcp','--tools','read,bash,edit,write,grep,find,ls',PED.format(txt=txt)]
         r=sp.run(cmd,cwd=d,env=env,capture_output=True,text=True,timeout=TETO,start_new_session=True,stdin=sp.DEVNULL)
@@ -48,7 +53,7 @@ for h in casos:
     base=R/'w'/rot/(h+'-base'); arvore(h+'~1',base)
     diff=sp.run(['diff','-ru','-x','node_modules','-x','.next','-x','*.tsbuildinfo',str(base),str(d)],capture_output=True,text=True).stdout
     (R/'res'/f'{rot}-{h}.diff').write_text(diff)
-    linhas=sum(1 for l in diff.split('\n') if l[:1] in '+-' and l[:3] not in('+++','---'))
+    linhas=sum(1 for l in diff.split('\n') if l and l[0] in '+-' and l[:3] not in('+++','---'))   # 25/11: diff vazio contava 1
     mexeu=sorted(set(re.findall(r'^\+\+\+ \S+?/w/[^/]+/[^/]+/(\S+)',diff,re.M)))
     shutil.rmtree(base,ignore_errors=True)
     for t in testes:

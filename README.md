@@ -42,7 +42,9 @@ Os relatos dos bugs, os testes escondidos, os diffs e os logs. Eles vêm de cód
 
 ## Leituras até agora (novembro de 2026)
 
-- **Signal 2** (ajuste do Qwen3.8-Flash-Next) é o melhor custo-benefício para código: nota máxima no menor tempo.
+- **Signal 2** (ajuste do Qwen3.8-Flash-Next) é o melhor custo-benefício para código: nota máxima no menor tempo (uma rodada).
+- **O guardião** (Qwen3.8-27B UD-Q5_K_S, sem LoRA, pensando medium) teve a maior média entre os 27B em duas rodadas (460/452), empatado com as versões com LoRA. Caso completo em `casos/27b-guardiao.md`.
+- **Duas rodadas iguais variaram até 8 pontos:** decisão só com P4 completa repetida.
 - **Hy4-Flash** resolve mais bugs por inteiro, mas é ~3× mais lento.
 - A **LoRA do pi** no Qwen3.8-27B, sem pensar, perdeu 5 pontos para o mesmo peso pensando: no nosso código, a economia de tokens custou acerto.
 - **Quantização de 4 bits** do Flash, com um terço dos experts vindo do SSD, foi 3× mais lenta e não ganhou da de 3 bits.
