@@ -1,0 +1,54 @@
+{
+ "A1": {
+  "escondidos": [
+   24,
+   24
+  ],
+  "pasta": [
+   238,
+   238
+  ],
+  "seg": 254,
+  "estouro": false,
+  "linhas": 29
+ },
+ "A3": {
+  "escondidos": [
+   78,
+   86
+  ],
+  "pasta": [
+   78,
+   86
+  ],
+  "seg": 900,
+  "estouro": true,
+  "linhas": 55
+ },
+ "A4": {
+  "escondidos": [
+   12,
+   12
+  ],
+  "pasta": [
+   134,
+   134
+  ],
+  "seg": 347,
+  "estouro": false,
+  "linhas": 43
+ },
+ "B6": {
+  "escondidos": [
+   45,
+   47
+  ],
+  "pasta": [
+   291,
+   293
+  ],
+  "seg": 900,
+  "estouro": true,
+  "linhas": 0
+ }
+}

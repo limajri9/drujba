@@ -34,7 +34,8 @@ O objetivo é escolher, por medida e não por tabela de fabricante, qual modelo 
 | `scripts/montar.py` | gera `resultados/` e `RANKING.md` |
 | `balcao/` | arena Balcão: 10 tarefas de negócio (empresas fictícias) e o corretor automático |
 | `ryu/` | arena Criação: enunciado e verificador do dragão (a cena é privada) |
-| `casos/` | casos de uso: o 27B guardião de 3 para 5 bits; o Maxwell, estável e desclassificado |
+| `casos/` | casos de uso: o 27B guardião de 3 para 5 bits; o Maxwell, estável e desclassificado; **35B num notebook de 24 GB** (`mac-m5pro-24gb.md`) |
+| `resultados-mac/` | P4 curta no MacBook Pro M5 Pro 24 GB (fora do RANKING, que é da estação) |
 
 ## O que NÃO está aqui, de propósito
 
