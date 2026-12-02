@@ -11,6 +11,58 @@ Bancada de modelos de linguagem locais numa estação doméstica brasileira: **d
 
 O objetivo é escolher, por medida e não por tabela de fabricante, qual modelo local é confiável para programar em produtos reais (Next.js/TypeScript).
 
+## Para que serve
+
+Pequenos estúdios de software, microempresas, sindicatos e associações querem usar IA **na própria máquina**: sem mandar dados para a nuvem e sem pagar por token. A pergunta prática é uma só: **qual modelo entrega trabalho certo no computador que eu consigo ter?**
+
+Tabela de fabricante não responde isso. Aqui cada modelo resolve bugs reais, com testes que ele não vê, dentro de limites de tempo, memória e temperatura que um pequeno negócio aguenta. A nota é o que passou nos testes. O tempo e o consumo vêm junto.
+
+## Como funciona
+
+```mermaid
+flowchart LR
+    B["Bug real<br/>(relato, sem a solução)"] --> A["Agente pi +<br/>modelo local"]
+    A --> C["Correção no código"]
+    C --> T["Testes escondidos<br/>(o modelo nunca vê)"]
+    T --> N["Nota por bug<br/>+ tempo + linhas mudadas"]
+    V["Vigia: 83 °C, 350 W,<br/>erro de driver, memória 75%"] -. derruba se passar .-> A
+```
+
+Uma rodada da **P4 curta** leva cerca de uma hora (4 bugs). A **P4 inteira** tem 12 bugs. Cada bug tem 15 minutos.
+
+## Primeiros resultados (novembro e dezembro de 2026)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="graficos/p4-curta-escuro.svg">
+  <img alt="P4 curta: nota de cada modelo acima do piso de 145, de 169 possíveis. Hy4-Flash 168, Flash IQ3_S 166, 27B com LoRA hermes 165, 27B pelo agente Hermes 164, guardião 27B e Signal 2 163; MiniCPM-V 4.7 e Inkling 2 Mini no notebook de 24 GB 159, empatados com o MiniCPM Q6 da estação." src="graficos/p4-curta-claro.svg">
+</picture>
+
+- **Os testes escondidos já dão 145 dos 169 sem nenhuma correção.** A disputa real é nos 24 pontos de cima, e a barra começa ali para mostrar isso sem exagero.
+- **Um notebook sem placa de vídeo (MacBook Pro M5 Pro, 24 GB) chegou a 159** com o MiniCPM-V 4.7 em 4 bits, a mesma nota da estação com o mesmo modelo em 6 bits, no dobro do tempo. Detalhes e limites em `casos/mac-m5pro-24gb.md`.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="graficos/entrega-tempo-escuro.svg">
+  <img alt="P4 inteira: média de testes escondidos (de 474) contra minutos. Signal 2 459 em 40 min; Flash IQ3_S 459 em 70 min; guardião 27B 456 em 54 min; 27B com LoRAs 455; Hy4-Flash 455 em 120 min; 27B Q4 452; 27B Q4 com LoRA pi-adapted 447; 27B pelo agente Hermes 442 em 153 min." src="graficos/entrega-tempo-claro.svg">
+</picture>
+
+- **Mais tempo não comprou mais nota.** O Signal 2 ficou entre os mais altos (459, a um ponto da melhor rodada) no menor tempo, 40 minutos. O Hy4-Flash empata com os 27B e leva o dobro.
+- **O agente também conta:** o mesmo 27B caiu de 456 para 442 e triplicou o tempo quando trocamos o agente pi pelo Hermes.
+
+Tabela completa, com motor, placas e modo de pensar de cada rodada: `RANKING.md`. Gráficos gerados por `scripts/graficos.py` a partir dela.
+
+## O que esta bancada oferece para quem decide
+
+| Para decidir… | olhe | o que já dá para dizer |
+|---|---|---|
+| qual modelo programa melhor no meu código | nota **por bug**, não só o total (`resultados/`) | os modelos empatam no fácil e se separam em poucos bugs; um total igual pode esconder forças diferentes |
+| se vale esperar mais por resposta | gráfico de entrega × tempo | o mais lento não foi o melhor; Signal 2 é o melhor custo-benefício até aqui (uma rodada) |
+| se um modelo é confiável ou deu sorte | modelos com **duas rodadas** (média) | rodadas iguais variaram até 8 pontos; decisão séria pede repetição, como no guardião 27B (`casos/27b-guardiao.md`) |
+| se roda sem placa de vídeo | `resultados-mac/` e o caso do notebook | 35B cabe em 24 GB de memória unificada com o motor certo, sem swap, com o dono usando a máquina |
+| o que pode dar errado | `casos/` | travamentos, um modelo desclassificado e os erros da própria bancada, escritos para não repetir |
+| tarefas fora da programação | `COMPETICAO.md`, `balcao/`, `ryu/` | atendimento, contas de negócio e criação visual entram como arenas próprias, com pesos publicados |
+
+Tudo vem com a configuração do motor e a régua de recursos. Quem tiver uma máquina parecida pode prever o que vai encontrar. O método (régua, vigia, executor e corretores) está aberto. Os bugs e os testes ficam privados (ver abaixo).
+
 ## A régua
 
 - **P4**: 12 bugs reais, tirados do histórico de dois repositórios privados (A e B, 6 bugs cada), com **testes escondidos** que o modelo não vê. O agente (o [pi](https://pi.dev)) recebe o relato do bug, lê o código, corrige e pode rodar testes. Nota = testes escondidos que passam. Também contamos os testes da pasta (para pegar quem quebra o vizinho), o tempo e as linhas mudadas.
@@ -32,6 +84,7 @@ O objetivo é escolher, por medida e não por tabela de fabricante, qual modelo 
 | `scripts/vigia.sh` | vigia de temperatura, consumo e Xid |
 | `scripts/vel.py` | teste de velocidade (código, texto, JSON e um prompt de 44 mil tokens) |
 | `scripts/montar.py` | gera `resultados/` e `RANKING.md` |
+| `scripts/graficos.py` | gera os gráficos de `graficos/` a partir do `RANKING.md` e de `resultados-mac/` |
 | `balcao/` | arena Balcão: 10 tarefas de negócio (empresas fictícias) e o corretor automático |
 | `ryu/` | arena Criação: enunciado e verificador do dragão (a cena é privada) |
 | `casos/` | casos de uso: o 27B guardião de 3 para 5 bits; o Maxwell, estável e desclassificado; **35B num notebook de 24 GB** (`mac-m5pro-24gb.md`) |
@@ -41,9 +94,9 @@ O objetivo é escolher, por medida e não por tabela de fabricante, qual modelo 
 
 Os relatos dos bugs, os testes escondidos, os diffs e os logs. Eles vêm de código de clientes e contêm segredos de teste. A ligação entre os códigos A1–B6 e os commits reais fica fora do repositório.
 
-## Leituras até agora (novembro de 2026)
+## Leituras até agora (novembro e dezembro de 2026)
 
-- **Signal 2** (ajuste do Qwen3.8-Flash-Next) é o melhor custo-benefício para código: nota máxima no menor tempo (uma rodada).
+- **Signal 2** (ajuste do Qwen3.8-Flash-Next) é o melhor custo-benefício para código: 459, a um ponto da melhor rodada, no menor tempo (uma rodada).
 - **O guardião** (Qwen3.8-27B UD-Q5_K_S, sem LoRA, pensando medium) teve a maior média entre os 27B em duas rodadas (460/452), empatado com as versões com LoRA. Caso completo em `casos/27b-guardiao.md`.
 - **Duas rodadas iguais variaram até 8 pontos:** decisão só com P4 completa repetida.
 - **Hy4-Flash** resolve mais bugs por inteiro, mas é ~3× mais lento.

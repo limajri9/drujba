@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="606" viewBox="0 0 900 606" role="img" aria-labelledby="t d" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<title id="t">P4 curta: pontos acima do piso</title><desc id="d">Nota de cada modelo nos quatro bugs que mais separam (máximo 169). A barra começa no piso de 145, o que os testes escondidos já dão sem nenhuma correção.</desc>
+<rect width="900" height="606" fill="#ffffff"/>
+<text x="24" y="34" font-size="19" font-weight="600" fill="#1f2328">P4 curta: o que cada modelo conquista acima do piso</text>
+<text x="24" y="58" font-size="13" fill="#59636e">4 bugs reais, testes escondidos, 15 min por bug. Máximo 169. A barra começa em 145: é o que passa sem mexer em nada.</text>
+<rect x="24" y="74" width="12" height="12" rx="3" fill="#257de0"/>
+<text x="42" y="85" font-size="13" fill="#1f2328">estação: 2× RTX 5060 Ti 16 GB</text>
+<rect x="274.8" y="74" width="12" height="12" rx="3" fill="#f47230"/>
+<text x="292.8" y="85" font-size="13" fill="#1f2328">notebook: MacBook Pro M5 Pro 24 GB, sem placa de vídeo</text>
+<line x1="400.0" y1="106" x2="400.0" y2="520" stroke="#d1d9e0" stroke-width="1"/>
+<text x="400.0" y="538" font-size="12" text-anchor="middle" fill="#59636e">145</text>
+<line x1="500.0" y1="106" x2="500.0" y2="520" stroke="#d1d9e0" stroke-width="1"/>
+<text x="500.0" y="538" font-size="12" text-anchor="middle" fill="#59636e">151</text>
+<line x1="600.0" y1="106" x2="600.0" y2="520" stroke="#d1d9e0" stroke-width="1"/>
+<text x="600.0" y="538" font-size="12" text-anchor="middle" fill="#59636e">157</text>
+<line x1="700.0" y1="106" x2="700.0" y2="520" stroke="#d1d9e0" stroke-width="1"/>
+<text x="700.0" y="538" font-size="12" text-anchor="middle" fill="#59636e">163</text>
+<line x1="800.0" y1="106" x2="800.0" y2="520" stroke="#d1d9e0" stroke-width="1"/>
+<text x="800.0" y="538" font-size="12" text-anchor="middle" fill="#59636e">169</text>
+<text x="600.0" y="560" font-size="12" text-anchor="middle" fill="#59636e">testes escondidos que passam (de 169)</text>
+<g><title>Hy4-Flash Maya-S (pensar alto): 168 de 169 (+23 acima do piso)</title>
+<text x="390" y="129.0" font-size="12.5" text-anchor="end" fill="#1f2328">Hy4-Flash Maya-S (pensar alto)</text>
+<path d="M400,117.0 H779.3333333333334 Q783.3333333333334,117.0 783.3333333333334,121.0 V127.0 Q783.3333333333334,131.0 779.3333333333334,131.0 H400 Z" fill="#257de0"/>
+<text x="789.3" y="129.0" font-size="12.5" fill="#1f2328">168</text></g>
+<g><title>Qwen3.8-Flash-Next IQ3_S: 166 de 169 (+21 acima do piso)</title>
+<text x="390" y="153.0" font-size="12.5" text-anchor="end" fill="#1f2328">Qwen3.8-Flash-Next IQ3_S</text>
+<path d="M400,141.0 H746.0 Q750.0,141.0 750.0,145.0 V151.0 Q750.0,155.0 746.0,155.0 H400 Z" fill="#257de0"/>
+<text x="756.0" y="153.0" font-size="12.5" fill="#1f2328">166</text></g>
+<g><title>Qwen3.8-27B UD-Q5_K_S + LoRA hermes (Hermes, sem pensar): 165 de 169 (+20 acima do piso)</title>
+<text x="390" y="177.0" font-size="12.5" text-anchor="end" fill="#1f2328">Qwen3.8-27B UD-Q5_K_S + LoRA hermes (Hermes, sem pensar)</text>
+<path d="M400,165.0 H729.3333333333334 Q733.3333333333334,165.0 733.3333333333334,169.0 V175.0 Q733.3333333333334,179.0 729.3333333333334,179.0 H400 Z" fill="#257de0"/>
+<text x="739.3" y="177.0" font-size="12.5" fill="#1f2328">165</text></g>
+<g><title>Qwen3.8-27B UD-Q5_K_S, sem LoRA (Hermes): 164 de 169 (+19 acima do piso)</title>
+<text x="390" y="201.0" font-size="12.5" text-anchor="end" fill="#1f2328">Qwen3.8-27B UD-Q5_K_S, sem LoRA (Hermes)</text>
+<path d="M400,189.0 H712.6666666666667 Q716.6666666666667,189.0 716.6666666666667,193.0 V199.0 Q716.6666666666667,203.0 712.6666666666667,203.0 H400 Z" fill="#257de0"/>
+<text x="722.7" y="201.0" font-size="12.5" fill="#1f2328">164</text></g>
+<g><title>GUARDIÃO: Qwen3.8-27B UD-Q5_K_S, sem LoRA: 163 de 169 (+18 acima do piso)</title>
+<text x="390" y="225.0" font-size="12.5" text-anchor="end" fill="#1f2328">GUARDIÃO: Qwen3.8-27B UD-Q5_K_S, sem LoRA</text>
+<path d="M400,213.0 H696.0 Q700.0,213.0 700.0,217.0 V223.0 Q700.0,227.0 696.0,227.0 H400 Z" fill="#257de0"/>
+<text x="706.0" y="225.0" font-size="12.5" fill="#1f2328">163</text></g>
+<g><title>Signal 2 Flash Next Gyro-S: 163 de 169 (+18 acima do piso)</title>
+<text x="390" y="249.0" font-size="12.5" text-anchor="end" fill="#1f2328">Signal 2 Flash Next Gyro-S</text>
+<path d="M400,237.0 H696.0 Q700.0,237.0 700.0,241.0 V247.0 Q700.0,251.0 696.0,251.0 H400 Z" fill="#257de0"/>
+<text x="706.0" y="249.0" font-size="12.5" fill="#1f2328">163</text></g>
+<g><title>Qwen3.8-27B UD-Q5_K_S + LoRA think-pi: 160 de 169 (+15 acima do piso)</title>
+<text x="390" y="273.0" font-size="12.5" text-anchor="end" fill="#1f2328">Qwen3.8-27B UD-Q5_K_S + LoRA think-pi</text>
+<path d="M400,261.0 H646.0 Q650.0,261.0 650.0,265.0 V271.0 Q650.0,275.0 646.0,275.0 H400 Z" fill="#257de0"/>
+<text x="656.0" y="273.0" font-size="12.5" fill="#1f2328">160</text></g>
+<g><title>MiniCPM-V 4.7 Q6 (KV int8, 96K): 159 de 169 (+14 acima do piso)</title>
+<text x="390" y="297.0" font-size="12.5" text-anchor="end" fill="#1f2328">MiniCPM-V 4.7 Q6 (KV int8, 96K)</text>
+<path d="M400,285.0 H629.3333333333334 Q633.3333333333334,285.0 633.3333333333334,289.0 V295.0 Q633.3333333333334,299.0 629.3333333333334,299.0 H400 Z" fill="#257de0"/>
+<text x="639.3" y="297.0" font-size="12.5" fill="#1f2328">159</text></g>
+<g><title>Qwen3.8-27B UD-Q4_K_M, sem LoRA: 159 de 169 (+14 acima do piso)</title>
+<text x="390" y="321.0" font-size="12.5" text-anchor="end" fill="#1f2328">Qwen3.8-27B UD-Q4_K_M, sem LoRA</text>
+<path d="M400,309.0 H629.3333333333334 Q633.3333333333334,309.0 633.3333333333334,313.0 V319.0 Q633.3333333333334,323.0 629.3333333333334,323.0 H400 Z" fill="#257de0"/>
+<text x="639.3" y="321.0" font-size="12.5" fill="#1f2328">159</text></g>
+<g><title>Inkling 2 Mini (notebook 24 GB): 159 de 169 (+14 acima do piso)</title>
+<text x="390" y="345.0" font-size="12.5" text-anchor="end" fill="#1f2328">Inkling 2 Mini (notebook 24 GB)</text>
+<path d="M400,333.0 H629.3333333333334 Q633.3333333333334,333.0 633.3333333333334,337.0 V343.0 Q633.3333333333334,347.0 629.3333333333334,347.0 H400 Z" fill="#f47230"/>
+<text x="639.3" y="345.0" font-size="12.5" fill="#1f2328">159</text></g>
+<g><title>MiniCPM-V 4.7 35B, experts int4 (notebook 24 GB): 159 de 169 (+14 acima do piso)</title>
+<text x="390" y="369.0" font-size="12.5" text-anchor="end" fill="#1f2328">MiniCPM-V 4.7 35B, experts int4 (notebook 24 GB)</text>
+<path d="M400,357.0 H629.3333333333334 Q633.3333333333334,357.0 633.3333333333334,361.0 V367.0 Q633.3333333333334,371.0 629.3333333333334,371.0 H400 Z" fill="#f47230"/>
+<text x="639.3" y="369.0" font-size="12.5" fill="#1f2328">159</text></g>
+<g><title>Hemmingway-1 IQ3_XS: 158 de 169 (+13 acima do piso)</title>
+<text x="390" y="393.0" font-size="12.5" text-anchor="end" fill="#1f2328">Hemmingway-1 IQ3_XS</text>
+<path d="M400,381.0 H612.6666666666667 Q616.6666666666667,381.0 616.6666666666667,385.0 V391.0 Q616.6666666666667,395.0 612.6666666666667,395.0 H400 Z" fill="#257de0"/>
+<text x="622.7" y="393.0" font-size="12.5" fill="#1f2328">158</text></g>
+<g><title>Inkling 2 Mini SQ-20: 158 de 169 (+13 acima do piso)</title>
+<text x="390" y="417.0" font-size="12.5" text-anchor="end" fill="#1f2328">Inkling 2 Mini SQ-20</text>
+<path d="M400,405.0 H612.6666666666667 Q616.6666666666667,405.0 616.6666666666667,409.0 V415.0 Q616.6666666666667,419.0 612.6666666666667,419.0 H400 Z" fill="#257de0"/>
+<text x="622.7" y="417.0" font-size="12.5" fill="#1f2328">158</text></g>
+<g><title>K2 Horizon (k2-mova), experts na CPU (pensar médio→alto): 158 de 169 (+13 acima do piso)</title>
+<text x="390" y="441.0" font-size="12.5" text-anchor="end" fill="#1f2328">K2 Horizon (k2-mova), experts na CPU (pensar médio→alto)</text>
+<path d="M400,429.0 H612.6666666666667 Q616.6666666666667,429.0 616.6666666666667,433.0 V439.0 Q616.6666666666667,443.0 612.6666666666667,443.0 H400 Z" fill="#257de0"/>
+<text x="622.7" y="441.0" font-size="12.5" fill="#1f2328">158</text></g>
+<g><title>Qwen3.8-Flash-Next UD-Q4_K_XL: 158 de 169 (+13 acima do piso)</title>
+<text x="390" y="465.0" font-size="12.5" text-anchor="end" fill="#1f2328">Qwen3.8-Flash-Next UD-Q4_K_XL</text>
+<path d="M400,453.0 H612.6666666666667 Q616.6666666666667,453.0 616.6666666666667,457.0 V463.0 Q616.6666666666667,467.0 612.6666666666667,467.0 H400 Z" fill="#257de0"/>
+<text x="622.7" y="465.0" font-size="12.5" fill="#1f2328">158</text></g>
+<g><title>Qwen3.8-27B UD-Q4_K_M + LoRA pi-adapted (sem pensar): 157 de 169 (+12 acima do piso)</title>
+<text x="390" y="489.0" font-size="12.5" text-anchor="end" fill="#1f2328">Qwen3.8-27B UD-Q4_K_M + LoRA pi-adapted (sem pensar)</text>
+<path d="M400,477.0 H596.0 Q600.0,477.0 600.0,481.0 V487.0 Q600.0,491.0 596.0,491.0 H400 Z" fill="#257de0"/>
+<text x="606.0" y="489.0" font-size="12.5" fill="#1f2328">157</text></g>
+<g><title>Qwen3.8-27B UD-Q4_K_M + LoRA think-pi: 156 de 169 (+11 acima do piso)</title>
+<text x="390" y="513.0" font-size="12.5" text-anchor="end" fill="#1f2328">Qwen3.8-27B UD-Q4_K_M + LoRA think-pi</text>
+<path d="M400,501.0 H579.3333333333334 Q583.3333333333334,501.0 583.3333333333334,505.0 V511.0 Q583.3333333333334,515.0 579.3333333333334,515.0 H400 Z" fill="#257de0"/>
+<text x="589.3" y="513.0" font-size="12.5" fill="#1f2328">156</text></g>
+<text x="24" y="578" font-size="11.5" fill="#59636e">Uma rodada por modelo: duas rodadas iguais já variaram até 8 pontos na P4 inteira.</text>
+<text x="24" y="594" font-size="11.5" fill="#59636e">Fora do gráfico: rodadas que travaram e o modelo desclassificado (ver RANKING.md).</text>
+</svg>
