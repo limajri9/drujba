@@ -6,36 +6,13 @@ clara e escura, para o <picture> do README seguir o tema de quem lê.
 
     python3 scripts/graficos.py
 """
-import json
 from html import escape
-from pathlib import Path
 
-R = Path(__file__).resolve().parent.parent
-SAIDA = R / "graficos"
-PISO, MAX_CURTA = 145, 169  # piso: testes escondidos que já passam sem mexer em nada (validado nos commits dos bugs)
+from estilo import (FONTE_DADOS as FONTE, MAX_CURTA, PISO_CURTA as PISO, SAIDA, SERIE, SUPERFICIE, curto, media_minutos,
+                    notebook, ranking as ler_ranking, tem_nota)
 
-TEMAS = {
-    "claro": dict(fundo="#ffffff", texto="#1f2328", texto2="#59636e", grade="#d1d9e0",
-                  estacao="#257de0", notebook="#f47230"),
-    "escuro": dict(fundo="#0d1117", texto="#f0f6fc", texto2="#9198a1", grade="#3d444d",
-                   estacao="#338ced", notebook="#e76624"),
-}
-FONTE = "font-family=\"-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif\""
-
-
-def ler_ranking():
-    linhas = []
-    for l in (R / "RANKING.md").read_text().splitlines():
-        c = [x.strip() for x in l.split("|")]
-        if len(c) < 12 or not c[1].isdigit():
-            continue
-        linhas.append(dict(modelo=c[2], motor=c[3], pensar=c[5], agente=c[6], media=c[8], minutos=c[10], curta=c[11]))
-    return linhas
-
-
-def media_min(txt):
-    v = [float(x) for x in txt.split("/")]
-    return sum(v) / len(v)
+# tema = superfície do padrão + as duas primeiras cores da série (estação, notebook)
+TEMAS = {t: dict(SUPERFICIE[t], estacao=SERIE[t][0], notebook=SERIE[t][1]) for t in SUPERFICIE}
 
 
 def rotulo(r):
@@ -73,10 +50,7 @@ def grafico_curta(tema):
     rk = [r for r in ler_ranking() if r["curta"].isdigit() and int(r["curta"]) >= PISO
           and "DESCLASSIFICADO" not in r["modelo"] and "TRAVOU" not in r["modelo"]]
     itens = [dict(nome=rotulo(r), nota=int(r["curta"]), onde="estacao") for r in rk]
-    for arq, nome in (("minicpm-v47-35b-int4-mac.json", "MiniCPM-V 4.7 35B, experts int4"),
-                      ("inkling-2-mini-mac.json", "Inkling 2 Mini")):
-        d = json.loads((R / "resultados-mac" / arq).read_text())
-        itens.append(dict(nome=nome + " (notebook 24 GB)", nota=sum(v["escondidos"][0] for v in d.values()), onde="notebook"))
+    itens += [dict(nome=m["nome"] + " (notebook 24 GB)", nota=m["curta"], onde="notebook") for m in notebook()]
     itens.sort(key=lambda i: (-i["nota"], i["onde"] != "estacao", i["nome"]))
 
     W, ESQ, LARG, LIN, BAR = 900, 400, 400, 24, 14
@@ -119,29 +93,17 @@ def grafico_curta(tema):
 
 # posição do rótulo de cada ponto (dx, dy, âncora), escolhida à mão para não colidir
 POS = {
-    "Signal 2": (-10, 4, "end"), "Flash IQ3_S": (10, 4, "start"), "27B Q5 guardião": (10, -2, "start"),
-    "27B Q5 + LoRA think-pi": (10, 14, "start"), "27B Q5 + LoRA hermes (agente Hermes)": (-10, 4, "end"),
-    "Hy4-Flash": (10, 4, "start"), "27B Q4": (10, 4, "start"), "27B Q4 + LoRA pi-adapted": (10, 4, "start"),
-    "27B Q5 (agente Hermes)": (-10, 4, "end"),
+    "Signal 2": (-10, 4, "end"), "Flash IQ3_S": (10, 4, "start"), "Guardião 27B Q5": (10, -2, "start"),
+    "27B Q5 + think-pi": (10, 14, "start"), "27B Q5 + hermes": (-10, 4, "end"),
+    "Hy4-Flash": (10, 4, "start"), "27B Q4 sem LoRA": (10, 4, "start"), "27B Q4 + pi-adapted": (10, 4, "start"),
+    "27B Q5 sem LoRA · Hermes": (-10, 4, "end"),
 }
-
-
-def curto(r):
-    m, a = r["modelo"], r["agente"]
-    if m.startswith("Signal 2"): return "Signal 2"
-    if m.startswith("Qwen3.8-Flash-Next IQ3_S"): return "Flash IQ3_S"
-    if m.startswith("GUARDIÃO"): return "27B Q5 guardião"
-    if m.startswith("Hy4"): return "Hy4-Flash"
-    q = "Q5" if "Q5" in m else "Q4"
-    lora = m.split("+ ")[1] if "+ " in m else ""
-    nome = f"27B {q}" + (f" + {lora}" if lora else "")
-    return nome + (" (agente Hermes)" if a == "Hermes" else "")
 
 
 def grafico_entrega(tema):
     t = TEMAS[tema]
-    pts = [dict(nome=curto(r), media=float(r["media"]), min=media_min(r["minutos"]), rodadas=r["media"])
-           for r in ler_ranking() if r["media"] not in ("—", "") and "TRAVOU" not in r["modelo"]]
+    pts = [dict(nome=curto(r), media=float(r["media"]), min=media_minutos(r["minutos"]), rodadas=r["media"])
+           for r in ler_ranking() if tem_nota(r["media"]) and "TRAVOU" not in r["modelo"]]
     W, H = 900, 490
     X0, X1, Y0, Y1 = 90, 860, 100, 400
     XMAX, YMIN, YMAX = 160, 440, 462

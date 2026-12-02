@@ -17,6 +17,10 @@ Pequenos estúdios de software, microempresas, sindicatos e associações querem
 
 Tabela de fabricante não responde isso. Aqui cada modelo resolve bugs reais, com testes que ele não vê, dentro de limites de tempo, memória e temperatura que um pequeno negócio aguenta. A nota é o que passou nos testes. O tempo e o consumo vêm junto.
 
+## A corrida, explicada
+
+![Infográfico em seis quadros: a régua com os 12 bugs; o primeiro pelotão da P4 inteira (Signal 2 e Flash IQ3_S 459, guardião 27B 456, 27B com LoRAs e Hy4-Flash 455); quem foi ficando (452, 447, 442); o laço do pensar baixo (417, nenhuma edição); o desclassificado (Maxwell, 146 na curta, 55 no Ryū); e quem só correu a curta, incluindo o notebook de 24 GB com 159.](graficos/corrida.svg)
+
 ## Como funciona
 
 ```mermaid
@@ -48,7 +52,11 @@ Uma rodada da **P4 curta** leva cerca de uma hora (4 bugs). A **P4 inteira** tem
 - **Mais tempo não comprou mais nota.** O Signal 2 ficou entre os mais altos (459, a um ponto da melhor rodada) no menor tempo, 40 minutos. O Hy4-Flash empata com os 27B e leva o dobro.
 - **O agente também conta:** o mesmo 27B caiu de 456 para 442 e triplicou o tempo quando trocamos o agente pi pelo Hermes.
 
-Tabela completa, com motor, placas e modo de pensar de cada rodada: `RANKING.md`. Gráficos gerados por `scripts/graficos.py` a partir dela.
+### Todos de uma vez
+
+![A teia: todos os modelos em volta do centro, coloridos por situação (pelotão, foram ficando, laço, Ryū, só a curta, notebook, desclassificado), cada um com a sua nota.](graficos/teia.svg)
+
+Tabela completa, com motor, placas e modo de pensar de cada rodada: `RANKING.md`. Os gráficos são gerados por `scripts/graficos.py` e `scripts/artes.py` a partir dela, seguindo o padrão em `graficos/PADRAO.md`.
 
 ## O que esta bancada oferece para quem decide
 
@@ -84,10 +92,10 @@ Tudo vem com a configuração do motor e a régua de recursos. Quem tiver uma m�
 | `scripts/vigia.sh` | vigia de temperatura, consumo e Xid |
 | `scripts/vel.py` | teste de velocidade (código, texto, JSON e um prompt de 44 mil tokens) |
 | `scripts/montar.py` | gera `resultados/` e `RANKING.md` |
-| `scripts/graficos.py` | gera os gráficos de `graficos/` a partir do `RANKING.md` e de `resultados-mac/` |
+| `scripts/graficos.py`, `scripts/artes.py`, `scripts/estilo.py` | geram os gráficos e as artes de `graficos/` a partir dos resultados; o padrão visual está em `graficos/PADRAO.md` |
 | `balcao/` | arena Balcão: 10 tarefas de negócio (empresas fictícias) e o corretor automático |
 | `ryu/` | arena Criação: enunciado e verificador do dragão (a cena é privada) |
-| `casos/` | casos de uso: o 27B guardião de 3 para 5 bits; o Maxwell, estável e desclassificado; **35B num notebook de 24 GB** (`mac-m5pro-24gb.md`) |
+| `casos/` | casos de uso: o 27B guardião de 3 para 5 bits; o Maxwell, estável e desclassificado; **35B num notebook de 24 GB** (`mac-m5pro-24gb.md`); **Inkling 2 Mini, uma placa ou duas** (`inkling-2-mini.md`) |
 | `resultados-mac/` | P4 curta no MacBook Pro M5 Pro 24 GB (fora do RANKING, que é da estação) |
 
 ## O que NÃO está aqui, de propósito

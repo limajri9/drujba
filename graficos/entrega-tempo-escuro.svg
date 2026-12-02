@@ -33,26 +33,26 @@
 <g><title>Flash IQ3_S: média 459.0 de 474 em 70 min</title>
 <circle cx="426.9" cy="140.9" r="5.5" fill="#338ced" stroke="#0d1117" stroke-width="2"/>
 <text x="436.9" y="144.9" font-size="12.5" text-anchor="start" fill="#f0f6fc">Flash IQ3_S</text></g>
-<g><title>27B Q5 guardião: média 456.0 de 474 em 54 min</title>
+<g><title>Guardião 27B Q5: média 456.0 de 474 em 54 min</title>
 <circle cx="347.5" cy="181.8" r="5.5" fill="#338ced" stroke="#0d1117" stroke-width="2"/>
-<text x="357.5" y="179.8" font-size="12.5" text-anchor="start" fill="#f0f6fc">27B Q5 guardião</text></g>
-<g><title>27B Q5 + LoRA think-pi: média 455.0 de 474 em 51 min</title>
+<text x="357.5" y="179.8" font-size="12.5" text-anchor="start" fill="#f0f6fc">Guardião 27B Q5</text></g>
+<g><title>27B Q5 + think-pi: média 455.0 de 474 em 51 min</title>
 <circle cx="335.4" cy="195.5" r="5.5" fill="#338ced" stroke="#0d1117" stroke-width="2"/>
-<text x="345.4" y="209.5" font-size="12.5" text-anchor="start" fill="#f0f6fc">27B Q5 + LoRA think-pi</text></g>
-<g><title>27B Q5 + LoRA hermes (agente Hermes): média 455.0 de 474 em 48 min</title>
+<text x="345.4" y="209.5" font-size="12.5" text-anchor="start" fill="#f0f6fc">27B Q5 + think-pi</text></g>
+<g><title>27B Q5 + hermes: média 455.0 de 474 em 48 min</title>
 <circle cx="318.6" cy="195.5" r="5.5" fill="#338ced" stroke="#0d1117" stroke-width="2"/>
-<text x="308.6" y="199.5" font-size="12.5" text-anchor="end" fill="#f0f6fc">27B Q5 + LoRA hermes (agente Hermes)</text></g>
+<text x="308.6" y="199.5" font-size="12.5" text-anchor="end" fill="#f0f6fc">27B Q5 + hermes</text></g>
 <g><title>Hy4-Flash: média 455.0 de 474 em 120 min</title>
 <circle cx="667.5" cy="195.5" r="5.5" fill="#338ced" stroke="#0d1117" stroke-width="2"/>
 <text x="677.5" y="199.5" font-size="12.5" text-anchor="start" fill="#f0f6fc">Hy4-Flash</text></g>
-<g><title>27B Q4: média 452.0 de 474 em 59 min</title>
+<g><title>27B Q4 sem LoRA: média 452.0 de 474 em 59 min</title>
 <circle cx="373.9" cy="236.4" r="5.5" fill="#338ced" stroke="#0d1117" stroke-width="2"/>
-<text x="383.9" y="240.4" font-size="12.5" text-anchor="start" fill="#f0f6fc">27B Q4</text></g>
-<g><title>27B Q4 + LoRA pi-adapted: média 447.0 de 474 em 56 min</title>
+<text x="383.9" y="240.4" font-size="12.5" text-anchor="start" fill="#f0f6fc">27B Q4 sem LoRA</text></g>
+<g><title>27B Q4 + pi-adapted: média 447.0 de 474 em 56 min</title>
 <circle cx="359.5" cy="304.5" r="5.5" fill="#338ced" stroke="#0d1117" stroke-width="2"/>
-<text x="369.5" y="308.5" font-size="12.5" text-anchor="start" fill="#f0f6fc">27B Q4 + LoRA pi-adapted</text></g>
-<g><title>27B Q5 (agente Hermes): média 442.0 de 474 em 153 min</title>
+<text x="369.5" y="308.5" font-size="12.5" text-anchor="start" fill="#f0f6fc">27B Q4 + pi-adapted</text></g>
+<g><title>27B Q5 sem LoRA · Hermes: média 442.0 de 474 em 153 min</title>
 <circle cx="826.3" cy="372.7" r="5.5" fill="#338ced" stroke="#0d1117" stroke-width="2"/>
-<text x="816.3" y="376.7" font-size="12.5" text-anchor="end" fill="#f0f6fc">27B Q5 (agente Hermes)</text></g>
+<text x="816.3" y="376.7" font-size="12.5" text-anchor="end" fill="#f0f6fc">27B Q5 sem LoRA · Hermes</text></g>
 <text x="24" y="478" font-size="11.5" fill="#9198a1">Estação com 2× RTX 5060 Ti 16 GB, agente pi salvo indicação. Rodadas que travaram ficam fora (ver RANKING.md).</text>
 </svg>

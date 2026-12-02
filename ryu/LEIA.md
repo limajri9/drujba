@@ -19,6 +19,7 @@ Calibração (24/11/2026): original contra ele mesmo = 0 pixels de diferença, n
 | Modelo | Nota | Tempo | Dragão |
 |---|---|---|---|
 | Qwen3.8-27B UD-Q5_K_S + LoRA think-pi (pensando) | **100** | 526 s | 782 voxels, verde, ao lado do pagode |
+| Inkling 2 Mini SQ-20 (25/11, Strata 0.2.21, duas placas) | **100** | 881 s | 1.256 voxels; 0 erro de driver |
 | Maxwell-V1-Flash (tentativa 1, limite 16k) | 55 | 490 s | nenhum (resposta cortada no limite, arquivo intacto) |
 | Maxwell-V1-Flash (tentativa 2, limite 32k) | 55 | 1.572 s | nenhum (idem) |
 | Referência: Qwen3.8-Flash-Next IQ3_S (12/10) | 100 | — | 1.233 voxels, vermelho, serpenteante |

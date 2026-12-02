@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="886" viewBox="0 0 1600 886" role="img" aria-labelledby="t d" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<title id="t">Inkling 2 Mini: desempenho medido</title>
+<desc id="d">Velocidade em três arranjos de placas, testes escondidos por bug na P4 curta e nota no Ryū.</desc>
+<rect width="1600" height="886" fill="#1b1d22"/>
+<text x="60.0" y="70.0" font-size="32" font-weight="700" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >Inkling 2 Mini — desempenho medido na estação</text>
+<text x="60.0" y="102.0" font-size="18" font-weight="400" fill="#a3abb6" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >Strata 0.2.21 → 0.2.23 · SQ-20 e SQ-20 v2 · 2× RTX 5060 Ti 16 GB · régua de 75% pelo pico · tudo offline</text>
+<text x="60.0" y="160.0" font-size="22" font-weight="700" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >Geração curta (teto de 256 tokens) · SQ-20 v2, 30/11</text>
+<g><title>Duas placas, 12/12, sem drafter (ficou): 58.2 tok/s</title>
+<text x="60.0" y="200.0" font-size="17" font-weight="400" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >Duas placas, 12/12, sem drafter (ficou)</text>
+<rect x="460" y="183" width="488.1" height="22" rx="4" fill="#338ced"/>
+<text x="958.1" y="201.0" font-size="18" font-weight="700" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >58.2 tok/s</text>
+<text x="1120.0" y="200.0" font-size="15" font-weight="400" fill="#a3abb6" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >61% e 68% de VRAM · dentro da régua</text></g>
+<g><title>Uma placa, DFlash 2, experts na GPU: 55.2 tok/s</title>
+<text x="60.0" y="236.0" font-size="17" font-weight="400" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >Uma placa, DFlash 2, experts na GPU</text>
+<rect x="460" y="219" width="463.0" height="22" rx="4" fill="#5b6370"/>
+<text x="933.0" y="237.0" font-size="18" font-weight="700" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >55.2 tok/s</text>
+<text x="1120.0" y="236.0" font-size="15" font-weight="400" fill="#a3abb6" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >93% de VRAM · fora da régua de 75%</text></g>
+<g><title>Uma placa, DFlash 2, experts na RAM: 49.0 tok/s</title>
+<text x="60.0" y="272.0" font-size="17" font-weight="400" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >Uma placa, DFlash 2, experts na RAM</text>
+<rect x="460" y="255" width="411.0" height="22" rx="4" fill="#5b6370"/>
+<text x="881.0" y="273.0" font-size="18" font-weight="700" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >49.0 tok/s</text>
+<text x="1120.0" y="272.0" font-size="15" font-weight="400" fill="#a3abb6" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >896 experts na CPU ≈ 24 ms por token</text></g>
+<text x="60.0" y="328.0" font-size="22" font-weight="700" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >P4 curta (24/11) · testes escondidos por bug · 158/169 em ~10 min</text>
+<g><title>Bug A1: 22/24</title>
+<text x="60.0" y="368.0" font-size="17" font-weight="400" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >Bug A1</text>
+<rect x="460" y="351" width="476.7" height="22" rx="4" fill="#338ced"/>
+<text x="946.7" y="369.0" font-size="18" font-weight="700" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >22/24</text>
+<text x="1120.0" y="368.0" font-size="15" font-weight="400" fill="#a3abb6" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >59 s · 42 linhas mudadas</text></g>
+<g><title>Bug A3: 78/86</title>
+<text x="60.0" y="404.0" font-size="17" font-weight="400" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >Bug A3</text>
+<rect x="460" y="387" width="471.6" height="22" rx="4" fill="#338ced"/>
+<text x="941.6" y="405.0" font-size="18" font-weight="700" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >78/86</text>
+<text x="1120.0" y="404.0" font-size="15" font-weight="400" fill="#a3abb6" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >342 s · 217 linhas mudadas</text></g>
+<g><title>Bug A4: 11/12</title>
+<text x="60.0" y="440.0" font-size="17" font-weight="400" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >Bug A4</text>
+<rect x="460" y="423" width="476.7" height="22" rx="4" fill="#338ced"/>
+<text x="946.7" y="441.0" font-size="18" font-weight="700" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >11/12</text>
+<text x="1120.0" y="440.0" font-size="15" font-weight="400" fill="#a3abb6" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >78 s · 47 linhas mudadas</text></g>
+<g><title>Bug B6: 47/47</title>
+<text x="60.0" y="476.0" font-size="17" font-weight="400" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >Bug B6</text>
+<rect x="460" y="459" width="520.0" height="22" rx="4" fill="#338ced"/>
+<text x="990.0" y="477.0" font-size="18" font-weight="700" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >47/47</text>
+<text x="1120.0" y="476.0" font-size="15" font-weight="400" fill="#a3abb6" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >100 s · 12 linhas mudadas</text></g>
+<text x="60.0" y="532.0" font-size="22" font-weight="700" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >Ryū · criação (nota 0–100, correção por programa)</text>
+<g><title>Inkling 2 Mini SQ-20 (25/11): 100/100</title>
+<text x="60.0" y="572.0" font-size="17" font-weight="400" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >Inkling 2 Mini SQ-20 (25/11)</text>
+<rect x="460" y="555" width="520.0" height="22" rx="4" fill="#338ced"/>
+<text x="990.0" y="573.0" font-size="18" font-weight="700" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >100/100</text>
+<text x="1120.0" y="572.0" font-size="15" font-weight="400" fill="#a3abb6" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >881 s · dragão de 1.256 voxels · 0 erro de driver</text></g>
+<g><title>27B Q5 + think-pi (24/11): 100/100</title>
+<text x="60.0" y="608.0" font-size="17" font-weight="400" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >27B Q5 + think-pi (24/11)</text>
+<rect x="460" y="591" width="520.0" height="22" rx="4" fill="#5b6370"/>
+<text x="990.0" y="609.0" font-size="18" font-weight="700" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >100/100</text>
+<text x="1120.0" y="608.0" font-size="15" font-weight="400" fill="#a3abb6" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >526 s · 782 voxels</text></g>
+<g><title>Flash IQ3_S (12/10) · referência: 100/100</title>
+<text x="60.0" y="644.0" font-size="17" font-weight="400" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >Flash IQ3_S (12/10) · referência</text>
+<rect x="460" y="627" width="520.0" height="22" rx="4" fill="#5b6370"/>
+<text x="990.0" y="645.0" font-size="18" font-weight="700" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >100/100</text>
+<text x="1120.0" y="644.0" font-size="15" font-weight="400" fill="#a3abb6" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >verificador calibrado com ele</text></g>
+<g><title>Maxwell (24/11) · desclassificado: 55/100</title>
+<text x="60.0" y="680.0" font-size="17" font-weight="400" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >Maxwell (24/11) · desclassificado</text>
+<rect x="460" y="663" width="286.0" height="22" rx="4" fill="#5b6370"/>
+<text x="756.0" y="681.0" font-size="18" font-weight="700" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >55/100</text>
+<text x="1120.0" y="680.0" font-size="15" font-weight="400" fill="#a3abb6" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >8 e 26 min · nenhuma edição no arquivo</text></g>
+<text x="60.0" y="736.0" font-size="15" font-weight="400" fill="#a3abb6" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >Azul = o que ficou em uso ou o próprio Inkling; cinza = arranjo descartado ou comparação.</text>
+<text x="60.0" y="760.0" font-size="15" font-weight="400" fill="#a3abb6" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >O anúncio do fabricante (260,7 tok/s) é do SQ-20 v2 numa placa, com pedido curto e sem o contexto de 64K que o nosso</text>
+<text x="60.0" y="784.0" font-size="15" font-weight="400" fill="#a3abb6" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >agente exige. Com 64K, o modelo não coube numa placa de 16 GB dentro da régua.</text>
+<text x="60.0" y="808.0" font-size="15" font-weight="400" fill="#a3abb6" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >O motor 0.1.71 liga sozinho um modo rápido nas 5060 Ti, que pode mudar as palavras (dá para desligar).</text>
+<text x="60.0" y="832.0" font-size="15" font-weight="400" fill="#a3abb6" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >Fonte: resultados/ink-60.json, ryu/LEIA.md e casos/inkling-2-mini.md deste repositório.</text>
+</svg>
