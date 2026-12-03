@@ -99,7 +99,7 @@ def q_largada(y0, h):
 
 
 def q_pelotao(y0, h, pelotao):
-    s = quadro(2, X2, y0, h, "O PRIMEIRO PELOTÃO", "P4 inteira, 455–460")
+    s = quadro(2, X2, y0, h, "O PRIMEIRO PELOTÃO", "P4 inteira, médias 455–459")
     yy = y0 + 86
     for r in pelotao:
         duas = "/" in r["rodadas"]
@@ -108,7 +108,7 @@ def q_pelotao(y0, h, pelotao):
                    f"{r['motor']} · {placas(r)} · {r['agente']}", abaixo)
         yy += 66
     s += eixo(X2 + 22, yy - 4, PISO_INTEIRA, MAX_INTEIRA, 19)
-    p, _ = paragrafo(X2 + 22, yy + 30, "Cinco pontos separam seis configurações: o pelotão é compacto. O tempo não pontua, "
+    p, _ = paragrafo(X2 + 22, yy + 30, "Quatro pontos separam seis configurações: o pelotão é compacto. O tempo não pontua, "
                      "só serve de limite e desempate. Em vermelho, uma rodada só; em preto, média de duas "
                      "(rodadas iguais já variaram até 8 pontos).", CHARS, 13.5)
     return s + p

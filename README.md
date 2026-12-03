@@ -6,6 +6,8 @@
 >
 > Aqui os modelos são amigos de todo mundo, mas a nota é separada: cada um mostra o que entrega.
 
+![A subida do estúdio, em mangá: o primeiro pelotão de ciclistas puxa a subida (Signal 2 e Flash IQ3_S 459, guardião 456, três com 455), dois foram ficando (452 a 442), o Maxwell caiu e foi desclassificado (DSQ) e o 27B com pensar baixo ficou no laço (417, nenhuma edição).](graficos/subida.png)
+
 
 Bancada de modelos de linguagem locais numa estação doméstica brasileira: **duas RTX 5060 Ti 16 GB** (Blackwell, sm_120, PCIe x8/x8), Ryzen 7 9800X3D, ~60 GB de RAM DDR5, NVMe 990 PRO, monitor na GPU integrada. Tudo roda offline.
 

@@ -73,7 +73,7 @@
 <rect x="563" y="170" width="507" height="600" fill="#fbf7ef" stroke="#111111" stroke-width="3"/>
 <circle cx="567" cy="174" r="17" fill="#d7262e" stroke="#fff" stroke-width="3"/>
 <text x="567.0" y="181.0" font-size="19" font-weight="800" fill="#fff" text-anchor="middle" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >2</text>
-<text x="585.0" y="210.0" font-size="24" font-weight="800" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >O PRIMEIRO PELOTÃO <tspan font-size="14" font-weight="600" fill="#5a5a5a">· P4 inteira, 455–460</tspan></text>
+<text x="585.0" y="210.0" font-size="24" font-weight="800" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >O PRIMEIRO PELOTÃO <tspan font-size="14" font-weight="600" fill="#5a5a5a">· P4 inteira, médias 455–459</tspan></text>
 <line x1="585" y1="222" x2="1048" y2="222" stroke="#111111" stroke-width="2.5"/>
 <text x="585.0" y="256.0" font-size="15" font-weight="400" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" ><tspan font-weight='800'>Signal 2</tspan></text>
 <text x="1048.0" y="256.0" font-size="11" font-weight="600" fill="#5a5a5a" text-anchor="end" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >Strata 0.2.13.1 · uma placa · pi</text>
@@ -122,7 +122,7 @@
 <text x="739.3" y="663.0" font-size="11" font-weight="600" fill="#5a5a5a" text-anchor="middle" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >436</text>
 <text x="893.7" y="663.0" font-size="11" font-weight="600" fill="#5a5a5a" text-anchor="middle" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >455</text>
 <text x="1048.0" y="663.0" font-size="11" font-weight="600" fill="#5a5a5a" text-anchor="middle" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >474</text>
-<text x="585.0" y="682.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >Cinco pontos separam seis configurações: o pelotão é compacto. O</text>
+<text x="585.0" y="682.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >Quatro pontos separam seis configurações: o pelotão é compacto. O</text>
 <text x="585.0" y="700.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >tempo não pontua, só serve de limite e desempate. Em vermelho, uma</text>
 <text x="585.0" y="718.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >rodada só; em preto, média de duas (rodadas iguais já variaram até 8</text>
 <text x="585.0" y="736.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >pontos).</text>
