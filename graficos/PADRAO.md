@@ -32,8 +32,13 @@ quem lê. As artes com fundo próprio (cartaz, teia, caso) saem numa versão só
 
 ## Números honestos
 
-- **A barra começa no piso, e o piso é dito no gráfico:** 145 na P4 curta e 417 na P4 inteira. É o que os testes
-  escondidos já dão sem nenhuma edição. A disputa real fica do piso para cima.
+- **A barra começa no piso, e o piso é dito no gráfico:** 144 na P4 curta e 417 na P4 inteira. É o que deram as duas
+  rodadas que não editaram nenhum arquivo. A disputa real fica do piso para cima.
+- **Ruído antes de ordem:** rodadas iguais variaram até 8 pontos. Diferença dentro do ruído não vira posição, vencedor nem
+  "melhor"; o gráfico agrupa e diz isso.
+- **Condições antigas são marcadas com ✱** (antes de 24/11/2026 17h30).
+- **Nenhuma frase sem número no repositório:** custo, comparação com benchmark de fabricante e qualquer "melhor" só
+  entram com o dado publicado ao lado.
 - **Rodada única é marcada** (vermelho no cartaz, nota no rodapé). Média de duas rodadas mostra as duas.
 - **Toda frase de leitura é conferida contra o `RANKING.md`** antes do commit. Exemplo de erro já corrigido: "nota máxima"
   para um 459, quando houve uma rodada de 460.

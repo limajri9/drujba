@@ -9,7 +9,7 @@ os bugs aparecem pelos códigos A1–B6, nunca por commit, assunto ou caminho.
 import json
 import math
 
-from estilo import (BUGS_CURTA, CINZA, CREME, FONTE_DADOS, MAX_CURTA, MAX_INTEIRA, PAPEL, PISO_CURTA, PISO_INTEIRA,
+from estilo import (BUGS_CURTA, numeros, CINZA, CREME, FONTE_DADOS, MAX_CURTA, MAX_INTEIRA, PAPEL, PISO_CURTA, PISO_INTEIRA,
                     R, SAIDA, SERIE, TINTA, VERMELHO, curto, esc, grupos, notebook, paragrafo, placas, quebra,
                     ranking, texto)
 
@@ -74,9 +74,8 @@ def marcadores(x, y, itens):
 # ---------------------------------------------------------------- os seis quadros
 def q_largada(y0, h):
     s = quadro(1, X1, y0, h, "A LARGADA", "o grid e a régua")
-    total = len(ranking()) + len(notebook())
-    s.append(texto(X1 + 22, y0 + 118, str(total), 64, TINTA, 900))
-    s.append(texto(X1 + 105, y0 + 112, "rodadas no grid: 17 na estação, 2 no notebook", 17, CINZA, 600))
+    s.append(texto(X1 + 22, y0 + 118, str(len(ranking())), 64, TINTA, 900))
+    s.append(texto(X1 + 105, y0 + 112, f"configurações na estação, mais {len(notebook())} no notebook", 17, CINZA, 600))
     bx, by = X1 + 22, y0 + 140
     cw = (BW - 11 * 4) / 12
     for i, b in enumerate([f"A{k}" for k in range(1, 7)] + [f"B{k}" for k in range(1, 7)]):
@@ -89,45 +88,53 @@ def q_largada(y0, h):
                       "(uma hora, máximo 169).", CHARS, 13.5)
     s += p
     p, _ = marcadores(bx, yy + 10, [
-        "VRAM, RAM e CPU até 75% pelo pico (80–85% em alguns MoE, sempre anotado).",
-        "Um modelo nas placas por vez. O vigia derruba a rodada em 83 °C, 350 W por 6 s ou erro de driver.",
-        "Saída igual para todos: 32.768 tokens. Estourou os 15 minutos, conta o que ficou.",
-        "Penalidades: quebrar teste que passava, inventar fato, expor dado, resposta vazia.",
-        "Piso: sem nenhuma edição, os testes escondidos já dão 417 de 474 (145 de 169 na curta). "
-        "A disputa é do piso para cima, e as barras começam ali."])
+        "VRAM, RAM e CPU até 75% pelo pico (80–85% em alguns MoE, anotado), conferidos num ensaio antes da prova.",
+        "Um modelo nas placas por vez. O vigia derruba a rodada em 83 °C, 350 W por 6 s, erro de driver, bomba "
+        "do water cooler parada ou CPU acima de 90 °C.",
+        "Desde 24/11 17h30: energia Performance e saída de 32.768 tokens para todos. Rodadas de antes levam ✱.",
+        "Estourou os 15 minutos, conta o que ficou.",
+        "Piso: duas rodadas que não editaram nada deram 417 de 474 e 144 de 169. As barras começam ali."])
     return s + p
 
 
 def q_pelotao(y0, h, pelotao):
-    s = quadro(2, X2, y0, h, "O PRIMEIRO PELOTÃO", "P4 inteira, médias 455–459")
-    yy = y0 + 86
+    s = quadro(2, X2, y0, h, "O PELOTÃO", "P4 inteira, 442–460: empate no ruído")
+    yy = y0 + 84
     for r in pelotao:
-        duas = "/" in r["rodadas"]
-        abaixo = f"rodadas {r['rodadas'].replace(' ', '')} · {r['minutos'].replace(' ', '')} min" if duas else f"1 rodada · {r['minutos']} min"
-        s += barra(X2 + 22, yy, float(r["media"]), PISO_INTEIRA, MAX_INTEIRA, TINTA if duas else VERMELHO, curto(r),
-                   f"{r['motor']} · {placas(r)} · {r['agente']}", abaixo)
-        yy += 66
-    s += eixo(X2 + 22, yy - 4, PISO_INTEIRA, MAX_INTEIRA, 19)
-    p, _ = paragrafo(X2 + 22, yy + 30, "Quatro pontos separam seis configurações: o pelotão é compacto. O tempo não pontua, "
-                     "só serve de limite e desempate. Em vermelho, uma rodada só; em preto, média de duas "
-                     "(rodadas iguais já variaram até 8 pontos).", CHARS, 13.5)
+        rod = r["rodadas"].replace(" ", "")
+        abaixo = f"rodadas {rod} · {r['minutos'].replace(' ', '')} min" if "/" in rod else f"1 rodada{' ✱' if r['antiga'] else ''} · {r['minutos']} min"
+        s += barra(X2 + 22, yy, float(r["media"]), PISO_INTEIRA, MAX_INTEIRA, VERMELHO if r["antiga"] else TINTA,
+                   curto(r) + (" ✱" if r["antiga"] else ""), f"{r['motor']} · {placas(r)} · {r['agente']}", abaixo, alt=14)
+        yy += 56
+    s += eixo(X2 + 22, yy - 6, PISO_INTEIRA, MAX_INTEIRA, 19)
+    p, _ = paragrafo(X2 + 22, yy + 28, "Do 442 ao 460, tudo cabe no ruído (quadro 3): ainda não há vencedor. Em vermelho (✱), "
+                     "ao menos uma rodada nas condições antigas, incluindo o Signal 2 e o Flash: são os primeiros a "
+                     "refazer, três vezes cada.", CHARS, 13.5)
     return s + p
 
 
-def q_ficando(y0, h, ficando):
-    s = quadro(3, X1, y0, h, "QUEM FOI FICANDO", "o espaço abre")
-    yy = y0 + 86
-    for r in sorted(ficando, key=lambda r: -float(r["media"])):
-        s += barra(X1 + 22, yy, float(r["media"]), PISO_INTEIRA, MAX_INTEIRA, TINTA, curto(r),
-                   f"{r['agente']} · pensar {r['pensar']}", f"{r['minutos']} min")
-        yy += 66
-    s += eixo(X1 + 22, yy - 4, PISO_INTEIRA, MAX_INTEIRA, 19)
-    p, yy = paragrafo(X1 + 22, yy + 30, "O mesmo 27B Q5 do guardião, pelo agente Hermes e sem LoRA, caiu de 456 para 442 e "
-                      "levou o triplo do tempo: o Hermes não resume o contexto quando ele enche. Com a LoRA hermes, "
-                      "o mesmo peso volta a 455.", CHARS, 13.5)
+def q_ruido(y0, h, pelotao):
+    s = quadro(3, X1, y0, h, "O RUÍDO", "a mesma configuração, duas vezes")
+    pares = [r for r in pelotao if "/" in r["rodadas"]]
+    lo, hi = 445, 465
+    sx = lambda v: X1 + 22 + (v - lo) / (hi - lo) * BW
+    yy = y0 + 96
+    for r in pares:
+        a, b = numeros(r["rodadas"])
+        s.append(texto(X1 + 22, yy, f"<tspan font-weight='800'>{esc(curto(r))}</tspan>", 15))
+        s.append(f'<line x1="{X1 + 22}" y1="{yy + 22}" x2="{X1 + 22 + BW}" y2="{yy + 22}" stroke="#d9d2c3" stroke-width="2"/>')
+        s.append(f'<line x1="{sx(min(a, b)):.1f}" y1="{yy + 22}" x2="{sx(max(a, b)):.1f}" y2="{yy + 22}" stroke="{VERMELHO}" stroke-width="5"/>')
+        for v in (a, b):
+            s.append(f'<circle cx="{sx(v):.1f}" cy="{yy + 22}" r="7" fill="{TINTA}" stroke="{CREME}" stroke-width="2"/>')
+            s.append(texto(sx(v), yy + 46, f"{v:g}", 12, TINTA, 700, "middle"))
+        s.append(texto(X1 + 22 + BW, yy, f"{abs(a - b):g} pontos", 13, VERMELHO, 800, "end"))
+        yy += 70
+    p, yy = paragrafo(X1 + 22, yy + 6, "Três pares medidos: cerca de 4 pontos de desvio por rodada. Com tão poucos pares, "
+                      "diferenças abaixo de 10 a 17 pontos não se distinguem. Por isso o ranking agrupa em vez de "
+                      "numerar posições.", CHARS, 13.5)
     s += p
-    p, _ = paragrafo(X1 + 22, yy + 8, "A LoRA pi-adapted sem pensar perdeu 5 pontos para o mesmo peso pensando: no nosso "
-                     "código, economizar tokens custou acerto.", CHARS, 13.5)
+    p, _ = paragrafo(X1 + 22, yy + 10, "O que se separa é o tempo: o 27B sem LoRA pelo agente Hermes levou 153 min; com a "
+                     "LoRA hermes, 34 e 61 min.", CHARS, 13.5)
     return s + p
 
 
@@ -142,11 +149,11 @@ def q_laco(y0, h, laco):
     s.append(texto(X2 + 170, y0 + 208, "igual nos dois agentes: pi e Hermes", 14, CINZA, 600))
     s.append(f'<rect x="{X2 + 22}" y="{y0 + 232}" width="{BW}" height="36" fill="url(#hach)" stroke="{VERMELHO}" stroke-width="2"/>')
     s.append(texto(X2 + 22 + BW / 2, y0 + 256, "lê arquivos → enche os 64K → resume → recomeça", 16, TINTA, 800, "middle"))
-    p, yy = paragrafo(X2 + 22, y0 + 300, "Com pensar baixo, o 27B sem LoRA entra em laço e nunca edita o arquivo: 417 é "
-                      "exatamente o piso, o que já passava. Com pensar médio, o mesmo peso vira o guardião (456). "
-                      "Pensar não é enfeite: é o motor da edição.", CHARS, 13.5)
+    p, yy = paragrafo(X2 + 22, y0 + 300, "Com pensar baixo, o 27B sem LoRA entra em laço e nunca edita um arquivo. É o único "
+                      "resultado que se separa de todos os outros, e é dessas duas rodadas que vem o piso: 417 é só o que "
+                      "já passava. Com pensar médio, o mesmo peso faz 460 e 452 (o guardião).", CHARS, 13.5)
     s += p
-    s.append(texto(X2 + 22, yy + 10, f"P4 curta: {laco['curta']}/169, abaixo do piso de 145.", 13.5, TINTA, 700))
+    s.append(texto(X2 + 22, yy + 10, f"P4 curta: {laco['curta']}/169, também o piso.", 13.5, TINTA, 700))
     return s
 
 
@@ -156,45 +163,45 @@ def q_dsq(y0, h, d):
              f'stroke="{VERMELHO}" stroke-width="4"/>' + texto(50, 33, "DSQ", 28, VERMELHO, 900, "middle") + "</g>")
     yy = y0 + 86
     s.append(texto(X1 + 22, yy, esc(f"{d['motor']} · {placas(d)}"), 13, CINZA, 600))
-    s += barra(X1 + 22, yy + 26, float(d["curta"]), 140, MAX_CURTA, "url(#hachv)", "P4 curta", "último do grid")
+    s += barra(X1 + 22, yy + 26, float(d["curta"]), 140, MAX_CURTA, "url(#hachv)", "P4 curta ✱", "2 pontos acima do piso")
     s += barra(X1 + 22, yy + 74, 55, 0, 100, "url(#hachv)", "Ryū (criação, 0–100)", "duas tentativas: 8 e 26 min")
     p, _ = marcadores(X1 + 22, yy + 140, [
         "Estabilidade passou: 0 erro de driver em ~65 min com a tela na GPU integrada.",
-        "Em 3 dos 4 bugs da curta mudou uma linha e estourou o tempo.",
-        "No Ryū, a resposta acabou no limite de tokens sem escrever nada no arquivo.",
-        "Não seguiu para as próximas etapas. Caso completo, com os nossos erros: casos/maxwell.md."])
+        "Na curta, em 3 dos 4 bugs não editou nada e estourou o tempo; no A4 mudou 44 linhas e ganhou 2 testes.",
+        "No Ryū, as duas respostas acabaram no limite de tokens sem escrever no arquivo (a 2ª já com 32.768).",
+        "A curta foi nas condições antigas (✱): merece nova rodada. Caso completo: casos/maxwell.md."])
     return s + p
 
 
 def q_curta(y0, h, curta):
     s = quadro(6, X2, y0, h, "SÓ A CURTA", "1 hora, máximo 169")
-    linhas = [(curto(r), int(r["curta"]), f"{r['motor']} · {placas(r)}", TINTA) for r in curta]
+    linhas = [(curto(r) + " ✱", float(r["curta"]), f"{r['motor']} · {placas(r)}", TINTA) for r in curta]
     linhas += [(m["nome"] + " · notebook", m["curta"], f"MacBook Pro 24 GB · {m['seg'] / 60:.0f} min", VERMELHO) for m in notebook()]
     yy = y0 + 84
     for nome, nota, direita, cor in sorted(linhas, key=lambda t: -t[1]):
         s += barra(X2 + 22, yy, nota, PISO_CURTA, MAX_CURTA, cor, nome, direita, alt=12)
         yy += 34
-    s += eixo(X2 + 22, yy - 6, PISO_CURTA, MAX_CURTA, 6)
-    p, _ = paragrafo(X2 + 22, yy + 26, "Em vermelho, o notebook sem placa de vídeo: igualou o MiniCPM da estação. Sem P4 "
-                     "inteira, a curta separa pouco (156–159): quem decide é a inteira repetida.", CHARS, 13)
+    s += eixo(X2 + 22, yy - 6, PISO_CURTA, MAX_CURTA, 5)
+    p, _ = paragrafo(X2 + 22, yy + 26, "Uma rodada cada. Em vermelho, o notebook sem placa de vídeo. De 156 a 159, a curta "
+                     "não separa ninguém: serve de peneira para a P4 inteira, não de ranking.", CHARS, 13)
     return s + p
 
 
 def chegada(y0):
     h = 210
     s = [f'<rect x="24" y="{y0}" width="{W_CARTAZ - 48}" height="{h}" fill="{TINTA}"/>',
-         texto(48, y0 + 40, f'A CHEGADA <tspan fill="{VERMELHO}">ж</tspan> — o que a corrida ensinou até aqui', 24, "#fff", 800)]
-    licoes = ["Signal 2: 459 em 40 min, o melhor custo-benefício (uma rodada).",
-              "Guardião 27B Q5, sem LoRA, pensando médio: a maior média entre os 27B em duas rodadas (460/452).",
-              "Hy4-Flash resolve mais bugs por inteiro (8), mas leva o triplo do tempo do Signal 2.",
-              "Duas rodadas iguais variaram até 8 pontos: decisão só com P4 inteira repetida.",
-              "Um notebook de 24 GB, sem placa de vídeo, fez 159 na curta com um 35B em 4 bits.",
-              "Benchmarks de fabricante (SWE-bench, Terminal Bench) não previram a ordem deste ranking."]
+         texto(48, y0 + 40, f'A CHEGADA <tspan fill="{VERMELHO}">ж</tspan> — o que dá para afirmar até aqui', 24, "#fff", 800)]
+    licoes = ["Só o laço se separa: pensando baixo, o 27B não edita nada (417, o piso).",
+              "Do 442 ao 460, as diferenças cabem no ruído: ainda não há vencedor na P4 inteira.",
+              "Rodadas iguais variaram 2, 4 e 8 pontos: decidir pede a P4 inteira três vezes.",
+              "Signal 2 e Flash (459) têm uma rodada só, nas condições antigas: são os primeiros a refazer.",
+              "O agente pesa no tempo: o mesmo 27B levou 153 min pelo Hermes sem LoRA e 34–61 com a LoRA hermes.",
+              "Um notebook de 24 GB, sem placa de vídeo, fez 159 na curta com um 35B em 4 bits (uma rodada)."]
     for i, licao in enumerate(licoes):
         x, y = (48 if i < 3 else W_CARTAZ / 2 + 10), y0 + 74 + (i % 3) * 40
         s.append(f'<path d="M{x},{y - 9} l8,4.5 l-8,4.5 z" fill="{VERMELHO}"/>')
         s += [texto(x + 16, y + j * 17, esc(l), 14, "#f2f2f2", 600) for j, l in enumerate(quebra(licao, 64))]
-    s.append(texto(48, y0 + h - 14, "Fonte: RANKING.md, resultados-mac/ e casos/ deste repositório · notas públicas; bugs e testes "
+    s.append(texto(48, y0 + h - 14, "Fonte: RANKING.md, resultados/, resultados-mac/ e casos/ deste repositório · bugs e testes "
                    "privados · amizade é amizade, mas o tabaco é separado", 11.5, "#a8a8a8", 600))
     return s, y0 + h
 
@@ -202,16 +209,16 @@ def chegada(y0):
 def corrida():
     g = grupos()
     s = cabeca_svg(W_CARTAZ, "{H}", "drujba: a corrida, explicada",
-                   "Infográfico em seis quadros: a régua, o primeiro pelotão da P4 inteira, quem foi ficando, o laço do "
-                   "pensar baixo, o desclassificado e quem só correu a P4 curta, incluindo o notebook sem placa de vídeo.", PAPEL)
+                   "Infográfico em seis quadros: a régua, o pelotão da P4 inteira (442 a 460, empatado no ruído), o ruído "
+                   "medido em rodadas repetidas, o laço do pensar baixo, o desclassificado e quem só correu a P4 curta.", PAPEL)
     s.append(f'<rect x="24" y="24" width="{W_CARTAZ - 48}" height="112" fill="{TINTA}"/>')
     s.append(texto(48, 84, f'DRUJBA <tspan fill="{VERMELHO}">ж</tspan> — A CORRIDA, EXPLICADA', 36, "#fff", 800))
     s.append(texto(48, 114, "Quem entrega trabalho certo numa máquina que um pequeno negócio consegue ter · "
                    "2× RTX 5060 Ti 16 GB · tudo offline", 16, "#e6e6e6", 600))
-    y1, h1 = 170, 600
+    y1, h1 = 170, 740
     s += q_largada(y1, h1) + q_pelotao(y1, h1, g["pelotao"])
     y3, h3 = y1 + h1 + 34, 470
-    s += q_ficando(y3, h3, g["ficando"]) + q_laco(y3, h3, g["laco"][0])
+    s += q_ruido(y3, h3, g["pelotao"]) + q_laco(y3, h3, g["laco"][0])
     y5, h5 = y3 + h3 + 34, 470
     s += q_dsq(y5, h5, g["dsq"][0]) + q_curta(y5, h5, g["curta"])
     fim, base = chegada(y5 + h5 + 34)
@@ -221,21 +228,20 @@ def corrida():
 
 # ---------------------------------------------------------------- a teia
 FUNDO_T, TXT_T, TXT2_T, LINHA_T = "#1f242c", "#f0f6fc", "#9aa4b1", "#4a5361"
-# ordem da legenda = ordem da paleta validada (adjacentes passam no daltonismo); notebook é laranja em todos os gráficos
-LEGENDA = [("curta", "só a curta (1 h)"), ("notebook", "notebook 24 GB, sem placa"), ("pelotao", "P4 inteira · pelotão"),
-           ("ryu", "Ryū · criação"), ("dsq", "desclassificado"), ("ficando", "foram ficando"), ("laco", "o laço (pensar baixo)")]
+# cor = posição na paleta validada (estilo.SERIE); notebook é laranja em todos os gráficos
+LEGENDA = [("curta", "só a curta (1 h)", 0), ("notebook", "notebook 24 GB, sem placa", 1), ("pelotao", "P4 inteira · pelotão", 2),
+           ("ryu", "Ryū · criação", 3), ("dsq", "desclassificado", 4), ("laco", "o laço (pensar baixo)", 6)]
 
 
 def nos_da_teia():
     g = grupos()
-    nos = {k: [] for k, _ in LEGENDA}
-    nos["pelotao"] = [(curto(r), float(r["media"]), MAX_INTEIRA) for r in g["pelotao"]]
+    nos = {k: [] for k, _, _ in LEGENDA}
+    nos["pelotao"] = [(curto(r) + (" ✱" if r["antiga"] else ""), float(r["media"]), MAX_INTEIRA) for r in g["pelotao"]]
     nos["ryu"] = [("Flash IQ3_S (ref.)", 100, 100), ("27B Q5 + think-pi", 100, 100), ("Inkling 2 Mini", 100, 100), ("Maxwell", 55, 100)]
-    nos["curta"] = [(curto(r), int(r["curta"]), MAX_CURTA) for r in sorted(g["curta"], key=lambda r: -int(r["curta"]))]
+    nos["curta"] = [(curto(r) + " ✱", float(r["curta"]), MAX_CURTA) for r in sorted(g["curta"], key=lambda r: -float(r["curta"]))]
     nos["notebook"] = [(m["nome"], m["curta"], MAX_CURTA) for m in notebook()]
-    nos["dsq"] = [("Maxwell", int(r["curta"]), MAX_CURTA) for r in g["dsq"]]
+    nos["dsq"] = [("Maxwell ✱", float(r["curta"]), MAX_CURTA) for r in g["dsq"]]
     nos["laco"] = [(f"27B Q5 · {r['agente']}", float(r["media"]), MAX_INTEIRA) for r in g["laco"]]
-    nos["ficando"] = [(curto(r), float(r["media"]), MAX_INTEIRA) for r in sorted(g["ficando"], key=lambda r: -float(r["media"]))]
     return nos
 
 
@@ -254,10 +260,10 @@ def lado(itens, cx, cy, rx, ry, sinal):
 
 def teia():
     W, H, cx, cy, rx, ry = 1700, 1520, 850, 830, 600, 520
-    cor = dict(zip([k for k, _ in LEGENDA], SERIE["escuro"]))
+    cor = {k: SERIE["escuro"][i] for k, _, i in LEGENDA}
     nos = nos_da_teia()
     esquerda, direita = [], []
-    for k in ("pelotao", "ficando", "laco"):
+    for k in ("pelotao", "laco"):
         esquerda += [(k, *n) for n in nos[k]] + [None]
     for k in ("ryu", "curta", "notebook", "dsq"):
         direita += [(k, *n) for n in nos[k]] + [None]
@@ -269,7 +275,7 @@ def teia():
          texto(70, 156, "2× RTX 5060 Ti 16 GB e um notebook de 24 GB · tudo offline · tamanho do ponto = nota ÷ máximo da prova",
                20, TXT2_T, fonte=FONTE_DADOS)]
     lx = 70
-    for k, nome in LEGENDA:
+    for k, nome, _ in LEGENDA:
         s.append(f'<circle cx="{lx + 8}" cy="{198}" r="8" fill="{cor[k]}"/>')
         s.append(texto(lx + 22, 204, esc(nome), 17, TXT_T, 600, fonte=FONTE_DADOS))
         lx += 34 + 8.6 * len(nome) + 18
@@ -286,8 +292,8 @@ def teia():
     s.append(f'<circle cx="{cx}" cy="{cy}" r="100" fill="#f6f7f9"/>')
     s.append(texto(cx, cy + 22, "ж", 88, TINTA, 900, "middle", FONTE_DADOS))
     s.append(texto(cx, cy + 60, "DRUJBA", 22, TINTA, 800, "middle", FONTE_DADOS, 'letter-spacing="4"'))
-    s.append(texto(70, H - 60, "P4 inteira máx. 474 · curta máx. 169 · Ryū máx. 100 · Signal 2 e Flash: 1 rodada; guardião, "
-                   "think-pi e hermes: média de 2", 17, TXT2_T, fonte=FONTE_DADOS))
+    s.append(texto(70, H - 60, "P4 inteira máx. 474 · curta máx. 169 · Ryū máx. 100 · do 442 ao 460: empate no ruído · "
+                   "✱ = condições antigas (antes de 24/11 17h30)", 17, TXT2_T, fonte=FONTE_DADOS))
     s.append(texto(70, H - 30, "Fonte: RANKING.md, resultados-mac/ e ryu/LEIA.md deste repositório", 17, TXT2_T, fonte=FONTE_DADOS))
     return "\n".join(s + ["</svg>"])
 

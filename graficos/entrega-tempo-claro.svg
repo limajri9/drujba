@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="490" viewBox="0 0 900 490" role="img" aria-labelledby="t d" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="510" viewBox="0 0 900 510" role="img" aria-labelledby="t d" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
 <title id="t">P4 inteira: entrega contra tempo</title><desc id="d">Média da P4 inteira (12 bugs, máximo 474) contra os minutos gastos. Melhor é alto e à esquerda.</desc>
-<rect width="900" height="490" fill="#ffffff"/>
+<rect width="900" height="510" fill="#ffffff"/>
 <text x="24" y="34" font-size="19" font-weight="600" fill="#1f2328">P4 inteira: quanto entrega e quanto demora</text>
-<text x="24" y="58" font-size="13" fill="#59636e">12 bugs reais, máximo 474. Média das rodadas (duas, quando houve). Melhor fica no alto e à esquerda.</text>
+<text x="24" y="58" font-size="13" fill="#59636e">12 bugs reais, máximo 474. Média das rodadas (duas, quando houve). Notas a menos de 10 pontos uma da outra estão empatadas no ruído.</text>
 <line x1="90" y1="400.0" x2="860" y2="400.0" stroke="#d1d9e0" stroke-width="1"/>
 <text x="82" y="404.0" font-size="12" text-anchor="end" fill="#59636e">440</text>
 <line x1="90" y1="345.5" x2="860" y2="345.5" stroke="#d1d9e0" stroke-width="1"/>
@@ -28,31 +28,32 @@
 <text x="475.0" y="444" font-size="12" text-anchor="middle" fill="#59636e">minutos para os 12 bugs (limite: 15 por bug)</text>
 <text transform="translate(28 250.0) rotate(-90)" font-size="12" text-anchor="middle" fill="#59636e">média de testes escondidos (de 474)</text>
 <g><title>Signal 2: média 459.0 de 474 em 40 min</title>
-<circle cx="282.5" cy="140.9" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="282.5" cy="140.9" r="5" fill="#ffffff" stroke="#257de0" stroke-width="2.5"/>
 <text x="272.5" y="144.9" font-size="12.5" text-anchor="end" fill="#1f2328">Signal 2</text></g>
 <g><title>Flash IQ3_S: média 459.0 de 474 em 70 min</title>
-<circle cx="426.9" cy="140.9" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="426.9" cy="140.9" r="5" fill="#ffffff" stroke="#257de0" stroke-width="2.5"/>
 <text x="436.9" y="144.9" font-size="12.5" text-anchor="start" fill="#1f2328">Flash IQ3_S</text></g>
 <g><title>Guardião 27B Q5: média 456.0 de 474 em 54 min</title>
 <circle cx="347.5" cy="181.8" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
 <text x="357.5" y="179.8" font-size="12.5" text-anchor="start" fill="#1f2328">Guardião 27B Q5</text></g>
 <g><title>27B Q5 + think-pi: média 455.0 de 474 em 51 min</title>
-<circle cx="335.4" cy="195.5" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="335.4" cy="195.5" r="5" fill="#ffffff" stroke="#257de0" stroke-width="2.5"/>
 <text x="345.4" y="209.5" font-size="12.5" text-anchor="start" fill="#1f2328">27B Q5 + think-pi</text></g>
 <g><title>27B Q5 + hermes: média 455.0 de 474 em 48 min</title>
 <circle cx="318.6" cy="195.5" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
 <text x="308.6" y="199.5" font-size="12.5" text-anchor="end" fill="#1f2328">27B Q5 + hermes</text></g>
 <g><title>Hy4-Flash: média 455.0 de 474 em 120 min</title>
-<circle cx="667.5" cy="195.5" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="667.5" cy="195.5" r="5" fill="#ffffff" stroke="#257de0" stroke-width="2.5"/>
 <text x="677.5" y="199.5" font-size="12.5" text-anchor="start" fill="#1f2328">Hy4-Flash</text></g>
 <g><title>27B Q4 sem LoRA: média 452.0 de 474 em 59 min</title>
-<circle cx="373.9" cy="236.4" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="373.9" cy="236.4" r="5" fill="#ffffff" stroke="#257de0" stroke-width="2.5"/>
 <text x="383.9" y="240.4" font-size="12.5" text-anchor="start" fill="#1f2328">27B Q4 sem LoRA</text></g>
 <g><title>27B Q4 + pi-adapted: média 447.0 de 474 em 56 min</title>
-<circle cx="359.5" cy="304.5" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="359.5" cy="304.5" r="5" fill="#ffffff" stroke="#257de0" stroke-width="2.5"/>
 <text x="369.5" y="308.5" font-size="12.5" text-anchor="start" fill="#1f2328">27B Q4 + pi-adapted</text></g>
 <g><title>27B Q5 sem LoRA · Hermes: média 442.0 de 474 em 153 min</title>
 <circle cx="826.3" cy="372.7" r="5.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
 <text x="816.3" y="376.7" font-size="12.5" text-anchor="end" fill="#1f2328">27B Q5 sem LoRA · Hermes</text></g>
-<text x="24" y="478" font-size="11.5" fill="#59636e">Estação com 2× RTX 5060 Ti 16 GB, agente pi salvo indicação. Rodadas que travaram ficam fora (ver RANKING.md).</text>
+<text x="24" y="480" font-size="11.5" fill="#59636e">Ponto cheio: rodadas nas condições atuais. Ponto vazado: ao menos uma rodada nas condições antigas (antes de 24/11 17h30), a refazer.</text>
+<text x="24" y="498" font-size="11.5" fill="#59636e">Estação com 2× RTX 5060 Ti 16 GB, agente pi salvo indicação. Fora: as rodadas que travaram (417, o piso). Ver RANKING.md.</text>
 </svg>

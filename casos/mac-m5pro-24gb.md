@@ -20,8 +20,9 @@ Referências da estação nos mesmos 4 bugs: Hy4 168 · Flash IQ3_S 166 · Signa
 27B 159 · **Inkling SQ-20 158** · Flash UD-Q4 158. **No notebook, o MiniCPM em 4 bits igualou a nota da estação em
 6 bits, no dobro do tempo, sem placa de vídeo e sem roteador treinado.**
 
-**Piso da régua:** sem mexer em nada, os testes escondidos já passam 16 + 75 + 8 + 46 = **145** dos 169 (validado nos
-commits dos bugs). A disputa real da P4 curta é de 145 a 169.
+**Piso da régua:** sem mexer em nada, os testes escondidos já passam 16 + 75 + 8 + 46 = **145** dos 169 (medido direto nos
+commits dos bugs). Na estação, as duas rodadas que não editaram nada deram 144: um teste do B6 oscila (45 ou 46).
+As barras começam no menor valor, 144.
 
 ## O que aprendemos (em ordem de dor)
 

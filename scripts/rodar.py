@@ -3,7 +3,7 @@
 import json,os,re,shutil,subprocess as sp,sys,tarfile,time
 from pathlib import Path
 R=Path(__file__).parent; rot,prov,mod=sys.argv[1:4]; T=json.load(open(R/os.environ.get('TAREFAS','tarefas.json'))); casos=sys.argv[4:] or list(T)
-REPO=Path.home()/os.environ.get('REPO_ALVO','repo-a'); DT=os.environ.get('DIR_T','t'); TETO=int(os.environ.get('TETO','1500'))
+REPO=Path.home()/os.environ.get('REPO_ALVO','repo-a'); DT=os.environ.get('DIR_T','t'); TETO=int(os.environ.get('TETO','900'))  # 15 min por bug, a régua do ranking
 def g(*a): return sp.run(['git','-C',str(REPO),*a],capture_output=True)
 def arvore(h,d):
     shutil.rmtree(d,ignore_errors=True); d.mkdir(parents=True)

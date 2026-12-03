@@ -10,9 +10,11 @@ from pathlib import Path
 R = Path(__file__).resolve().parent.parent
 SAIDA = R / "graficos"
 
-# Pisos: o que os testes escondidos já dão sem nenhuma edição. As barras de nota começam neles.
+# Pisos: duas rodadas que não editaram nada (o laço) deram 417 e 144, iguais. As barras de nota começam neles.
+RUIDO = "rodadas iguais variaram 2, 4 e 8 pontos: diferenças abaixo de 10 a 17 pontos não se distinguem"
+ANTIGA = "✱"  # rodada nas condições antigas (antes de 24/11 17h30: energia Balanced, limite de saída por provedor)
 PISO_INTEIRA, MAX_INTEIRA = 417, 474
-PISO_CURTA, MAX_CURTA = 145, 169
+PISO_CURTA, MAX_CURTA = 144, 169
 BUGS_CURTA = ("A1", "A3", "A4", "B6")
 SEM_NOTA = ("—", "")
 
@@ -38,15 +40,22 @@ NOMES = [("Signal 2", "Signal 2"), ("Qwen3.8-Flash-Next IQ3_S", "Flash IQ3_S"), 
          ("Inkling", "Inkling 2 Mini"), ("K2", "K2 Horizon"), ("Hemmingway", "Hemmingway-1"), ("Maxwell", "Maxwell")]
 
 
+def numeros(texto):
+    """'460 / 452✱' -> [460.0, 452.0]; '—' -> []."""
+    return [float(x.strip().rstrip(ANTIGA)) for x in texto.split("/") if x.strip().rstrip(ANTIGA) not in SEM_NOTA]
+
+
 def ranking():
-    """Linhas do RANKING.md como dicionários (texto cru de cada coluna)."""
+    """Linhas do RANKING.md como dicionários (texto cru de cada coluna, mais curta_media e antiga)."""
     out = []
     for linha in (R / "RANKING.md").read_text().splitlines():
         c = [x.strip() for x in linha.split("|")]
-        if len(c) < 12 or not c[1].isdigit():
+        if len(c) < 12 or c[1] not in ("pelotão", "laço", "só a curta", "fora"):
             continue
-        out.append(dict(modelo=c[2], motor=c[3], placas=c[4], pensar=c[5], agente=c[6], rodadas=c[7],
-                        media=c[8], inteiros=c[9], minutos=c[10], curta=c[11]))
+        cs = numeros(c[11])
+        out.append(dict(grupo=c[1], modelo=c[2], motor=c[3], placas=c[4], pensar=c[5], agente=c[6], rodadas=c[7],
+                        media=c[8], inteiros=c[9], minutos=c[10], curta=f"{sum(cs) / len(cs):g}" if cs else "—",
+                        curta_rodadas=c[11], antiga=ANTIGA in c[7] or (c[7] in SEM_NOTA and ANTIGA in c[11])))
     return out
 
 
@@ -87,19 +96,11 @@ def placas(r):
 
 
 def grupos():
-    """Situação de cada rodada da estação: pelotão, ficando, laço, desclassificado ou só a curta."""
-    g = dict(pelotao=[], ficando=[], laco=[], dsq=[], curta=[])
+    """Grupos do RANKING.md: pelotão (empatado no ruído), laço, só a curta e fora."""
+    g = dict(pelotao=[], laco=[], curta=[], dsq=[])
+    chave = {"pelotão": "pelotao", "laço": "laco", "só a curta": "curta", "fora": "dsq"}
     for r in ranking():
-        if "DESCLASSIFICADO" in r["modelo"]:
-            g["dsq"].append(r)
-        elif "TRAVOU" in r["modelo"]:
-            g["laco"].append(r)
-        elif not tem_nota(r["media"]):
-            g["curta"].append(r)
-        elif float(r["media"]) >= 455:
-            g["pelotao"].append(r)
-        else:
-            g["ficando"].append(r)
+        g[chave[r["grupo"]]].append(r)
     return g
 
 

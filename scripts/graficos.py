@@ -47,9 +47,8 @@ def barra(x, y, w, h, cor):
 
 def grafico_curta(tema):
     t = TEMAS[tema]
-    rk = [r for r in ler_ranking() if r["curta"].isdigit() and int(r["curta"]) >= PISO
-          and "DESCLASSIFICADO" not in r["modelo"] and "TRAVOU" not in r["modelo"]]
-    itens = [dict(nome=rotulo(r), nota=int(r["curta"]), onde="estacao") for r in rk]
+    rk = [r for r in ler_ranking() if r["grupo"] in ("pelotão", "só a curta")]
+    itens = [dict(nome=rotulo(r) + (" ✱" if r["antiga"] else ""), nota=float(r["curta"]), onde="estacao") for r in rk]
     itens += [dict(nome=m["nome"] + " (notebook 24 GB)", nota=m["curta"], onde="notebook") for m in notebook()]
     itens.sort(key=lambda i: (-i["nota"], i["onde"] != "estacao", i["nome"]))
 
@@ -58,11 +57,11 @@ def grafico_curta(tema):
     H = TOPO + LIN * len(itens) + 86
     escala = LARG / (MAX_CURTA - PISO)
     s = svg_abre(W, H, tema, "P4 curta: pontos acima do piso",
-                 "Nota de cada modelo nos quatro bugs que mais separam (máximo 169). A barra começa no piso de 145, "
-                 "o que os testes escondidos já dão sem nenhuma correção.")
+                 "Nota de cada modelo nos quatro bugs da P4 curta (máximo 169). A barra começa no piso de 144, "
+                 "o que deram as duas rodadas que não editaram nada.")
     s.append(f'<text x="24" y="34" font-size="19" font-weight="600" fill="{t["texto"]}">P4 curta: o que cada modelo conquista acima do piso</text>')
-    s.append(f'<text x="24" y="58" font-size="13" fill="{t["texto2"]}">4 bugs reais, testes escondidos, 15 min por bug. Máximo 169. A barra começa em 145: '
-             f'é o que passa sem mexer em nada.</text>')
+    s.append(f'<text x="24" y="58" font-size="13" fill="{t["texto2"]}">4 bugs reais, testes escondidos, 15 min por bug. Máximo 169. A barra começa em 144: '
+             f'o que deram as rodadas sem nenhuma edição.</text>')
     # legenda
     lx = 24
     for chave, txt in (("estacao", "estação: 2× RTX 5060 Ti 16 GB"), ("notebook", "notebook: MacBook Pro M5 Pro 24 GB, sem placa de vídeo")):
@@ -81,12 +80,12 @@ def grafico_curta(tema):
         y = TOPO + k * LIN + (LIN - BAR) / 2
         w = (i["nota"] - PISO) * escala
         nome = i["nome"] if len(i["nome"]) <= 58 else i["nome"][:56] + "…"
-        s.append(f'<g><title>{escape(i["nome"])}: {i["nota"]} de 169 (+{i["nota"] - PISO} acima do piso)</title>')
+        s.append(f'<g><title>{escape(i["nome"])}: {i["nota"]:g} de 169 (+{i["nota"] - PISO:g} acima do piso)</title>')
         s.append(f'<text x="{ESQ - 10}" y="{y + BAR - 2}" font-size="12.5" text-anchor="end" fill="{t["texto"]}">{escape(nome)}</text>')
         s.append(barra(ESQ, y, w, BAR, t[i["onde"]]))
-        s.append(f'<text x="{ESQ + w + 6:.1f}" y="{y + BAR - 2}" font-size="12.5" fill="{t["texto"]}">{i["nota"]}</text></g>')
-    s.append(f'<text x="24" y="{H - 28}" font-size="11.5" fill="{t["texto2"]}">Uma rodada por modelo: duas rodadas iguais já variaram até 8 pontos na P4 inteira.</text>')
-    s.append(f'<text x="24" y="{H - 12}" font-size="11.5" fill="{t["texto2"]}">Fora do gráfico: rodadas que travaram e o modelo desclassificado (ver RANKING.md).</text>')
+        s.append(f'<text x="{ESQ + w + 6:.1f}" y="{y + BAR - 2}" font-size="12.5" fill="{t["texto"]}">{i["nota"]:g}</text></g>')
+    s.append(f'<text x="24" y="{H - 28}" font-size="11.5" fill="{t["texto2"]}">✱ = ao menos uma rodada nas condições antigas (antes de 24/11 17h30). Com duas rodadas, a média. Poucos pontos de diferença são ruído.</text>')
+    s.append(f'<text x="24" y="{H - 12}" font-size="11.5" fill="{t["texto2"]}">Fora do gráfico: as rodadas que travaram (144, o piso) e o modelo desclassificado (ver RANKING.md).</text>')
     s.append("</svg>")
     return "\n".join(s)
 
@@ -102,9 +101,9 @@ POS = {
 
 def grafico_entrega(tema):
     t = TEMAS[tema]
-    pts = [dict(nome=curto(r), media=float(r["media"]), min=media_minutos(r["minutos"]), rodadas=r["media"])
-           for r in ler_ranking() if tem_nota(r["media"]) and "TRAVOU" not in r["modelo"]]
-    W, H = 900, 490
+    pts = [dict(nome=curto(r), media=float(r["media"]), min=media_minutos(r["minutos"]), antiga=r["antiga"])
+           for r in ler_ranking() if tem_nota(r["media"]) and r["grupo"] == "pelotão"]
+    W, H = 900, 510
     X0, X1, Y0, Y1 = 90, 860, 100, 400
     XMAX, YMIN, YMAX = 160, 440, 462
     sx = lambda v: X0 + v / XMAX * (X1 - X0)
@@ -113,7 +112,7 @@ def grafico_entrega(tema):
                  "Média da P4 inteira (12 bugs, máximo 474) contra os minutos gastos. Melhor é alto e à esquerda.")
     s.append(f'<text x="24" y="34" font-size="19" font-weight="600" fill="{t["texto"]}">P4 inteira: quanto entrega e quanto demora</text>')
     s.append(f'<text x="24" y="58" font-size="13" fill="{t["texto2"]}">12 bugs reais, máximo 474. Média das rodadas (duas, quando houve). '
-             f'Melhor fica no alto e à esquerda.</text>')
+             f'Notas a menos de 10 pontos uma da outra estão empatadas no ruído.</text>')
     for v in range(YMIN, YMAX + 1, 4):
         y = sy(v)
         s.append(f'<line x1="{X0}" y1="{y:.1f}" x2="{X1}" y2="{y:.1f}" stroke="{t["grade"]}" stroke-width="1"/>')
@@ -128,10 +127,15 @@ def grafico_entrega(tema):
         x, y = sx(p["min"]), sy(p["media"])
         dx, dy, anc = POS.get(p["nome"], (10, 4, "start"))
         s.append(f'<g><title>{escape(p["nome"])}: média {p["media"]:.1f} de 474 em {p["min"]:.0f} min</title>')
-        s.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="5.5" fill="{t["estacao"]}" stroke="{t["fundo"]}" stroke-width="2"/>')
+        if p["antiga"]:  # vazado = ao menos uma rodada nas condições antigas
+            s.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="5" fill="{t["fundo"]}" stroke="{t["estacao"]}" stroke-width="2.5"/>')
+        else:
+            s.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="5.5" fill="{t["estacao"]}" stroke="{t["fundo"]}" stroke-width="2"/>')
         s.append(f'<text x="{x + dx:.1f}" y="{y + dy:.1f}" font-size="12.5" text-anchor="{anc}" fill="{t["texto"]}">{escape(p["nome"])}</text></g>')
+    s.append(f'<text x="24" y="{H - 30}" font-size="11.5" fill="{t["texto2"]}">Ponto cheio: rodadas nas condições atuais. Ponto vazado: ao menos uma rodada nas condições antigas '
+             f'(antes de 24/11 17h30), a refazer.</text>')
     s.append(f'<text x="24" y="{H - 12}" font-size="11.5" fill="{t["texto2"]}">Estação com 2× RTX 5060 Ti 16 GB, agente pi salvo indicação. '
-             f'Rodadas que travaram ficam fora (ver RANKING.md).</text>')
+             f'Fora: as rodadas que travaram (417, o piso). Ver RANKING.md.</text>')
     s.append("</svg>")
     return "\n".join(s)
 

@@ -38,6 +38,23 @@ MODELOS = {   # rótulo(s) na bancada -> (nome, motor, placas, pensar, agente). 
 }
 
 
+# Condições: rodadas que começaram depois de 24/11/2026 17h30 já tinham energia Performance (desde 16:58) e o limite de
+# saída igual para todos (32.768). As anteriores, marcadas com ✱, rodaram em Balanced e com o limite de cada provedor.
+# Início = primeiro bug concluído menos até 15 min (horários dos arquivos da bancada).
+ATUAIS = {"gmpi", "gmpi2", "tpq5r2", "herher", "herher2", "gmher", "glpi", "glher"}
+
+# Ruído: rodadas repetidas da mesma configuração (460/452, 453/457, 456/454) dão ~4 pontos de desvio por rodada.
+# Com só três pares, diferenças abaixo de 10 a 17 pontos não se distinguem: o ranking agrupa em vez de numerar.
+
+
+def grupo(nome, media, curta_so):
+    if "DESCLASSIFICADO" in nome:
+        return "fora"
+    if "TRAVOU" in nome:
+        return "laço"
+    return "só a curta" if curta_so else "pelotão"
+
+
 def carregar(rot):
     d = {}
     for pre in ("c", "u9"):
@@ -53,32 +70,46 @@ def main():
     (AQUI / "resultados").mkdir(exist_ok=True)
     linhas = []
     for rots, (nome, motor, placas, pensar, agente) in MODELOS.items():
-        rodadas = []
+        rodadas, conds = [], []
         for r in rots:
             d = carregar(r + "-60")
             if not d:
                 continue
             (AQUI / "resultados" / f"{r}-60.json").write_text(json.dumps(dict(sorted(d.items())), indent=1) + "\n")
             rodadas.append(d)
+            conds.append("" if r in ATUAIS else "✱")
         if not rodadas:
             continue
         def curta(d):
             c = [d[b] for b in CURTA if b in d]
             return sum(x["escondidos"][0] for x in c) if len(c) == 4 else None
-        inteiras = [sum(x["escondidos"][0] for x in d.values()) for d in rodadas if len(d) == 12]
+        inteiras = [f'{sum(x["escondidos"][0] for x in d.values())}{k}' for d, k in zip(rodadas, conds) if len(d) == 12]
         inteiros = [sum(x["escondidos"][0] == x["escondidos"][1] for x in d.values()) for d in rodadas if len(d) == 12]
         minutos = [round(sum(x["seg"] for x in d.values()) / 60) for d in rodadas if len(d) == 12]
-        c = curta(rodadas[0])
-        media = round(sum(inteiras) / len(inteiras), 1) if inteiras else None
-        linhas.append((media if media is not None else (c or 0) * 474 / 169, nome, motor, placas, pensar, agente, c, inteiras, media, inteiros, minutos))
-    linhas.sort(key=lambda x: -x[0])
+        cs = [f"{curta(d)}{k}" for d, k in zip(rodadas, conds) if curta(d) is not None]
+        notas = [sum(x["escondidos"][0] for x in d.values()) for d in rodadas if len(d) == 12]
+        media = round(sum(notas) / len(notas), 1) if notas else None
+        ordem = media if media is not None else curta(rodadas[0]) * 474 / 169
+        linhas.append((ordem, grupo(nome, media, media is None), nome, motor, placas, pensar, agente, cs, inteiras, media, inteiros, minutos))
+    ordem_grupo = {"pelotão": 0, "laço": 1, "só a curta": 2, "fora": 3}
+    linhas.sort(key=lambda x: (ordem_grupo[x[1]], -x[0]))
     out = ["# Ranking — P4 (bugs reais, testes escondidos, 15 min por bug)", "",
-           "Gerado por `scripts/montar.py`. P4 inteira: 12 bugs, máximo 474. P4 curta: A1, A3, A4, B6, máximo 169. Quem tem duas rodadas mostra as duas e a média.", "",
-           "| # | Modelo | Motor | Placas | Pensar | Agente | P4 inteira (rodadas) | Média | Bugs inteiros | Minutos | P4 curta |",
+           "Gerado por `scripts/montar.py`. P4 inteira: 12 bugs, máximo 474. P4 curta: A1, A3, A4, B6, máximo 169.",
+           "Quem tem duas rodadas mostra as duas e a média.", "",
+           "**Não há posições numeradas, de propósito.** Rodadas repetidas da mesma configuração variaram 2, 4 e 8 pontos "
+           "(cerca de 4 pontos de desvio por rodada). Com só três pares medidos, diferenças abaixo de 10 a 17 pontos não se "
+           "distinguem: todo o pelotão (442–460) está empatado dentro do ruído. Só o laço (417) se separa. "
+           "Dentro de cada grupo, a ordem é só a da média.", "",
+           "**✱ = condições antigas:** a rodada começou antes de 24/11/2026 17h30, com energia Balanced e o limite de saída de "
+           "cada provedor (depois: Performance e 32.768 tokens para todos). Rodadas ✱ precisam ser refeitas antes de comparar.", "",
+           "**Piso:** duas rodadas que não editaram nenhum arquivo (o laço, pelos dois agentes) deram 417 de 474 e 144 de 169, "
+           "iguais. Elas aparecem com 469 testes contados porque 5 testes nem chegam a rodar sem a correção; teste que não roda "
+           "conta como falha. Uma medição dedicada da curta, direto no código dos bugs, deu 145 (um teste do B6 oscila).", "",
+           "| Grupo | Modelo | Motor | Placas | Pensar | Agente | P4 inteira (rodadas) | Média | Bugs inteiros | Minutos | P4 curta (rodadas) |",
            "|---|---|---|---|---|---|---|---|---|---|---|"]
-    for i, (_, nome, motor, placas, pensar, agente, c, inteiras, media, inteiros, minutos) in enumerate(linhas, 1):
-        out.append(f"| {i} | {nome} | {motor} | {placas} | {pensar} | {agente} | {' / '.join(map(str, inteiras)) or '—'} | "
-                   f"{media if media is not None else '—'} | {' / '.join(map(str, inteiros)) or '—'} | {' / '.join(map(str, minutos)) or '—'} | {c if c is not None else '—'} |")
+    for _, g, nome, motor, placas, pensar, agente, cs, inteiras, media, inteiros, minutos in linhas:
+        out.append(f"| {g} | {nome} | {motor} | {placas} | {pensar} | {agente} | {' / '.join(inteiras) or '—'} | "
+                   f"{media if media is not None else '—'} | {' / '.join(map(str, inteiros)) or '—'} | {' / '.join(map(str, minutos)) or '—'} | {' / '.join(cs) or '—'} |")
     (AQUI / "RANKING.md").write_text("\n".join(out) + "\n")
     print("\n".join(out))
 

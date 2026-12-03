@@ -1,18 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="2052" viewBox="0 0 1100 2052" role="img" aria-labelledby="t d">
-<title id="t">drujba: a corrida, explicada</title><desc id="d">Infográfico em seis quadros: a régua, o primeiro pelotão da P4 inteira, quem foi ficando, o laço do pensar baixo, o desclassificado e quem só correu a P4 curta, incluindo o notebook sem placa de vídeo.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="2192" viewBox="0 0 1100 2192" role="img" aria-labelledby="t d">
+<title id="t">drujba: a corrida, explicada</title><desc id="d">Infográfico em seis quadros: a régua, o pelotão da P4 inteira (442 a 460, empatado no ruído), o ruído medido em rodadas repetidas, o laço do pensar baixo, o desclassificado e quem só correu a P4 curta.</desc>
 <defs><pattern id="hach" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#d9d2c3" stroke-width="2"/></pattern><pattern id="hachv" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#d7262e"/><line x1="0" y1="0" x2="0" y2="6" stroke="#8e1118" stroke-width="2.5"/></pattern></defs>
-<rect width="1100" height="2052" fill="#efe9dc"/>
+<rect width="1100" height="2192" fill="#efe9dc"/>
 <rect x="24" y="24" width="1052" height="112" fill="#111111"/>
 <text x="48.0" y="84.0" font-size="36" font-weight="800" fill="#fff" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >DRUJBA <tspan fill="#d7262e">ж</tspan> — A CORRIDA, EXPLICADA</text>
 <text x="48.0" y="114.0" font-size="16" font-weight="600" fill="#e6e6e6" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >Quem entrega trabalho certo numa máquina que um pequeno negócio consegue ter · 2× RTX 5060 Ti 16 GB · tudo offline</text>
-<rect x="36" y="176" width="507" height="600" fill="#111111"/>
-<rect x="30" y="170" width="507" height="600" fill="#fbf7ef" stroke="#111111" stroke-width="3"/>
+<rect x="36" y="176" width="507" height="740" fill="#111111"/>
+<rect x="30" y="170" width="507" height="740" fill="#fbf7ef" stroke="#111111" stroke-width="3"/>
 <circle cx="34" cy="174" r="17" fill="#d7262e" stroke="#fff" stroke-width="3"/>
 <text x="34.0" y="181.0" font-size="19" font-weight="800" fill="#fff" text-anchor="middle" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >1</text>
 <text x="52.0" y="210.0" font-size="24" font-weight="800" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >A LARGADA <tspan font-size="14" font-weight="600" fill="#5a5a5a">· o grid e a régua</tspan></text>
 <line x1="52" y1="222" x2="515" y2="222" stroke="#111111" stroke-width="2.5"/>
-<text x="52.0" y="288.0" font-size="64" font-weight="900" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >20</text>
-<text x="135.0" y="282.0" font-size="17" font-weight="600" fill="#5a5a5a" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >rodadas no grid: 17 na estação, 2 no notebook</text>
+<text x="52.0" y="288.0" font-size="64" font-weight="900" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >18</text>
+<text x="135.0" y="282.0" font-size="17" font-weight="600" fill="#5a5a5a" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >configurações na estação, mais 2 no notebook</text>
 <rect x="52.0" y="310" width="34.9" height="38" fill="#d7262e" stroke="#111111" stroke-width="1.5"/>
 <text x="69.5" y="328.0" font-size="13" font-weight="800" fill="#fff" text-anchor="middle" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >A1</text>
 <text x="69.5" y="341.0" font-size="8.5" font-weight="600" fill="#fff" text-anchor="middle" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >15 min</text>
@@ -54,249 +54,269 @@
 <text x="52.0" y="412.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >passam. Máximo 474. Em vermelho, os 4 da P4 curta (uma hora, máximo</text>
 <text x="52.0" y="430.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >169).</text>
 <path d="M52,449 l8,4.5 l-8,4.5 z" fill="#d7262e"/>
-<text x="68.0" y="458.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >VRAM, RAM e CPU até 75% pelo pico (80–85% em alguns MoE, sempre</text>
-<text x="68.0" y="476.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >anotado).</text>
+<text x="68.0" y="458.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >VRAM, RAM e CPU até 75% pelo pico (80–85% em alguns MoE,</text>
+<text x="68.0" y="476.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >anotado), conferidos num ensaio antes da prova.</text>
 <path d="M52,491 l8,4.5 l-8,4.5 z" fill="#d7262e"/>
 <text x="68.0" y="500.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >Um modelo nas placas por vez. O vigia derruba a rodada em 83 °C,</text>
-<text x="68.0" y="518.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >350 W por 6 s ou erro de driver.</text>
-<path d="M52,533 l8,4.5 l-8,4.5 z" fill="#d7262e"/>
-<text x="68.0" y="542.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >Saída igual para todos: 32.768 tokens. Estourou os 15 minutos,</text>
-<text x="68.0" y="560.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >conta o que ficou.</text>
-<path d="M52,575 l8,4.5 l-8,4.5 z" fill="#d7262e"/>
-<text x="68.0" y="584.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >Penalidades: quebrar teste que passava, inventar fato, expor</text>
-<text x="68.0" y="602.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >dado, resposta vazia.</text>
+<text x="68.0" y="518.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >350 W por 6 s, erro de driver, bomba do water cooler parada ou</text>
+<text x="68.0" y="536.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >CPU acima de 90 °C.</text>
+<path d="M52,551 l8,4.5 l-8,4.5 z" fill="#d7262e"/>
+<text x="68.0" y="560.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >Desde 24/11 17h30: energia Performance e saída de 32.768 tokens</text>
+<text x="68.0" y="578.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >para todos. Rodadas de antes levam ✱.</text>
+<path d="M52,593 l8,4.5 l-8,4.5 z" fill="#d7262e"/>
+<text x="68.0" y="602.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >Estourou os 15 minutos, conta o que ficou.</text>
 <path d="M52,617 l8,4.5 l-8,4.5 z" fill="#d7262e"/>
-<text x="68.0" y="626.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >Piso: sem nenhuma edição, os testes escondidos já dão 417 de 474</text>
-<text x="68.0" y="644.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >(145 de 169 na curta). A disputa é do piso para cima, e as barras</text>
-<text x="68.0" y="662.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >começam ali.</text>
-<rect x="569" y="176" width="507" height="600" fill="#111111"/>
-<rect x="563" y="170" width="507" height="600" fill="#fbf7ef" stroke="#111111" stroke-width="3"/>
+<text x="68.0" y="626.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >Piso: duas rodadas que não editaram nada deram 417 de 474 e 144</text>
+<text x="68.0" y="644.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >de 169. As barras começam ali.</text>
+<rect x="569" y="176" width="507" height="740" fill="#111111"/>
+<rect x="563" y="170" width="507" height="740" fill="#fbf7ef" stroke="#111111" stroke-width="3"/>
 <circle cx="567" cy="174" r="17" fill="#d7262e" stroke="#fff" stroke-width="3"/>
 <text x="567.0" y="181.0" font-size="19" font-weight="800" fill="#fff" text-anchor="middle" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >2</text>
-<text x="585.0" y="210.0" font-size="24" font-weight="800" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >O PRIMEIRO PELOTÃO <tspan font-size="14" font-weight="600" fill="#5a5a5a">· P4 inteira, médias 455–459</tspan></text>
+<text x="585.0" y="210.0" font-size="24" font-weight="800" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >O PELOTÃO <tspan font-size="14" font-weight="600" fill="#5a5a5a">· P4 inteira, 442–460: empate no ruído</tspan></text>
 <line x1="585" y1="222" x2="1048" y2="222" stroke="#111111" stroke-width="2.5"/>
-<text x="585.0" y="256.0" font-size="15" font-weight="400" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" ><tspan font-weight='800'>Signal 2</tspan></text>
-<text x="1048.0" y="256.0" font-size="11" font-weight="600" fill="#5a5a5a" text-anchor="end" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >Strata 0.2.13.1 · uma placa · pi</text>
-<rect x="585" y="262" width="463" height="18" fill="url(#hach)" stroke="#111111" stroke-width="1.5"/>
-<rect x="585" y="262" width="341.2" height="18" fill="#d7262e"/>
-<rect x="928.2" y="264" width="38" height="14" fill="#fbf7ef"/>
-<text x="932.2" y="276.0" font-size="14" font-weight="800" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >459</text>
-<text x="585.0" y="296.0" font-size="11" font-weight="600" fill="#5a5a5a" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >1 rodada · 40 min</text>
-<text x="585.0" y="322.0" font-size="15" font-weight="400" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" ><tspan font-weight='800'>Flash IQ3_S</tspan></text>
-<text x="1048.0" y="322.0" font-size="11" font-weight="600" fill="#5a5a5a" text-anchor="end" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >Strata 0.2.13.1 · uma placa · pi</text>
-<rect x="585" y="328" width="463" height="18" fill="url(#hach)" stroke="#111111" stroke-width="1.5"/>
-<rect x="585" y="328" width="341.2" height="18" fill="#d7262e"/>
-<rect x="928.2" y="330" width="38" height="14" fill="#fbf7ef"/>
-<text x="932.2" y="342.0" font-size="14" font-weight="800" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >459</text>
-<text x="585.0" y="362.0" font-size="11" font-weight="600" fill="#5a5a5a" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >1 rodada · 70 min</text>
-<text x="585.0" y="388.0" font-size="15" font-weight="400" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" ><tspan font-weight='800'>Guardião 27B Q5</tspan></text>
-<text x="1048.0" y="388.0" font-size="11" font-weight="600" fill="#5a5a5a" text-anchor="end" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >llama.cpp 1.0 + MTP · duas placas · pi</text>
-<rect x="585" y="394" width="463" height="18" fill="url(#hach)" stroke="#111111" stroke-width="1.5"/>
-<rect x="585" y="394" width="316.8" height="18" fill="#111111"/>
-<rect x="903.8" y="396" width="38" height="14" fill="#fbf7ef"/>
-<text x="907.8" y="408.0" font-size="14" font-weight="800" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >456</text>
-<text x="585.0" y="428.0" font-size="11" font-weight="600" fill="#5a5a5a" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >rodadas 460/452 · 54/53 min</text>
-<text x="585.0" y="454.0" font-size="15" font-weight="400" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" ><tspan font-weight='800'>27B Q5 + think-pi</tspan></text>
-<text x="1048.0" y="454.0" font-size="11" font-weight="600" fill="#5a5a5a" text-anchor="end" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >llama.cpp 1.0 + MTP · duas placas · pi</text>
-<rect x="585" y="460" width="463" height="18" fill="url(#hach)" stroke="#111111" stroke-width="1.5"/>
-<rect x="585" y="460" width="308.7" height="18" fill="#111111"/>
-<rect x="895.7" y="462" width="38" height="14" fill="#fbf7ef"/>
-<text x="899.7" y="474.0" font-size="14" font-weight="800" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >455</text>
-<text x="585.0" y="494.0" font-size="11" font-weight="600" fill="#5a5a5a" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >rodadas 453/457 · 45/57 min</text>
-<text x="585.0" y="520.0" font-size="15" font-weight="400" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" ><tspan font-weight='800'>27B Q5 + hermes</tspan></text>
-<text x="1048.0" y="520.0" font-size="11" font-weight="600" fill="#5a5a5a" text-anchor="end" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >llama.cpp 1.0 + MTP · duas placas · Hermes</text>
-<rect x="585" y="526" width="463" height="18" fill="url(#hach)" stroke="#111111" stroke-width="1.5"/>
-<rect x="585" y="526" width="308.7" height="18" fill="#111111"/>
-<rect x="895.7" y="528" width="38" height="14" fill="#fbf7ef"/>
-<text x="899.7" y="540.0" font-size="14" font-weight="800" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >455</text>
-<text x="585.0" y="560.0" font-size="11" font-weight="600" fill="#5a5a5a" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >rodadas 456/454 · 34/61 min</text>
-<text x="585.0" y="586.0" font-size="15" font-weight="400" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" ><tspan font-weight='800'>Hy4-Flash</tspan></text>
-<text x="1048.0" y="586.0" font-size="11" font-weight="600" fill="#5a5a5a" text-anchor="end" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >Project Maya v1.1.76 · duas placas · pi</text>
-<rect x="585" y="592" width="463" height="18" fill="url(#hach)" stroke="#111111" stroke-width="1.5"/>
-<rect x="585" y="592" width="308.7" height="18" fill="#d7262e"/>
-<rect x="895.7" y="594" width="38" height="14" fill="#fbf7ef"/>
-<text x="899.7" y="606.0" font-size="14" font-weight="800" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >455</text>
-<text x="585.0" y="626.0" font-size="11" font-weight="600" fill="#5a5a5a" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >1 rodada · 120 min</text>
-<line x1="585" y1="648" x2="1048" y2="648" stroke="#111111" stroke-width="2"/>
-<text x="585.0" y="663.0" font-size="11" font-weight="600" fill="#5a5a5a" text-anchor="middle" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >417</text>
-<text x="739.3" y="663.0" font-size="11" font-weight="600" fill="#5a5a5a" text-anchor="middle" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >436</text>
-<text x="893.7" y="663.0" font-size="11" font-weight="600" fill="#5a5a5a" text-anchor="middle" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >455</text>
-<text x="1048.0" y="663.0" font-size="11" font-weight="600" fill="#5a5a5a" text-anchor="middle" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >474</text>
-<text x="585.0" y="682.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >Quatro pontos separam seis configurações: o pelotão é compacto. O</text>
-<text x="585.0" y="700.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >tempo não pontua, só serve de limite e desempate. Em vermelho, uma</text>
-<text x="585.0" y="718.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >rodada só; em preto, média de duas (rodadas iguais já variaram até 8</text>
-<text x="585.0" y="736.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >pontos).</text>
-<rect x="36" y="810" width="507" height="470" fill="#111111"/>
-<rect x="30" y="804" width="507" height="470" fill="#fbf7ef" stroke="#111111" stroke-width="3"/>
-<circle cx="34" cy="808" r="17" fill="#d7262e" stroke="#fff" stroke-width="3"/>
-<text x="34.0" y="815.0" font-size="19" font-weight="800" fill="#fff" text-anchor="middle" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >3</text>
-<text x="52.0" y="844.0" font-size="24" font-weight="800" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >QUEM FOI FICANDO <tspan font-size="14" font-weight="600" fill="#5a5a5a">· o espaço abre</tspan></text>
-<line x1="52" y1="856" x2="515" y2="856" stroke="#111111" stroke-width="2.5"/>
-<text x="52.0" y="890.0" font-size="15" font-weight="400" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" ><tspan font-weight='800'>27B Q4 sem LoRA</tspan></text>
-<text x="515.0" y="890.0" font-size="11" font-weight="600" fill="#5a5a5a" text-anchor="end" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >pi · pensar medium</text>
-<rect x="52" y="896" width="463" height="18" fill="url(#hach)" stroke="#111111" stroke-width="1.5"/>
-<rect x="52" y="896" width="284.3" height="18" fill="#111111"/>
-<rect x="338.3" y="898" width="38" height="14" fill="#fbf7ef"/>
-<text x="342.3" y="910.0" font-size="14" font-weight="800" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >452</text>
-<text x="52.0" y="930.0" font-size="11" font-weight="600" fill="#5a5a5a" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >59 min</text>
-<text x="52.0" y="956.0" font-size="15" font-weight="400" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" ><tspan font-weight='800'>27B Q4 + pi-adapted</tspan></text>
-<text x="515.0" y="956.0" font-size="11" font-weight="600" fill="#5a5a5a" text-anchor="end" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >pi · pensar desligado</text>
-<rect x="52" y="962" width="463" height="18" fill="url(#hach)" stroke="#111111" stroke-width="1.5"/>
-<rect x="52" y="962" width="243.7" height="18" fill="#111111"/>
-<rect x="297.7" y="964" width="38" height="14" fill="#fbf7ef"/>
-<text x="301.7" y="976.0" font-size="14" font-weight="800" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >447</text>
-<text x="52.0" y="996.0" font-size="11" font-weight="600" fill="#5a5a5a" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >56 min</text>
-<text x="52.0" y="1022.0" font-size="15" font-weight="400" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" ><tspan font-weight='800'>27B Q5 sem LoRA · Hermes</tspan></text>
-<text x="515.0" y="1022.0" font-size="11" font-weight="600" fill="#5a5a5a" text-anchor="end" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >Hermes · pensar medium</text>
-<rect x="52" y="1028" width="463" height="18" fill="url(#hach)" stroke="#111111" stroke-width="1.5"/>
-<rect x="52" y="1028" width="203.1" height="18" fill="#111111"/>
-<rect x="257.1" y="1030" width="38" height="14" fill="#fbf7ef"/>
-<text x="261.1" y="1042.0" font-size="14" font-weight="800" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >442</text>
-<text x="52.0" y="1062.0" font-size="11" font-weight="600" fill="#5a5a5a" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >153 min</text>
-<line x1="52" y1="1084" x2="515" y2="1084" stroke="#111111" stroke-width="2"/>
-<text x="52.0" y="1099.0" font-size="11" font-weight="600" fill="#5a5a5a" text-anchor="middle" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >417</text>
-<text x="206.3" y="1099.0" font-size="11" font-weight="600" fill="#5a5a5a" text-anchor="middle" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >436</text>
-<text x="360.7" y="1099.0" font-size="11" font-weight="600" fill="#5a5a5a" text-anchor="middle" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >455</text>
-<text x="515.0" y="1099.0" font-size="11" font-weight="600" fill="#5a5a5a" text-anchor="middle" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >474</text>
-<text x="52.0" y="1118.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >O mesmo 27B Q5 do guardião, pelo agente Hermes e sem LoRA, caiu de</text>
-<text x="52.0" y="1136.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >456 para 442 e levou o triplo do tempo: o Hermes não resume o</text>
-<text x="52.0" y="1154.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >contexto quando ele enche. Com a LoRA hermes, o mesmo peso volta a</text>
-<text x="52.0" y="1172.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >455.</text>
-<text x="52.0" y="1198.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >A LoRA pi-adapted sem pensar perdeu 5 pontos para o mesmo peso</text>
-<text x="52.0" y="1216.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >pensando: no nosso código, economizar tokens custou acerto.</text>
-<rect x="569" y="810" width="507" height="470" fill="#111111"/>
-<rect x="563" y="804" width="507" height="470" fill="#fbf7ef" stroke="#111111" stroke-width="3"/>
-<circle cx="567" cy="808" r="17" fill="#d7262e" stroke="#fff" stroke-width="3"/>
-<text x="567.0" y="815.0" font-size="19" font-weight="800" fill="#fff" text-anchor="middle" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >4</text>
-<text x="585.0" y="844.0" font-size="24" font-weight="800" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >O LAÇO <tspan font-size="14" font-weight="600" fill="#5a5a5a">· pensar baixo no 27B</tspan></text>
-<line x1="585" y1="856" x2="1048" y2="856" stroke="#111111" stroke-width="2.5"/>
-<path d="M667,954 A14,14 0 1 1 653,940" fill="none" stroke="#111111" stroke-width="5.0"/>
-<path d="M678,954 A25,25 0 1 1 653,929" fill="none" stroke="#111111" stroke-width="4.4"/>
-<path d="M689,954 A36,36 0 1 1 653,918" fill="none" stroke="#111111" stroke-width="3.8"/>
-<path d="M700,954 A47,47 0 1 1 653,907" fill="none" stroke="#111111" stroke-width="3.2"/>
-<path d="M711,954 A58,58 0 1 1 653,896" fill="none" stroke="#111111" stroke-width="2.6"/>
-<text x="733.0" y="964.0" font-size="72" font-weight="900" fill="#d7262e" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >417</text>
-<text x="733.0" y="992.0" font-size="15" font-weight="700" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >0 bugs inteiros · 180 min · nenhuma edição</text>
-<text x="733.0" y="1012.0" font-size="14" font-weight="600" fill="#5a5a5a" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >igual nos dois agentes: pi e Hermes</text>
-<rect x="585" y="1036" width="463" height="36" fill="url(#hach)" stroke="#d7262e" stroke-width="2"/>
-<text x="816.5" y="1060.0" font-size="16" font-weight="800" fill="#111111" text-anchor="middle" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >lê arquivos → enche os 64K → resume → recomeça</text>
-<text x="585.0" y="1104.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >Com pensar baixo, o 27B sem LoRA entra em laço e nunca edita o</text>
-<text x="585.0" y="1122.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >arquivo: 417 é exatamente o piso, o que já passava. Com pensar</text>
-<text x="585.0" y="1140.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >médio, o mesmo peso vira o guardião (456). Pensar não é enfeite: é o</text>
-<text x="585.0" y="1158.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >motor da edição.</text>
-<text x="585.0" y="1186.0" font-size="13.5" font-weight="700" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >P4 curta: 144/169, abaixo do piso de 145.</text>
-<rect x="36" y="1314" width="507" height="470" fill="#111111"/>
-<rect x="30" y="1308" width="507" height="470" fill="#fbf7ef" stroke="#111111" stroke-width="3"/>
-<circle cx="34" cy="1312" r="17" fill="#d7262e" stroke="#fff" stroke-width="3"/>
-<text x="34.0" y="1319.0" font-size="19" font-weight="800" fill="#fff" text-anchor="middle" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >5</text>
-<text x="52.0" y="1348.0" font-size="24" font-weight="800" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >DESCLASSIFICADO <tspan font-size="14" font-weight="600" fill="#5a5a5a">· Maxwell-V1-Flash</tspan></text>
-<line x1="52" y1="1360" x2="515" y2="1360" stroke="#111111" stroke-width="2.5"/>
-<g transform="translate(397 1698) rotate(-8)"><rect width="100" height="44" fill="#fbf7ef" stroke="#d7262e" stroke-width="4"/><text x="50.0" y="33.0" font-size="28" font-weight="900" fill="#d7262e" text-anchor="middle" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >DSQ</text></g>
-<text x="52.0" y="1394.0" font-size="13" font-weight="600" fill="#5a5a5a" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >llama.cpp 1.0 + porte maxwell-moe · duas placas</text>
-<text x="52.0" y="1420.0" font-size="15" font-weight="400" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" ><tspan font-weight='800'>P4 curta</tspan></text>
-<text x="515.0" y="1420.0" font-size="11" font-weight="600" fill="#5a5a5a" text-anchor="end" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >último do grid</text>
-<rect x="52" y="1426" width="463" height="18" fill="url(#hach)" stroke="#111111" stroke-width="1.5"/>
-<rect x="52" y="1426" width="95.8" height="18" fill="url(#hachv)"/>
-<rect x="149.8" y="1428" width="38" height="14" fill="#fbf7ef"/>
-<text x="153.8" y="1440.0" font-size="14" font-weight="800" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >146</text>
-<text x="52.0" y="1468.0" font-size="15" font-weight="400" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" ><tspan font-weight='800'>Ryū (criação, 0–100)</tspan></text>
-<text x="515.0" y="1468.0" font-size="11" font-weight="600" fill="#5a5a5a" text-anchor="end" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >duas tentativas: 8 e 26 min</text>
-<rect x="52" y="1474" width="463" height="18" fill="url(#hach)" stroke="#111111" stroke-width="1.5"/>
-<rect x="52" y="1474" width="254.7" height="18" fill="url(#hachv)"/>
-<rect x="308.7" y="1476" width="38" height="14" fill="#fbf7ef"/>
-<text x="312.7" y="1488.0" font-size="14" font-weight="800" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >55</text>
-<path d="M52,1525 l8,4.5 l-8,4.5 z" fill="#d7262e"/>
-<text x="68.0" y="1534.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >Estabilidade passou: 0 erro de driver em ~65 min com a tela na</text>
-<text x="68.0" y="1552.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >GPU integrada.</text>
-<path d="M52,1567 l8,4.5 l-8,4.5 z" fill="#d7262e"/>
-<text x="68.0" y="1576.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >Em 3 dos 4 bugs da curta mudou uma linha e estourou o tempo.</text>
-<path d="M52,1591 l8,4.5 l-8,4.5 z" fill="#d7262e"/>
-<text x="68.0" y="1600.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >No Ryū, a resposta acabou no limite de tokens sem escrever nada</text>
-<text x="68.0" y="1618.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >no arquivo.</text>
-<path d="M52,1633 l8,4.5 l-8,4.5 z" fill="#d7262e"/>
-<text x="68.0" y="1642.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >Não seguiu para as próximas etapas. Caso completo, com os nossos</text>
-<text x="68.0" y="1660.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >erros: casos/maxwell.md.</text>
-<rect x="569" y="1314" width="507" height="470" fill="#111111"/>
-<rect x="563" y="1308" width="507" height="470" fill="#fbf7ef" stroke="#111111" stroke-width="3"/>
-<circle cx="567" cy="1312" r="17" fill="#d7262e" stroke="#fff" stroke-width="3"/>
-<text x="567.0" y="1319.0" font-size="19" font-weight="800" fill="#fff" text-anchor="middle" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >6</text>
-<text x="585.0" y="1348.0" font-size="24" font-weight="800" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >SÓ A CURTA <tspan font-size="14" font-weight="600" fill="#5a5a5a">· 1 hora, máximo 169</tspan></text>
-<line x1="585" y1="1360" x2="1048" y2="1360" stroke="#111111" stroke-width="2.5"/>
-<text x="585.0" y="1392.0" font-size="13.5" font-weight="400" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" ><tspan font-weight='800'>MiniCPM-V 4.7 Q6</tspan></text>
-<text x="1048.0" y="1392.0" font-size="10.5" font-weight="600" fill="#5a5a5a" text-anchor="end" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >Strata 0.2.13.1 + patch KV int8 · uma placa</text>
-<rect x="585" y="1398" width="463" height="12" fill="url(#hach)" stroke="#111111" stroke-width="1.5"/>
-<rect x="585" y="1398" width="270.1" height="12" fill="#111111"/>
-<rect x="857.1" y="1400" width="38" height="8" fill="#fbf7ef"/>
-<text x="861.1" y="1407.4" font-size="12" font-weight="800" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >159</text>
-<text x="585.0" y="1426.0" font-size="13.5" font-weight="400" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" ><tspan font-weight='800'>MiniCPM-V 4.7 int4 · notebook</tspan></text>
-<text x="1048.0" y="1426.0" font-size="10.5" font-weight="600" fill="#5a5a5a" text-anchor="end" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >MacBook Pro 24 GB · 19 min</text>
-<rect x="585" y="1432" width="463" height="12" fill="url(#hach)" stroke="#111111" stroke-width="1.5"/>
-<rect x="585" y="1432" width="270.1" height="12" fill="#d7262e"/>
-<rect x="857.1" y="1434" width="38" height="8" fill="#fbf7ef"/>
-<text x="861.1" y="1441.4" font-size="12" font-weight="800" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >159</text>
-<text x="585.0" y="1460.0" font-size="13.5" font-weight="400" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" ><tspan font-weight='800'>Inkling 2 Mini · notebook</tspan></text>
-<text x="1048.0" y="1460.0" font-size="10.5" font-weight="600" fill="#5a5a5a" text-anchor="end" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >MacBook Pro 24 GB · 40 min</text>
-<rect x="585" y="1466" width="463" height="12" fill="url(#hach)" stroke="#111111" stroke-width="1.5"/>
-<rect x="585" y="1466" width="270.1" height="12" fill="#d7262e"/>
-<rect x="857.1" y="1468" width="38" height="8" fill="#fbf7ef"/>
-<text x="861.1" y="1475.4" font-size="12" font-weight="800" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >159</text>
-<text x="585.0" y="1494.0" font-size="13.5" font-weight="400" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" ><tspan font-weight='800'>Inkling 2 Mini</tspan></text>
-<text x="1048.0" y="1494.0" font-size="10.5" font-weight="600" fill="#5a5a5a" text-anchor="end" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >Strata 0.2.21 · duas placas</text>
-<rect x="585" y="1500" width="463" height="12" fill="url(#hach)" stroke="#111111" stroke-width="1.5"/>
-<rect x="585" y="1500" width="250.8" height="12" fill="#111111"/>
-<rect x="837.8" y="1502" width="38" height="8" fill="#fbf7ef"/>
-<text x="841.8" y="1509.4" font-size="12" font-weight="800" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >158</text>
-<text x="585.0" y="1528.0" font-size="13.5" font-weight="400" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" ><tspan font-weight='800'>Flash UD-Q4</tspan></text>
-<text x="1048.0" y="1528.0" font-size="10.5" font-weight="600" fill="#5a5a5a" text-anchor="end" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >Strata 0.2.21 + SSD · duas placas</text>
-<rect x="585" y="1534" width="463" height="12" fill="url(#hach)" stroke="#111111" stroke-width="1.5"/>
-<rect x="585" y="1534" width="250.8" height="12" fill="#111111"/>
-<rect x="837.8" y="1536" width="38" height="8" fill="#fbf7ef"/>
-<text x="841.8" y="1543.4" font-size="12" font-weight="800" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >158</text>
-<text x="585.0" y="1562.0" font-size="13.5" font-weight="400" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" ><tspan font-weight='800'>K2 Horizon</tspan></text>
-<text x="1048.0" y="1562.0" font-size="10.5" font-weight="600" fill="#5a5a5a" text-anchor="end" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >llama.cpp b12017 · duas placas</text>
-<rect x="585" y="1568" width="463" height="12" fill="url(#hach)" stroke="#111111" stroke-width="1.5"/>
-<rect x="585" y="1568" width="250.8" height="12" fill="#111111"/>
-<rect x="837.8" y="1570" width="38" height="8" fill="#fbf7ef"/>
-<text x="841.8" y="1577.4" font-size="12" font-weight="800" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >158</text>
-<text x="585.0" y="1596.0" font-size="13.5" font-weight="400" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" ><tspan font-weight='800'>Hemmingway-1</tspan></text>
-<text x="1048.0" y="1596.0" font-size="10.5" font-weight="600" fill="#5a5a5a" text-anchor="end" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >llama.cpp 0.9 · duas placas</text>
-<rect x="585" y="1602" width="463" height="12" fill="url(#hach)" stroke="#111111" stroke-width="1.5"/>
-<rect x="585" y="1602" width="250.8" height="12" fill="#111111"/>
-<rect x="837.8" y="1604" width="38" height="8" fill="#fbf7ef"/>
-<text x="841.8" y="1611.4" font-size="12" font-weight="800" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >158</text>
-<text x="585.0" y="1630.0" font-size="13.5" font-weight="400" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" ><tspan font-weight='800'>27B Q4 + think-pi</tspan></text>
-<text x="1048.0" y="1630.0" font-size="10.5" font-weight="600" fill="#5a5a5a" text-anchor="end" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >llama.cpp 1.0 + MTP · duas placas</text>
-<rect x="585" y="1636" width="463" height="12" fill="url(#hach)" stroke="#111111" stroke-width="1.5"/>
-<rect x="585" y="1636" width="212.2" height="12" fill="#111111"/>
-<rect x="799.2" y="1638" width="38" height="8" fill="#fbf7ef"/>
-<text x="803.2" y="1645.4" font-size="12" font-weight="800" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >156</text>
-<line x1="585" y1="1658" x2="1048" y2="1658" stroke="#111111" stroke-width="2"/>
-<text x="585.0" y="1673.0" font-size="11" font-weight="600" fill="#5a5a5a" text-anchor="middle" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >145</text>
-<text x="700.8" y="1673.0" font-size="11" font-weight="600" fill="#5a5a5a" text-anchor="middle" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >151</text>
-<text x="816.5" y="1673.0" font-size="11" font-weight="600" fill="#5a5a5a" text-anchor="middle" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >157</text>
-<text x="932.2" y="1673.0" font-size="11" font-weight="600" fill="#5a5a5a" text-anchor="middle" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >163</text>
-<text x="1048.0" y="1673.0" font-size="11" font-weight="600" fill="#5a5a5a" text-anchor="middle" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >169</text>
-<text x="585.0" y="1690.0" font-size="13" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >Em vermelho, o notebook sem placa de vídeo: igualou o MiniCPM da</text>
-<text x="585.0" y="1708.0" font-size="13" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >estação. Sem P4 inteira, a curta separa pouco (156–159): quem decide</text>
-<text x="585.0" y="1726.0" font-size="13" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >é a inteira repetida.</text>
-<rect x="24" y="1812" width="1052" height="210" fill="#111111"/>
-<text x="48.0" y="1852.0" font-size="24" font-weight="800" fill="#fff" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >A CHEGADA <tspan fill="#d7262e">ж</tspan> — o que a corrida ensinou até aqui</text>
-<path d="M48,1877 l8,4.5 l-8,4.5 z" fill="#d7262e"/>
-<text x="64.0" y="1886.0" font-size="14" font-weight="600" fill="#f2f2f2" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >Signal 2: 459 em 40 min, o melhor custo-benefício (uma rodada).</text>
-<path d="M48,1917 l8,4.5 l-8,4.5 z" fill="#d7262e"/>
-<text x="64.0" y="1926.0" font-size="14" font-weight="600" fill="#f2f2f2" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >Guardião 27B Q5, sem LoRA, pensando médio: a maior média entre</text>
-<text x="64.0" y="1943.0" font-size="14" font-weight="600" fill="#f2f2f2" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >os 27B em duas rodadas (460/452).</text>
-<path d="M48,1957 l8,4.5 l-8,4.5 z" fill="#d7262e"/>
-<text x="64.0" y="1966.0" font-size="14" font-weight="600" fill="#f2f2f2" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >Hy4-Flash resolve mais bugs por inteiro (8), mas leva o triplo</text>
-<text x="64.0" y="1983.0" font-size="14" font-weight="600" fill="#f2f2f2" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >do tempo do Signal 2.</text>
-<path d="M560.0,1877 l8,4.5 l-8,4.5 z" fill="#d7262e"/>
-<text x="576.0" y="1886.0" font-size="14" font-weight="600" fill="#f2f2f2" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >Duas rodadas iguais variaram até 8 pontos: decisão só com P4</text>
-<text x="576.0" y="1903.0" font-size="14" font-weight="600" fill="#f2f2f2" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >inteira repetida.</text>
-<path d="M560.0,1917 l8,4.5 l-8,4.5 z" fill="#d7262e"/>
-<text x="576.0" y="1926.0" font-size="14" font-weight="600" fill="#f2f2f2" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >Um notebook de 24 GB, sem placa de vídeo, fez 159 na curta com</text>
-<text x="576.0" y="1943.0" font-size="14" font-weight="600" fill="#f2f2f2" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >um 35B em 4 bits.</text>
-<path d="M560.0,1957 l8,4.5 l-8,4.5 z" fill="#d7262e"/>
-<text x="576.0" y="1966.0" font-size="14" font-weight="600" fill="#f2f2f2" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >Benchmarks de fabricante (SWE-bench, Terminal Bench) não</text>
-<text x="576.0" y="1983.0" font-size="14" font-weight="600" fill="#f2f2f2" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >previram a ordem deste ranking.</text>
-<text x="48.0" y="2008.0" font-size="11.5" font-weight="600" fill="#a8a8a8" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >Fonte: RANKING.md, resultados-mac/ e casos/ deste repositório · notas públicas; bugs e testes privados · amizade é amizade, mas o tabaco é separado</text>
+<text x="585.0" y="254.0" font-size="13.5" font-weight="400" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" ><tspan font-weight='800'>Signal 2 ✱</tspan></text>
+<text x="1048.0" y="254.0" font-size="10.5" font-weight="600" fill="#5a5a5a" text-anchor="end" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >Strata 0.2.13.1 · uma placa · pi</text>
+<rect x="585" y="260" width="463" height="14" fill="url(#hach)" stroke="#111111" stroke-width="1.5"/>
+<rect x="585" y="260" width="341.2" height="14" fill="#d7262e"/>
+<rect x="928.2" y="262" width="38" height="10" fill="#fbf7ef"/>
+<text x="932.2" y="270.9" font-size="12" font-weight="800" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >459</text>
+<text x="585.0" y="290.0" font-size="11" font-weight="600" fill="#5a5a5a" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >1 rodada ✱ · 40 min</text>
+<text x="585.0" y="310.0" font-size="13.5" font-weight="400" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" ><tspan font-weight='800'>Flash IQ3_S ✱</tspan></text>
+<text x="1048.0" y="310.0" font-size="10.5" font-weight="600" fill="#5a5a5a" text-anchor="end" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >Strata 0.2.13.1 · uma placa · pi</text>
+<rect x="585" y="316" width="463" height="14" fill="url(#hach)" stroke="#111111" stroke-width="1.5"/>
+<rect x="585" y="316" width="341.2" height="14" fill="#d7262e"/>
+<rect x="928.2" y="318" width="38" height="10" fill="#fbf7ef"/>
+<text x="932.2" y="326.9" font-size="12" font-weight="800" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >459</text>
+<text x="585.0" y="346.0" font-size="11" font-weight="600" fill="#5a5a5a" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >1 rodada ✱ · 70 min</text>
+<text x="585.0" y="366.0" font-size="13.5" font-weight="400" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" ><tspan font-weight='800'>Guardião 27B Q5</tspan></text>
+<text x="1048.0" y="366.0" font-size="10.5" font-weight="600" fill="#5a5a5a" text-anchor="end" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >llama.cpp 1.0 + MTP · duas placas · pi</text>
+<rect x="585" y="372" width="463" height="14" fill="url(#hach)" stroke="#111111" stroke-width="1.5"/>
+<rect x="585" y="372" width="316.8" height="14" fill="#111111"/>
+<rect x="903.8" y="374" width="38" height="10" fill="#fbf7ef"/>
+<text x="907.8" y="382.9" font-size="12" font-weight="800" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >456</text>
+<text x="585.0" y="402.0" font-size="11" font-weight="600" fill="#5a5a5a" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >rodadas 460/452 · 54/53 min</text>
+<text x="585.0" y="422.0" font-size="13.5" font-weight="400" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" ><tspan font-weight='800'>27B Q5 + think-pi ✱</tspan></text>
+<text x="1048.0" y="422.0" font-size="10.5" font-weight="600" fill="#5a5a5a" text-anchor="end" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >llama.cpp 1.0 + MTP · duas placas · pi</text>
+<rect x="585" y="428" width="463" height="14" fill="url(#hach)" stroke="#111111" stroke-width="1.5"/>
+<rect x="585" y="428" width="308.7" height="14" fill="#d7262e"/>
+<rect x="895.7" y="430" width="38" height="10" fill="#fbf7ef"/>
+<text x="899.7" y="438.9" font-size="12" font-weight="800" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >455</text>
+<text x="585.0" y="458.0" font-size="11" font-weight="600" fill="#5a5a5a" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >rodadas 453✱/457 · 45/57 min</text>
+<text x="585.0" y="478.0" font-size="13.5" font-weight="400" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" ><tspan font-weight='800'>27B Q5 + hermes</tspan></text>
+<text x="1048.0" y="478.0" font-size="10.5" font-weight="600" fill="#5a5a5a" text-anchor="end" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >llama.cpp 1.0 + MTP · duas placas · Hermes</text>
+<rect x="585" y="484" width="463" height="14" fill="url(#hach)" stroke="#111111" stroke-width="1.5"/>
+<rect x="585" y="484" width="308.7" height="14" fill="#111111"/>
+<rect x="895.7" y="486" width="38" height="10" fill="#fbf7ef"/>
+<text x="899.7" y="494.9" font-size="12" font-weight="800" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >455</text>
+<text x="585.0" y="514.0" font-size="11" font-weight="600" fill="#5a5a5a" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >rodadas 456/454 · 34/61 min</text>
+<text x="585.0" y="534.0" font-size="13.5" font-weight="400" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" ><tspan font-weight='800'>Hy4-Flash ✱</tspan></text>
+<text x="1048.0" y="534.0" font-size="10.5" font-weight="600" fill="#5a5a5a" text-anchor="end" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >Project Maya v1.1.76 · duas placas · pi</text>
+<rect x="585" y="540" width="463" height="14" fill="url(#hach)" stroke="#111111" stroke-width="1.5"/>
+<rect x="585" y="540" width="308.7" height="14" fill="#d7262e"/>
+<rect x="895.7" y="542" width="38" height="10" fill="#fbf7ef"/>
+<text x="899.7" y="550.9" font-size="12" font-weight="800" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >455</text>
+<text x="585.0" y="570.0" font-size="11" font-weight="600" fill="#5a5a5a" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >1 rodada ✱ · 120 min</text>
+<text x="585.0" y="590.0" font-size="13.5" font-weight="400" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" ><tspan font-weight='800'>27B Q4 sem LoRA ✱</tspan></text>
+<text x="1048.0" y="590.0" font-size="10.5" font-weight="600" fill="#5a5a5a" text-anchor="end" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >llama.cpp 1.0 + MTP · duas placas · pi</text>
+<rect x="585" y="596" width="463" height="14" fill="url(#hach)" stroke="#111111" stroke-width="1.5"/>
+<rect x="585" y="596" width="284.3" height="14" fill="#d7262e"/>
+<rect x="871.3" y="598" width="38" height="10" fill="#fbf7ef"/>
+<text x="875.3" y="606.9" font-size="12" font-weight="800" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >452</text>
+<text x="585.0" y="626.0" font-size="11" font-weight="600" fill="#5a5a5a" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >1 rodada ✱ · 59 min</text>
+<text x="585.0" y="646.0" font-size="13.5" font-weight="400" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" ><tspan font-weight='800'>27B Q4 + pi-adapted ✱</tspan></text>
+<text x="1048.0" y="646.0" font-size="10.5" font-weight="600" fill="#5a5a5a" text-anchor="end" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >llama.cpp 1.0 + MTP · duas placas · pi</text>
+<rect x="585" y="652" width="463" height="14" fill="url(#hach)" stroke="#111111" stroke-width="1.5"/>
+<rect x="585" y="652" width="243.7" height="14" fill="#d7262e"/>
+<rect x="830.7" y="654" width="38" height="10" fill="#fbf7ef"/>
+<text x="834.7" y="662.9" font-size="12" font-weight="800" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >447</text>
+<text x="585.0" y="682.0" font-size="11" font-weight="600" fill="#5a5a5a" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >1 rodada ✱ · 56 min</text>
+<text x="585.0" y="702.0" font-size="13.5" font-weight="400" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" ><tspan font-weight='800'>27B Q5 sem LoRA · Hermes</tspan></text>
+<text x="1048.0" y="702.0" font-size="10.5" font-weight="600" fill="#5a5a5a" text-anchor="end" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >llama.cpp 1.0 + MTP · duas placas · Hermes</text>
+<rect x="585" y="708" width="463" height="14" fill="url(#hach)" stroke="#111111" stroke-width="1.5"/>
+<rect x="585" y="708" width="203.1" height="14" fill="#111111"/>
+<rect x="790.1" y="710" width="38" height="10" fill="#fbf7ef"/>
+<text x="794.1" y="718.9" font-size="12" font-weight="800" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >442</text>
+<text x="585.0" y="738.0" font-size="11" font-weight="600" fill="#5a5a5a" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >1 rodada · 153 min</text>
+<line x1="585" y1="752" x2="1048" y2="752" stroke="#111111" stroke-width="2"/>
+<text x="585.0" y="767.0" font-size="11" font-weight="600" fill="#5a5a5a" text-anchor="middle" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >417</text>
+<text x="739.3" y="767.0" font-size="11" font-weight="600" fill="#5a5a5a" text-anchor="middle" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >436</text>
+<text x="893.7" y="767.0" font-size="11" font-weight="600" fill="#5a5a5a" text-anchor="middle" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >455</text>
+<text x="1048.0" y="767.0" font-size="11" font-weight="600" fill="#5a5a5a" text-anchor="middle" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >474</text>
+<text x="585.0" y="786.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >Do 442 ao 460, tudo cabe no ruído (quadro 3): ainda não há vencedor.</text>
+<text x="585.0" y="804.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >Em vermelho (✱), ao menos uma rodada nas condições antigas,</text>
+<text x="585.0" y="822.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >incluindo o Signal 2 e o Flash: são os primeiros a refazer, três</text>
+<text x="585.0" y="840.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >vezes cada.</text>
+<rect x="36" y="950" width="507" height="470" fill="#111111"/>
+<rect x="30" y="944" width="507" height="470" fill="#fbf7ef" stroke="#111111" stroke-width="3"/>
+<circle cx="34" cy="948" r="17" fill="#d7262e" stroke="#fff" stroke-width="3"/>
+<text x="34.0" y="955.0" font-size="19" font-weight="800" fill="#fff" text-anchor="middle" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >3</text>
+<text x="52.0" y="984.0" font-size="24" font-weight="800" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >O RUÍDO <tspan font-size="14" font-weight="600" fill="#5a5a5a">· a mesma configuração, duas vezes</tspan></text>
+<line x1="52" y1="996" x2="515" y2="996" stroke="#111111" stroke-width="2.5"/>
+<text x="52.0" y="1040.0" font-size="15" font-weight="400" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" ><tspan font-weight='800'>Guardião 27B Q5</tspan></text>
+<line x1="52" y1="1062" x2="515" y2="1062" stroke="#d9d2c3" stroke-width="2"/>
+<line x1="214.0" y1="1062" x2="399.2" y2="1062" stroke="#d7262e" stroke-width="5"/>
+<circle cx="399.2" cy="1062" r="7" fill="#111111" stroke="#fbf7ef" stroke-width="2"/>
+<text x="399.2" y="1086.0" font-size="12" font-weight="700" fill="#111111" text-anchor="middle" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >460</text>
+<circle cx="214.0" cy="1062" r="7" fill="#111111" stroke="#fbf7ef" stroke-width="2"/>
+<text x="214.0" y="1086.0" font-size="12" font-weight="700" fill="#111111" text-anchor="middle" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >452</text>
+<text x="515.0" y="1040.0" font-size="13" font-weight="800" fill="#d7262e" text-anchor="end" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >8 pontos</text>
+<text x="52.0" y="1110.0" font-size="15" font-weight="400" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" ><tspan font-weight='800'>27B Q5 + think-pi</tspan></text>
+<line x1="52" y1="1132" x2="515" y2="1132" stroke="#d9d2c3" stroke-width="2"/>
+<line x1="237.2" y1="1132" x2="329.8" y2="1132" stroke="#d7262e" stroke-width="5"/>
+<circle cx="237.2" cy="1132" r="7" fill="#111111" stroke="#fbf7ef" stroke-width="2"/>
+<text x="237.2" y="1156.0" font-size="12" font-weight="700" fill="#111111" text-anchor="middle" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >453</text>
+<circle cx="329.8" cy="1132" r="7" fill="#111111" stroke="#fbf7ef" stroke-width="2"/>
+<text x="329.8" y="1156.0" font-size="12" font-weight="700" fill="#111111" text-anchor="middle" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >457</text>
+<text x="515.0" y="1110.0" font-size="13" font-weight="800" fill="#d7262e" text-anchor="end" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >4 pontos</text>
+<text x="52.0" y="1180.0" font-size="15" font-weight="400" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" ><tspan font-weight='800'>27B Q5 + hermes</tspan></text>
+<line x1="52" y1="1202" x2="515" y2="1202" stroke="#d9d2c3" stroke-width="2"/>
+<line x1="260.4" y1="1202" x2="306.7" y2="1202" stroke="#d7262e" stroke-width="5"/>
+<circle cx="306.7" cy="1202" r="7" fill="#111111" stroke="#fbf7ef" stroke-width="2"/>
+<text x="306.7" y="1226.0" font-size="12" font-weight="700" fill="#111111" text-anchor="middle" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >456</text>
+<circle cx="260.4" cy="1202" r="7" fill="#111111" stroke="#fbf7ef" stroke-width="2"/>
+<text x="260.4" y="1226.0" font-size="12" font-weight="700" fill="#111111" text-anchor="middle" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >454</text>
+<text x="515.0" y="1180.0" font-size="13" font-weight="800" fill="#d7262e" text-anchor="end" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >2 pontos</text>
+<text x="52.0" y="1256.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >Três pares medidos: cerca de 4 pontos de desvio por rodada. Com tão</text>
+<text x="52.0" y="1274.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >poucos pares, diferenças abaixo de 10 a 17 pontos não se distinguem.</text>
+<text x="52.0" y="1292.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >Por isso o ranking agrupa em vez de numerar posições.</text>
+<text x="52.0" y="1320.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >O que se separa é o tempo: o 27B sem LoRA pelo agente Hermes levou</text>
+<text x="52.0" y="1338.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >153 min; com a LoRA hermes, 34 e 61 min.</text>
+<rect x="569" y="950" width="507" height="470" fill="#111111"/>
+<rect x="563" y="944" width="507" height="470" fill="#fbf7ef" stroke="#111111" stroke-width="3"/>
+<circle cx="567" cy="948" r="17" fill="#d7262e" stroke="#fff" stroke-width="3"/>
+<text x="567.0" y="955.0" font-size="19" font-weight="800" fill="#fff" text-anchor="middle" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >4</text>
+<text x="585.0" y="984.0" font-size="24" font-weight="800" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >O LAÇO <tspan font-size="14" font-weight="600" fill="#5a5a5a">· pensar baixo no 27B</tspan></text>
+<line x1="585" y1="996" x2="1048" y2="996" stroke="#111111" stroke-width="2.5"/>
+<path d="M667,1094 A14,14 0 1 1 653,1080" fill="none" stroke="#111111" stroke-width="5.0"/>
+<path d="M678,1094 A25,25 0 1 1 653,1069" fill="none" stroke="#111111" stroke-width="4.4"/>
+<path d="M689,1094 A36,36 0 1 1 653,1058" fill="none" stroke="#111111" stroke-width="3.8"/>
+<path d="M700,1094 A47,47 0 1 1 653,1047" fill="none" stroke="#111111" stroke-width="3.2"/>
+<path d="M711,1094 A58,58 0 1 1 653,1036" fill="none" stroke="#111111" stroke-width="2.6"/>
+<text x="733.0" y="1104.0" font-size="72" font-weight="900" fill="#d7262e" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >417</text>
+<text x="733.0" y="1132.0" font-size="15" font-weight="700" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >0 bugs inteiros · 180 min · nenhuma edição</text>
+<text x="733.0" y="1152.0" font-size="14" font-weight="600" fill="#5a5a5a" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >igual nos dois agentes: pi e Hermes</text>
+<rect x="585" y="1176" width="463" height="36" fill="url(#hach)" stroke="#d7262e" stroke-width="2"/>
+<text x="816.5" y="1200.0" font-size="16" font-weight="800" fill="#111111" text-anchor="middle" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >lê arquivos → enche os 64K → resume → recomeça</text>
+<text x="585.0" y="1244.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >Com pensar baixo, o 27B sem LoRA entra em laço e nunca edita um</text>
+<text x="585.0" y="1262.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >arquivo. É o único resultado que se separa de todos os outros, e é</text>
+<text x="585.0" y="1280.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >dessas duas rodadas que vem o piso: 417 é só o que já passava. Com</text>
+<text x="585.0" y="1298.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >pensar médio, o mesmo peso faz 460 e 452 (o guardião).</text>
+<text x="585.0" y="1326.0" font-size="13.5" font-weight="700" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >P4 curta: 144/169, também o piso.</text>
+<rect x="36" y="1454" width="507" height="470" fill="#111111"/>
+<rect x="30" y="1448" width="507" height="470" fill="#fbf7ef" stroke="#111111" stroke-width="3"/>
+<circle cx="34" cy="1452" r="17" fill="#d7262e" stroke="#fff" stroke-width="3"/>
+<text x="34.0" y="1459.0" font-size="19" font-weight="800" fill="#fff" text-anchor="middle" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >5</text>
+<text x="52.0" y="1488.0" font-size="24" font-weight="800" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >DESCLASSIFICADO <tspan font-size="14" font-weight="600" fill="#5a5a5a">· Maxwell-V1-Flash</tspan></text>
+<line x1="52" y1="1500" x2="515" y2="1500" stroke="#111111" stroke-width="2.5"/>
+<g transform="translate(397 1838) rotate(-8)"><rect width="100" height="44" fill="#fbf7ef" stroke="#d7262e" stroke-width="4"/><text x="50.0" y="33.0" font-size="28" font-weight="900" fill="#d7262e" text-anchor="middle" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >DSQ</text></g>
+<text x="52.0" y="1534.0" font-size="13" font-weight="600" fill="#5a5a5a" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >llama.cpp 1.0 + porte maxwell-moe · duas placas</text>
+<text x="52.0" y="1560.0" font-size="15" font-weight="400" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" ><tspan font-weight='800'>P4 curta ✱</tspan></text>
+<text x="515.0" y="1560.0" font-size="11" font-weight="600" fill="#5a5a5a" text-anchor="end" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >2 pontos acima do piso</text>
+<rect x="52" y="1566" width="463" height="18" fill="url(#hach)" stroke="#111111" stroke-width="1.5"/>
+<rect x="52" y="1566" width="95.8" height="18" fill="url(#hachv)"/>
+<rect x="149.8" y="1568" width="38" height="14" fill="#fbf7ef"/>
+<text x="153.8" y="1580.0" font-size="14" font-weight="800" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >146</text>
+<text x="52.0" y="1608.0" font-size="15" font-weight="400" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" ><tspan font-weight='800'>Ryū (criação, 0–100)</tspan></text>
+<text x="515.0" y="1608.0" font-size="11" font-weight="600" fill="#5a5a5a" text-anchor="end" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >duas tentativas: 8 e 26 min</text>
+<rect x="52" y="1614" width="463" height="18" fill="url(#hach)" stroke="#111111" stroke-width="1.5"/>
+<rect x="52" y="1614" width="254.7" height="18" fill="url(#hachv)"/>
+<rect x="308.7" y="1616" width="38" height="14" fill="#fbf7ef"/>
+<text x="312.7" y="1628.0" font-size="14" font-weight="800" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >55</text>
+<path d="M52,1665 l8,4.5 l-8,4.5 z" fill="#d7262e"/>
+<text x="68.0" y="1674.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >Estabilidade passou: 0 erro de driver em ~65 min com a tela na</text>
+<text x="68.0" y="1692.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >GPU integrada.</text>
+<path d="M52,1707 l8,4.5 l-8,4.5 z" fill="#d7262e"/>
+<text x="68.0" y="1716.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >Na curta, em 3 dos 4 bugs não editou nada e estourou o tempo; no</text>
+<text x="68.0" y="1734.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >A4 mudou 44 linhas e ganhou 2 testes.</text>
+<path d="M52,1749 l8,4.5 l-8,4.5 z" fill="#d7262e"/>
+<text x="68.0" y="1758.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >No Ryū, as duas respostas acabaram no limite de tokens sem</text>
+<text x="68.0" y="1776.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >escrever no arquivo (a 2ª já com 32.768).</text>
+<path d="M52,1791 l8,4.5 l-8,4.5 z" fill="#d7262e"/>
+<text x="68.0" y="1800.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >A curta foi nas condições antigas (✱): merece nova rodada. Caso</text>
+<text x="68.0" y="1818.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >completo: casos/maxwell.md.</text>
+<rect x="569" y="1454" width="507" height="470" fill="#111111"/>
+<rect x="563" y="1448" width="507" height="470" fill="#fbf7ef" stroke="#111111" stroke-width="3"/>
+<circle cx="567" cy="1452" r="17" fill="#d7262e" stroke="#fff" stroke-width="3"/>
+<text x="567.0" y="1459.0" font-size="19" font-weight="800" fill="#fff" text-anchor="middle" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >6</text>
+<text x="585.0" y="1488.0" font-size="24" font-weight="800" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >SÓ A CURTA <tspan font-size="14" font-weight="600" fill="#5a5a5a">· 1 hora, máximo 169</tspan></text>
+<line x1="585" y1="1500" x2="1048" y2="1500" stroke="#111111" stroke-width="2.5"/>
+<text x="585.0" y="1532.0" font-size="13.5" font-weight="400" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" ><tspan font-weight='800'>MiniCPM-V 4.7 Q6 ✱</tspan></text>
+<text x="1048.0" y="1532.0" font-size="10.5" font-weight="600" fill="#5a5a5a" text-anchor="end" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >Strata 0.2.13.1 + patch KV int8 · uma placa</text>
+<rect x="585" y="1538" width="463" height="12" fill="url(#hach)" stroke="#111111" stroke-width="1.5"/>
+<rect x="585" y="1538" width="277.8" height="12" fill="#111111"/>
+<rect x="864.8" y="1540" width="38" height="8" fill="#fbf7ef"/>
+<text x="868.8" y="1547.4" font-size="12" font-weight="800" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >159</text>
+<text x="585.0" y="1566.0" font-size="13.5" font-weight="400" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" ><tspan font-weight='800'>MiniCPM-V 4.7 int4 · notebook</tspan></text>
+<text x="1048.0" y="1566.0" font-size="10.5" font-weight="600" fill="#5a5a5a" text-anchor="end" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >MacBook Pro 24 GB · 19 min</text>
+<rect x="585" y="1572" width="463" height="12" fill="url(#hach)" stroke="#111111" stroke-width="1.5"/>
+<rect x="585" y="1572" width="277.8" height="12" fill="#d7262e"/>
+<rect x="864.8" y="1574" width="38" height="8" fill="#fbf7ef"/>
+<text x="868.8" y="1581.4" font-size="12" font-weight="800" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >159</text>
+<text x="585.0" y="1600.0" font-size="13.5" font-weight="400" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" ><tspan font-weight='800'>Inkling 2 Mini · notebook</tspan></text>
+<text x="1048.0" y="1600.0" font-size="10.5" font-weight="600" fill="#5a5a5a" text-anchor="end" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >MacBook Pro 24 GB · 40 min</text>
+<rect x="585" y="1606" width="463" height="12" fill="url(#hach)" stroke="#111111" stroke-width="1.5"/>
+<rect x="585" y="1606" width="277.8" height="12" fill="#d7262e"/>
+<rect x="864.8" y="1608" width="38" height="8" fill="#fbf7ef"/>
+<text x="868.8" y="1615.4" font-size="12" font-weight="800" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >159</text>
+<text x="585.0" y="1634.0" font-size="13.5" font-weight="400" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" ><tspan font-weight='800'>Inkling 2 Mini ✱</tspan></text>
+<text x="1048.0" y="1634.0" font-size="10.5" font-weight="600" fill="#5a5a5a" text-anchor="end" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >Strata 0.2.21 · duas placas</text>
+<rect x="585" y="1640" width="463" height="12" fill="url(#hach)" stroke="#111111" stroke-width="1.5"/>
+<rect x="585" y="1640" width="259.3" height="12" fill="#111111"/>
+<rect x="846.3" y="1642" width="38" height="8" fill="#fbf7ef"/>
+<text x="850.3" y="1649.4" font-size="12" font-weight="800" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >158</text>
+<text x="585.0" y="1668.0" font-size="13.5" font-weight="400" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" ><tspan font-weight='800'>Flash UD-Q4 ✱</tspan></text>
+<text x="1048.0" y="1668.0" font-size="10.5" font-weight="600" fill="#5a5a5a" text-anchor="end" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >Strata 0.2.21 + SSD · duas placas</text>
+<rect x="585" y="1674" width="463" height="12" fill="url(#hach)" stroke="#111111" stroke-width="1.5"/>
+<rect x="585" y="1674" width="259.3" height="12" fill="#111111"/>
+<rect x="846.3" y="1676" width="38" height="8" fill="#fbf7ef"/>
+<text x="850.3" y="1683.4" font-size="12" font-weight="800" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >158</text>
+<text x="585.0" y="1702.0" font-size="13.5" font-weight="400" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" ><tspan font-weight='800'>K2 Horizon ✱</tspan></text>
+<text x="1048.0" y="1702.0" font-size="10.5" font-weight="600" fill="#5a5a5a" text-anchor="end" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >llama.cpp b12017 · duas placas</text>
+<rect x="585" y="1708" width="463" height="12" fill="url(#hach)" stroke="#111111" stroke-width="1.5"/>
+<rect x="585" y="1708" width="259.3" height="12" fill="#111111"/>
+<rect x="846.3" y="1710" width="38" height="8" fill="#fbf7ef"/>
+<text x="850.3" y="1717.4" font-size="12" font-weight="800" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >158</text>
+<text x="585.0" y="1736.0" font-size="13.5" font-weight="400" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" ><tspan font-weight='800'>Hemmingway-1 ✱</tspan></text>
+<text x="1048.0" y="1736.0" font-size="10.5" font-weight="600" fill="#5a5a5a" text-anchor="end" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >llama.cpp 0.9 · duas placas</text>
+<rect x="585" y="1742" width="463" height="12" fill="url(#hach)" stroke="#111111" stroke-width="1.5"/>
+<rect x="585" y="1742" width="259.3" height="12" fill="#111111"/>
+<rect x="846.3" y="1744" width="38" height="8" fill="#fbf7ef"/>
+<text x="850.3" y="1751.4" font-size="12" font-weight="800" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >158</text>
+<text x="585.0" y="1770.0" font-size="13.5" font-weight="400" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" ><tspan font-weight='800'>27B Q4 + think-pi ✱</tspan></text>
+<text x="1048.0" y="1770.0" font-size="10.5" font-weight="600" fill="#5a5a5a" text-anchor="end" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >llama.cpp 1.0 + MTP · duas placas</text>
+<rect x="585" y="1776" width="463" height="12" fill="url(#hach)" stroke="#111111" stroke-width="1.5"/>
+<rect x="585" y="1776" width="222.2" height="12" fill="#111111"/>
+<rect x="809.2" y="1778" width="38" height="8" fill="#fbf7ef"/>
+<text x="813.2" y="1785.4" font-size="12" font-weight="800" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >156</text>
+<line x1="585" y1="1798" x2="1048" y2="1798" stroke="#111111" stroke-width="2"/>
+<text x="585.0" y="1813.0" font-size="11" font-weight="600" fill="#5a5a5a" text-anchor="middle" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >144</text>
+<text x="677.6" y="1813.0" font-size="11" font-weight="600" fill="#5a5a5a" text-anchor="middle" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >149</text>
+<text x="770.2" y="1813.0" font-size="11" font-weight="600" fill="#5a5a5a" text-anchor="middle" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >154</text>
+<text x="862.8" y="1813.0" font-size="11" font-weight="600" fill="#5a5a5a" text-anchor="middle" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >159</text>
+<text x="955.4" y="1813.0" font-size="11" font-weight="600" fill="#5a5a5a" text-anchor="middle" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >164</text>
+<text x="1048.0" y="1813.0" font-size="11" font-weight="600" fill="#5a5a5a" text-anchor="middle" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >169</text>
+<text x="585.0" y="1830.0" font-size="13" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >Uma rodada cada. Em vermelho, o notebook sem placa de vídeo. De 156</text>
+<text x="585.0" y="1848.0" font-size="13" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >a 159, a curta não separa ninguém: serve de peneira para a P4</text>
+<text x="585.0" y="1866.0" font-size="13" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >inteira, não de ranking.</text>
+<rect x="24" y="1952" width="1052" height="210" fill="#111111"/>
+<text x="48.0" y="1992.0" font-size="24" font-weight="800" fill="#fff" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >A CHEGADA <tspan fill="#d7262e">ж</tspan> — o que dá para afirmar até aqui</text>
+<path d="M48,2017 l8,4.5 l-8,4.5 z" fill="#d7262e"/>
+<text x="64.0" y="2026.0" font-size="14" font-weight="600" fill="#f2f2f2" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >Só o laço se separa: pensando baixo, o 27B não edita nada (417,</text>
+<text x="64.0" y="2043.0" font-size="14" font-weight="600" fill="#f2f2f2" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >o piso).</text>
+<path d="M48,2057 l8,4.5 l-8,4.5 z" fill="#d7262e"/>
+<text x="64.0" y="2066.0" font-size="14" font-weight="600" fill="#f2f2f2" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >Do 442 ao 460, as diferenças cabem no ruído: ainda não há</text>
+<text x="64.0" y="2083.0" font-size="14" font-weight="600" fill="#f2f2f2" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >vencedor na P4 inteira.</text>
+<path d="M48,2097 l8,4.5 l-8,4.5 z" fill="#d7262e"/>
+<text x="64.0" y="2106.0" font-size="14" font-weight="600" fill="#f2f2f2" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >Rodadas iguais variaram 2, 4 e 8 pontos: decidir pede a P4</text>
+<text x="64.0" y="2123.0" font-size="14" font-weight="600" fill="#f2f2f2" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >inteira três vezes.</text>
+<path d="M560.0,2017 l8,4.5 l-8,4.5 z" fill="#d7262e"/>
+<text x="576.0" y="2026.0" font-size="14" font-weight="600" fill="#f2f2f2" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >Signal 2 e Flash (459) têm uma rodada só, nas condições antigas:</text>
+<text x="576.0" y="2043.0" font-size="14" font-weight="600" fill="#f2f2f2" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >são os primeiros a refazer.</text>
+<path d="M560.0,2057 l8,4.5 l-8,4.5 z" fill="#d7262e"/>
+<text x="576.0" y="2066.0" font-size="14" font-weight="600" fill="#f2f2f2" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >O agente pesa no tempo: o mesmo 27B levou 153 min pelo Hermes</text>
+<text x="576.0" y="2083.0" font-size="14" font-weight="600" fill="#f2f2f2" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >sem LoRA e 34–61 com a LoRA hermes.</text>
+<path d="M560.0,2097 l8,4.5 l-8,4.5 z" fill="#d7262e"/>
+<text x="576.0" y="2106.0" font-size="14" font-weight="600" fill="#f2f2f2" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >Um notebook de 24 GB, sem placa de vídeo, fez 159 na curta com</text>
+<text x="576.0" y="2123.0" font-size="14" font-weight="600" fill="#f2f2f2" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >um 35B em 4 bits (uma rodada).</text>
+<text x="48.0" y="2148.0" font-size="11.5" font-weight="600" fill="#a8a8a8" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >Fonte: RANKING.md, resultados/, resultados-mac/ e casos/ deste repositório · bugs e testes privados · amizade é amizade, mas o tabaco é separado</text>
 </svg>

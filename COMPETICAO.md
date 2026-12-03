@@ -5,8 +5,8 @@
 ## Regras de entrada
 
 - Roda inteiro na máquina de referência (2× RTX 5060 Ti 16 GB, ~60 GB de RAM), sem nuvem.
-- Respeita a régua: VRAM, RAM e CPU até 75% pelo pico (80% para os MoE e o 27B, por exceção anotada).
-- Zero erro de driver (Xid) e nenhuma parada do vigia (83 °C, 350 W) durante as provas.
+- Respeita a régua: VRAM, RAM e CPU até 75% pelo pico (80% para os MoE e o 27B, por exceção anotada), conferida num ensaio antes da prova.
+- Zero erro de driver (Xid) e nenhuma parada do vigia (83 °C, 350 W, bomba, CPU 90 °C) durante as provas.
 - Modelo sem censura não compete em prova com terminal ou repositório.
 
 ## As arenas
@@ -45,8 +45,8 @@
 ## Decisões
 
 - Aprovados em 24/11/2026: arenas, pesos, a PV (Balcão) e o Ryū. Nome: **drujba (ж)**.
-- Em aberto: quando o repositório vira público.
+- Público desde 02/12/2026, só para leitura: participação ainda fechada (`CONTRIBUTING.md`).
 
 ## Desclassificados
 
-- **Maxwell-V1-Flash AD-Q6_K-Q5_K** (24/11/2026). Estabilidade: passou (0 Xid em ~65 min nas duas placas, com a tela na iGPU; em 19/11, com a tela na mesma RTX, tinha dado 15 Xid). Estúdio (P4 curta): 146/169, o último; em 3 de 4 bugs mudou uma linha e estourou o tempo. Criação (Ryū): 55/100 nas duas tentativas (limite de saída 16k e depois 32k igual aos outros, 8 e 26 minutos), sem escrever nada no arquivo; as respostas acabaram no limite de tokens sem nenhuma edição. Não se classificou para as próximas etapas; o peso foi apagado. Caso completo, com os nossos erros e as limitações: `casos/maxwell.md`.
+- **Maxwell-V1-Flash AD-Q6_K-Q5_K** (24/11/2026). Estabilidade: passou (0 Xid em ~65 min nas duas placas, com a tela na iGPU; em 19/11, com a tela na mesma RTX, tinha dado 15 Xid). Estúdio (P4 curta): 146/169, o último; em 3 de 4 bugs não editou nada e estourou o tempo (no A4 mudou 44 linhas); rodada nas condições antigas, a refazer. Criação (Ryū): 55/100 nas duas tentativas (limite de saída 16k e depois 32k igual aos outros, 8 e 26 minutos), sem escrever nada no arquivo; as respostas acabaram no limite de tokens sem nenhuma edição. Não se classificou para as próximas etapas; o peso foi apagado. Caso completo, com os nossos erros e as limitações: `casos/maxwell.md`.
