@@ -18,7 +18,7 @@ O número do anúncio é de um pedido curto, sem o contexto de 64K que o nosso a
 dividido entre as duas placas, o drafter não funciona, então ficou desligado. Mesmo assim, foi o mais rápido e o único
 dentro da régua.
 
-O motor 0.1.71 liga sozinho um modo rápido nas 5060 Ti, que pode mudar as palavras (dá para desligar).
+O motor do Inkling liga sozinho um modo rápido nas 5060 Ti, que pode mudar as palavras (dá para desligar).
 
 ## Código: P4 curta (24/11, Strata 0.2.21, SQ-20, duas placas)
 

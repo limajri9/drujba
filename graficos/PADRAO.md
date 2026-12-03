@@ -32,7 +32,7 @@ quem lê. As artes com fundo próprio (cartaz, teia, caso) saem numa versão só
 
 ## Números honestos
 
-- **A barra começa no piso, e o piso é dito no gráfico:** 144 na P4 curta e 417 na P4 inteira. É o que deram as duas
+- **A barra começa no piso, e o piso é dito no gráfico** (num gráfico de pontos o eixo pode ser recortado, desde que diga o piso): 144 na P4 curta e 417 na P4 inteira. É o que deram as duas
   rodadas que não editaram nenhum arquivo. A disputa real fica do piso para cima.
 - **Ruído antes de ordem:** rodadas iguais variaram até 8 pontos. Diferença dentro do ruído não vira posição, vencedor nem
   "melhor"; o gráfico agrupa e diz isso.

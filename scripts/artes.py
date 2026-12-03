@@ -98,7 +98,7 @@ def q_largada(y0, h):
 
 
 def q_pelotao(y0, h, pelotao):
-    s = quadro(2, X2, y0, h, "O PELOTÃO", "P4 inteira, 442–460: empate no ruído")
+    s = quadro(2, X2, y0, h, "O PELOTÃO", "P4 inteira, 442–460: nada passa claro do ruído")
     yy = y0 + 84
     for r in pelotao:
         rod = r["rodadas"].replace(" ", "")
@@ -107,7 +107,7 @@ def q_pelotao(y0, h, pelotao):
                    curto(r) + (" ✱" if r["antiga"] else ""), f"{r['motor']} · {placas(r)} · {r['agente']}", abaixo, alt=14)
         yy += 56
     s += eixo(X2 + 22, yy - 6, PISO_INTEIRA, MAX_INTEIRA, 19)
-    p, _ = paragrafo(X2 + 22, yy + 28, "Do 442 ao 460, tudo cabe no ruído (quadro 3): ainda não há vencedor. Em vermelho (✱), "
+    p, _ = paragrafo(X2 + 22, yy + 28, "No pelotão, nenhuma diferença passa claramente do ruído (quadro 3): ainda não há vencedor. Em vermelho (✱), "
                      "ao menos uma rodada nas condições antigas, incluindo o Signal 2 e o Flash: são os primeiros a "
                      "refazer, três vezes cada.", CHARS, 13.5)
     return s + p
@@ -133,8 +133,8 @@ def q_ruido(y0, h, pelotao):
                       "diferenças abaixo de 10 a 17 pontos não se distinguem. Por isso o ranking agrupa em vez de "
                       "numerar posições.", CHARS, 13.5)
     s += p
-    p, _ = paragrafo(X1 + 22, yy + 10, "O que se separa é o tempo: o 27B sem LoRA pelo agente Hermes levou 153 min; com a "
-                     "LoRA hermes, 34 e 61 min.", CHARS, 13.5)
+    p, _ = paragrafo(X1 + 22, yy + 10, "O tempo também varia: a mesma configuração (27B + hermes) levou 34 e 61 min, e "
+                     "cada estouro soma 15 minutos.", CHARS, 13.5)
     return s + p
 
 
@@ -192,10 +192,10 @@ def chegada(y0):
     s = [f'<rect x="24" y="{y0}" width="{W_CARTAZ - 48}" height="{h}" fill="{TINTA}"/>',
          texto(48, y0 + 40, f'A CHEGADA <tspan fill="{VERMELHO}">ж</tspan> — o que dá para afirmar até aqui', 24, "#fff", 800)]
     licoes = ["Só o laço se separa: pensando baixo, o 27B não edita nada (417, o piso).",
-              "Do 442 ao 460, as diferenças cabem no ruído: ainda não há vencedor na P4 inteira.",
+              "No pelotão, nenhuma diferença passa claramente do ruído: ainda não há vencedor.",
               "Rodadas iguais variaram 2, 4 e 8 pontos: decidir pede a P4 inteira três vezes.",
               "Signal 2 e Flash (459) têm uma rodada só, nas condições antigas: são os primeiros a refazer.",
-              "O agente pesa no tempo: o mesmo 27B levou 153 min pelo Hermes sem LoRA e 34–61 com a LoRA hermes.",
+              "Antes de novas rodadas: agente em caixa fechada e sessão gravada (ver README).",
               "Um notebook de 24 GB, sem placa de vídeo, fez 159 na curta com um 35B em 4 bits (uma rodada)."]
     for i, licao in enumerate(licoes):
         x, y = (48 if i < 3 else W_CARTAZ / 2 + 10), y0 + 74 + (i % 3) * 40
@@ -237,7 +237,7 @@ def nos_da_teia():
     g = grupos()
     nos = {k: [] for k, _, _ in LEGENDA}
     nos["pelotao"] = [(curto(r) + (" ✱" if r["antiga"] else ""), float(r["media"]), MAX_INTEIRA) for r in g["pelotao"]]
-    nos["ryu"] = [("Flash IQ3_S (ref.)", 100, 100), ("27B Q5 + think-pi", 100, 100), ("Inkling 2 Mini", 100, 100), ("Maxwell", 55, 100)]
+    nos["ryu"] = [("Flash IQ3_S (ref.)", 100, 100), ("27B Q5 + think-pi", 100, 100), ("Inkling 2 Mini", 100, 100), ("Maxwell (55 = nada feito)", 55, 100)]
     nos["curta"] = [(curto(r) + " ✱", float(r["curta"]), MAX_CURTA) for r in sorted(g["curta"], key=lambda r: -float(r["curta"]))]
     nos["notebook"] = [(m["nome"], m["curta"], MAX_CURTA) for m in notebook()]
     nos["dsq"] = [("Maxwell ✱", float(r["curta"]), MAX_CURTA) for r in g["dsq"]]
@@ -292,7 +292,7 @@ def teia():
     s.append(f'<circle cx="{cx}" cy="{cy}" r="100" fill="#f6f7f9"/>')
     s.append(texto(cx, cy + 22, "ж", 88, TINTA, 900, "middle", FONTE_DADOS))
     s.append(texto(cx, cy + 60, "DRUJBA", 22, TINTA, 800, "middle", FONTE_DADOS, 'letter-spacing="4"'))
-    s.append(texto(70, H - 60, "P4 inteira máx. 474 · curta máx. 169 · Ryū máx. 100 · do 442 ao 460: empate no ruído · "
+    s.append(texto(70, H - 60, "P4 inteira máx. 474 · curta máx. 169 · Ryū máx. 100 · pelotão sem diferença clara além do ruído · "
                    "✱ = condições antigas (antes de 24/11 17h30)", 17, TXT2_T, fonte=FONTE_DADOS))
     s.append(texto(70, H - 30, "Fonte: RANKING.md, resultados-mac/ e ryu/LEIA.md deste repositório", 17, TXT2_T, fonte=FONTE_DADOS))
     return "\n".join(s + ["</svg>"])
@@ -342,7 +342,7 @@ def inkling():
     for n in ("Azul = o que ficou em uso ou o próprio Inkling; cinza = arranjo descartado ou comparação.",
               "O anúncio do fabricante (260,7 tok/s) é do SQ-20 v2 numa placa, com pedido curto e sem o contexto de 64K que o nosso",
               "agente exige. Com 64K, o modelo não coube numa placa de 16 GB dentro da régua.",
-              "O motor 0.1.71 liga sozinho um modo rápido nas 5060 Ti, que pode mudar as palavras (dá para desligar).",
+              "O motor do Inkling liga sozinho um modo rápido nas 5060 Ti, que pode mudar as palavras (dá para desligar).",
               "Fonte: resultados/ink-60.json, ryu/LEIA.md e casos/inkling-2-mini.md deste repositório."):
         s.append(texto(X0, y, esc(n), 15, TXT2_I, fonte=FONTE_DADOS))
         y += 24

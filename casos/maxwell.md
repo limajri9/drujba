@@ -11,8 +11,8 @@
 | Data | Prova | Resultado |
 |---|---|---|
 | 18–19/11 | Velocidade (uma placa, 75%) | 299–323 tok/s de leitura de prompt, 24–41 tok/s de saída, VRAM 66–71% |
-| 19/11 | **P2** (20 problemas de raciocínio em português) | **20/20 nas duas configurações** — o melhor resultado da casa nessa prova |
-| 19/11 | P4 (12 bugs, **25 min/bug**, régua antiga, uma placa) | 295 (configuração inicial, 10 bugs) e **423/474** (configuração final); na mesma régua: K2 447, MiniCPM 437 |
+| 19/11 | **P2** (20 problemas de raciocínio em português) | **20/20 nas duas configurações** (prova anterior ao drujba; resultados não publicados aqui) |
+| 19/11 | P4 (12 bugs, **25 min/bug**, régua antiga, uma placa) | 295 (configuração inicial, 10 bugs) e **423/474** (configuração final); na mesma régua antiga: K2 447, MiniCPM 437 (rodadas anteriores ao drujba, sem arquivo publicado aqui) |
 | 19/11 | Estabilidade (tela e CUDA na mesma RTX) | **15 erros Xid 8** no motor dele (`CUDA error: the launch timed out`), 3 quedas ou travas da interface |
 | 24/11 | Estabilidade (tela na GPU integrada, duas RTX livres) | **0 Xid em ~65 min**, 72% de VRAM por placa, 71 °C, 170 W no pico somando as duas |
 | 24/11 | **P4 curta** (4 bugs, 15 min/bug) | **146/169**, 2 pontos acima do piso; abaixo dele no grid só as rodadas que travaram (144). Em 3 dos 4 bugs não editou nada e estourou o tempo; no A4 mudou 44 linhas e ganhou 2 testes acima do piso (144). Rodada nas condições antigas (energia Balanced, limite de saída anterior): merece nova rodada |

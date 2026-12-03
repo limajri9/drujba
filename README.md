@@ -32,7 +32,7 @@ flowchart LR
     V["Vigia: 83 °C, 350 W, erro de driver,<br/>bomba parada, CPU 90 °C"] -. derruba se passar .-> A
 ```
 
-Uma rodada da **P4 curta** leva cerca de uma hora (4 bugs). A **P4 inteira** tem 12 bugs. Cada bug tem 15 minutos.
+Uma rodada da **P4 curta** leva até uma hora (4 bugs; nas rodadas medidas, de 9 a 52 minutos). A **P4 inteira** tem 12 bugs. Cada bug tem 15 minutos.
 
 ## Primeiros resultados (novembro e dezembro de 2026)
 
@@ -50,7 +50,7 @@ Uma rodada da **P4 curta** leva cerca de uma hora (4 bugs). A **P4 inteira** tem
   <img alt="P4 inteira: média de testes escondidos (de 474) contra minutos. Signal 2 459 em 40 min; Flash IQ3_S 459 em 70 min; guardião 27B 456 em 54 min; 27B com LoRAs 455; Hy4-Flash 455 em 120 min; 27B Q4 452; 27B Q4 com LoRA pi-adapted 447; 27B pelo agente Hermes 442 em 153 min. Pontos vazados têm rodada nas condições antigas. Do 442 ao 460, as notas estão empatadas dentro do ruído." src="graficos/entrega-tempo-claro.svg">
 </picture>
 
-- **Na nota, ninguém se separa ainda:** do 442 ao 460 tudo cabe no ruído (ver abaixo). O que já se separa é o **tempo**: de 34 a 153 minutos para os mesmos 12 bugs.
+- **Na nota, ninguém se separa ainda:** no pelotão, nenhuma diferença passa claramente do ruído (os extremos, 442 e 460, ficam no limite; ver abaixo). O tempo varia mais, de 34 a 153 minutos, mas também é quase sempre uma rodada só e pesa muito o número de estouros de 15 minutos.
 - **Tempo:** o mesmo 27B levou 153 min pelo agente Hermes sem LoRA, contra 53–54 pelo pi e 34–61 pelo Hermes com a LoRA hermes. Agente, LoRA e modo de pensar mudam juntos nessas linhas, então isso não isola o agente. O 442 dessa rodada também tem ressalva: no repositório B ela não editou nada.
 
 ### Todos de uma vez
@@ -63,7 +63,7 @@ Tabela completa, com motor, placas e modo de pensar de cada rodada: `RANKING.md`
 
 ![A subida do estúdio, em mangá: o pelotão de ciclistas puxa a subida (Signal 2 e Flash IQ3_S 459, guardião 456, três com 455), outros vêm atrás (452 a 442), o Maxwell caiu e foi desclassificado (DSQ) e o 27B com pensar baixo ficou no laço (417, nenhuma edição).](graficos/subida.png)
 
-*Ilustração de 25/11, anterior à conferência de 03/12. O desenho separa "1º pelotão" e "foram ficando", mas do 442 ao 460, as notas estão empatadas dentro do ruído (ver [Quanto confiar nos números](#quanto-confiar-nos-números)).*
+*Ilustração de 25/11, anterior à conferência de 03/12. O desenho separa "1º pelotão" e "foram ficando", mas no pelotão nenhuma diferença passa claramente do ruído; e Signal 2 e Flash rodaram nas condições antigas (✱) (ver [Quanto confiar nos números](#quanto-confiar-nos-números)).*
 
 
 ## O que esta bancada oferece para quem decide
@@ -77,13 +77,18 @@ Tabela completa, com motor, placas e modo de pensar de cada rodada: `RANKING.md`
 | o que pode dar errado | `casos/` | travamentos, um modelo desclassificado e os erros da própria bancada, escritos para não repetir |
 | tarefas fora da programação | `COMPETICAO.md`, `balcao/`, `ryu/` | atendimento, contas de negócio e criação visual entram como arenas próprias, com pesos publicados |
 
-Tudo vem com a configuração do motor e a régua de recursos. Quem tiver uma máquina parecida pode prever o que vai encontrar. O método (régua, vigia, executor e corretores) está aberto. Os bugs e os testes ficam privados (ver abaixo).
+Tudo vem com a configuração do motor e a régua de recursos. Quem tiver uma máquina parecida ganha uma referência do que esperar. O método (régua, vigia, executor e corretores) está aberto. Os bugs e os testes ficam privados (ver abaixo).
 
 ## Quanto confiar nos números
 
 - **Amostra pequena:** quase tudo tem uma rodada. O ruído vem de três pares, todos do 27B denso (e um par mistura condições). Com tão poucos pares, o desvio real pode estar entre ~2 e ~14 pontos.
 - **Peso dos bugs:** a nota soma testes, então A3 (86 testes) e B3 (92) pesam 37% do total. B1 e B3 nunca passam de 23/27 e 88/92 para ninguém, o que pode ser teste que falha pelo ambiente.
 - **Estouro de tempo:** no estouro, o executor mata o agente, mas processos abertos por ele podem sobreviver e mexer na árvore durante a correção (caso visto no Mac). Isso pode afetar as rodadas com estouro; a correção do executor vem antes das próximas rodadas.
+- **Vazamento possível da solução:** a pasta do agente é uma cópia do código no commit do bug, sem histórico. Mas o agente roda com terminal e sem sandbox, e o repositório real (que tem a correção no histórico) está na mesma máquina, inclusive por um link do `node_modules`. Os registros guardam só a resposta final, não os comandos, então não dá para provar nem descartar que algum modelo olhou ali. Antes das próximas rodadas: agente em caixa fechada, sem acesso ao repositório real, e sessão gravada.
+- **Uma rodada = duas execuções:** o repositório A e o B rodam em execuções separadas, e a rodada soma as duas.
+- **As penalidades da `COMPETICAO.md` ainda não são aplicadas na P4:** quem quebra um teste que já passava só perde aquele ponto.
+- **Configurações, não modelos:** motor, quantização, placas, modo de pensar, agente e LoRA mudam juntos. Temperatura e amostragem por modelo ainda não estão publicadas. Só um tipo de código (Next.js/TypeScript, dois repositórios).
+- **Monitor:** até 22/11 a tela ficava numa das RTX; desde então, na GPU integrada. Isso afeta as rodadas do Signal 2 e do Flash (19–20/11), já marcadas com ✱.
 - **Ninguém de fora reproduz as notas:** os bugs e os testes são privados. O que é público é o método, os resultados por bug e os scripts.
 
 - **Ruído medido:** três configurações rodaram duas vezes e variaram 8 (460/452), 4 (453/457) e 2 pontos (456/454): cerca de **4 pontos de desvio por rodada**. Com só três pares, diferenças **abaixo de 10 a 17 pontos não se distinguem**. Isso cobre quase todo o pelotão (os extremos, 442 e 460, ficam a 18). Só o laço (417) se separa com clareza.
@@ -97,7 +102,7 @@ Tudo vem com a configuração do motor e a régua de recursos. Quem tiver uma m�
 - **P4**: 12 bugs reais, tirados do histórico de dois repositórios privados (A e B, 6 bugs cada), com **testes escondidos** que o modelo não vê. O agente (o [pi](https://pi.dev)) recebe o relato do bug, lê o código, corrige e pode rodar testes. Nota = testes escondidos que passam. Também contamos os testes da pasta (para pegar quem quebra o vizinho), o tempo e as linhas mudadas.
 - **15 minutos por bug** (900 s). Estourou, conta o que ficou.
 - **P4 curta** (uma hora): os bugs A1, A3, A4 e B6, escolhidos no início da bancada. Com os dados de hoje, A3 e B5 são os que mais separam (8 e 7 pontos de amplitude); A1, A4 e B6 variam só 2. Máximo 169.
-- **Régua de recursos**: VRAM, RAM, CPU e leitura do SSD no máximo **75% pelo pico** (exceções anotadas: até 80–85% em alguns MoE). A régua é conferida num ensaio antes da prova; os registros desse ensaio ainda não estão aqui porque têm caminhos da máquina, e vão entrar numa versão limpa. Durante a rodada, um vigia (`scripts/vigia.sh`) derruba o modelo se uma placa passar de 83 °C, se as duas somarem mais de 350 W por 6 s, se aparecer erro Xid do driver, se a bomba do water cooler cair abaixo de 600 rpm ou se a CPU passar de 90 °C. O vigia registra a memória das placas, mas não derruba por ela.
+- **Régua de recursos**: VRAM, RAM, CPU e leitura do SSD no máximo **75% pelo pico** (exceções anotadas: até 80–85% em alguns MoE e no 27B). A régua é conferida num ensaio antes da prova; os registros desse ensaio ainda não estão aqui porque têm caminhos da máquina, e vão entrar numa versão limpa. Durante a rodada, um vigia (`scripts/vigia.sh`) derruba o modelo se uma placa passar de 83 °C, se as duas somarem mais de 350 W por 6 s, se aparecer erro Xid do driver, se a bomba do water cooler cair abaixo de 600 rpm ou se a CPU passar de 90 °C. O vigia registra a memória das placas, mas não derruba por ela.
 - Um modelo nas placas por vez.
 - Limite de saída igual para todos: **32.768 tokens** por resposta (desde 24/11/2026 ~17h30).
 - Vídeos e verificação do Ryū rodam com a CPU limitada a 75% (12 de 16 núcleos).
@@ -131,9 +136,9 @@ Os relatos dos bugs, os testes escondidos, os diffs e os logs. Eles vêm de cód
 
 ## Leituras até agora (novembro e dezembro de 2026)
 
-- **Signal 2** (ajuste do Qwen3.8-Flash-Next) é candidato forte: 459 em 40 min. Mas é uma rodada só, nas condições antigas, e está empatado com o pelotão. É o primeiro da fila para repetir.
+- **Signal 2** (ajuste do Qwen3.8-Flash-Next): 459 em 40 min, numa rodada só, nas condições antigas (✱), empatado com o pelotão. É o primeiro da fila para repetir.
 - **O guardião** (Qwen3.8-27B UD-Q5_K_S, sem LoRA, pensando medium) teve duas rodadas (460/452), média 456, empatado com as versões com LoRA dentro do ruído. Caso completo em `casos/27b-guardiao.md`.
 - **Duas rodadas iguais variaram até 8 pontos:** decisão só com a P4 inteira repetida, e o ranking não numera posições.
 - **Hy4-Flash** resolveu 8 bugs por inteiro numa rodada (os outros, 3 a 7), mas levou 120 min, 3× o Signal 2.
 - A **LoRA pi-adapted** no Qwen3.8-27B Q4, sem pensar, ficou 5 pontos abaixo do mesmo peso pensando (447 × 452, uma rodada cada). Dentro do ruído: não confirma nem desmente a promessa de acurácia igual sem pensar.
-- **Quantização de 4 bits** do Flash, com um terço dos experts vindo do SSD, fez 158 na curta (a de 3 bits fez 166), uma rodada cada. A diferença vem quase toda de um estouro no A3, e motor, placas e SSD também mudaram: não isola a quantização.
+- **Quantização de 4 bits** do Flash, com parte dos experts vindo do SSD, fez 158 na curta (a de 3 bits fez 166), uma rodada cada. A diferença vem quase toda de um estouro no A3, e motor, placas e SSD também mudaram: não isola a quantização.

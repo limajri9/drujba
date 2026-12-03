@@ -112,7 +112,7 @@ def grafico_entrega(tema):
                  "Média da P4 inteira (12 bugs, máximo 474) contra os minutos gastos. Melhor é alto e à esquerda.")
     s.append(f'<text x="24" y="34" font-size="19" font-weight="600" fill="{t["texto"]}">P4 inteira: quanto entrega e quanto demora</text>')
     s.append(f'<text x="24" y="58" font-size="13" fill="{t["texto2"]}">12 bugs reais, máximo 474. Média das rodadas (duas, quando houve). '
-             f'Diferenças abaixo de 10 a 17 pontos não se distinguem (RANKING.md).</text>')
+             f'Piso 417 (eixo recortado). Abaixo de 10 a 17 pontos, não se distingue.</text>')
     for v in range(YMIN, YMAX + 1, 4):
         y = sy(v)
         s.append(f'<line x1="{X0}" y1="{y:.1f}" x2="{X1}" y2="{y:.1f}" stroke="{t["grade"]}" stroke-width="1"/>')

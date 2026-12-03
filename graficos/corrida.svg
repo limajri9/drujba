@@ -72,7 +72,7 @@
 <rect x="563" y="170" width="507" height="740" fill="#fbf7ef" stroke="#111111" stroke-width="3"/>
 <circle cx="567" cy="174" r="17" fill="#d7262e" stroke="#fff" stroke-width="3"/>
 <text x="567.0" y="181.0" font-size="19" font-weight="800" fill="#fff" text-anchor="middle" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >2</text>
-<text x="585.0" y="210.0" font-size="24" font-weight="800" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >O PELOTÃO <tspan font-size="14" font-weight="600" fill="#5a5a5a">· P4 inteira, 442–460: empate no ruído</tspan></text>
+<text x="585.0" y="210.0" font-size="24" font-weight="800" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >O PELOTÃO <tspan font-size="14" font-weight="600" fill="#5a5a5a">· P4 inteira, 442–460: nada passa claro do ruído</tspan></text>
 <line x1="585" y1="222" x2="1048" y2="222" stroke="#111111" stroke-width="2.5"/>
 <text x="585.0" y="254.0" font-size="13.5" font-weight="400" fill="#111111" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" ><tspan font-weight='800'>Signal 2 ✱</tspan></text>
 <text x="1048.0" y="254.0" font-size="10.5" font-weight="600" fill="#5a5a5a" text-anchor="end" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >Strata 0.2.13.1 · uma placa · pi</text>
@@ -142,10 +142,10 @@
 <text x="739.3" y="767.0" font-size="11" font-weight="600" fill="#5a5a5a" text-anchor="middle" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >436</text>
 <text x="893.7" y="767.0" font-size="11" font-weight="600" fill="#5a5a5a" text-anchor="middle" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >455</text>
 <text x="1048.0" y="767.0" font-size="11" font-weight="600" fill="#5a5a5a" text-anchor="middle" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >474</text>
-<text x="585.0" y="786.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >Do 442 ao 460, tudo cabe no ruído (quadro 3): ainda não há vencedor.</text>
-<text x="585.0" y="804.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >Em vermelho (✱), ao menos uma rodada nas condições antigas,</text>
-<text x="585.0" y="822.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >incluindo o Signal 2 e o Flash: são os primeiros a refazer, três</text>
-<text x="585.0" y="840.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >vezes cada.</text>
+<text x="585.0" y="786.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >No pelotão, nenhuma diferença passa claramente do ruído (quadro 3):</text>
+<text x="585.0" y="804.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >ainda não há vencedor. Em vermelho (✱), ao menos uma rodada nas</text>
+<text x="585.0" y="822.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >condições antigas, incluindo o Signal 2 e o Flash: são os primeiros</text>
+<text x="585.0" y="840.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >a refazer, três vezes cada.</text>
 <rect x="36" y="950" width="507" height="470" fill="#111111"/>
 <rect x="30" y="944" width="507" height="470" fill="#fbf7ef" stroke="#111111" stroke-width="3"/>
 <circle cx="34" cy="948" r="17" fill="#d7262e" stroke="#fff" stroke-width="3"/>
@@ -179,8 +179,8 @@
 <text x="52.0" y="1256.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >Três pares medidos: cerca de 4 pontos de desvio por rodada. Com tão</text>
 <text x="52.0" y="1274.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >poucos pares, diferenças abaixo de 10 a 17 pontos não se distinguem.</text>
 <text x="52.0" y="1292.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >Por isso o ranking agrupa em vez de numerar posições.</text>
-<text x="52.0" y="1320.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >O que se separa é o tempo: o 27B sem LoRA pelo agente Hermes levou</text>
-<text x="52.0" y="1338.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >153 min; com a LoRA hermes, 34 e 61 min.</text>
+<text x="52.0" y="1320.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >O tempo também varia: a mesma configuração (27B + hermes) levou 34 e</text>
+<text x="52.0" y="1338.0" font-size="13.5" font-weight="400" fill="#222222" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >61 min, e cada estouro soma 15 minutos.</text>
 <rect x="569" y="950" width="507" height="470" fill="#111111"/>
 <rect x="563" y="944" width="507" height="470" fill="#fbf7ef" stroke="#111111" stroke-width="3"/>
 <circle cx="567" cy="948" r="17" fill="#d7262e" stroke="#fff" stroke-width="3"/>
@@ -304,8 +304,8 @@
 <text x="64.0" y="2026.0" font-size="14" font-weight="600" fill="#f2f2f2" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >Só o laço se separa: pensando baixo, o 27B não edita nada (417,</text>
 <text x="64.0" y="2043.0" font-size="14" font-weight="600" fill="#f2f2f2" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >o piso).</text>
 <path d="M48,2057 l8,4.5 l-8,4.5 z" fill="#d7262e"/>
-<text x="64.0" y="2066.0" font-size="14" font-weight="600" fill="#f2f2f2" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >Do 442 ao 460, as diferenças cabem no ruído: ainda não há</text>
-<text x="64.0" y="2083.0" font-size="14" font-weight="600" fill="#f2f2f2" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >vencedor na P4 inteira.</text>
+<text x="64.0" y="2066.0" font-size="14" font-weight="600" fill="#f2f2f2" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >No pelotão, nenhuma diferença passa claramente do ruído: ainda</text>
+<text x="64.0" y="2083.0" font-size="14" font-weight="600" fill="#f2f2f2" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >não há vencedor.</text>
 <path d="M48,2097 l8,4.5 l-8,4.5 z" fill="#d7262e"/>
 <text x="64.0" y="2106.0" font-size="14" font-weight="600" fill="#f2f2f2" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >Rodadas iguais variaram 2, 4 e 8 pontos: decidir pede a P4</text>
 <text x="64.0" y="2123.0" font-size="14" font-weight="600" fill="#f2f2f2" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >inteira três vezes.</text>
@@ -313,8 +313,8 @@
 <text x="576.0" y="2026.0" font-size="14" font-weight="600" fill="#f2f2f2" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >Signal 2 e Flash (459) têm uma rodada só, nas condições antigas:</text>
 <text x="576.0" y="2043.0" font-size="14" font-weight="600" fill="#f2f2f2" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >são os primeiros a refazer.</text>
 <path d="M560.0,2057 l8,4.5 l-8,4.5 z" fill="#d7262e"/>
-<text x="576.0" y="2066.0" font-size="14" font-weight="600" fill="#f2f2f2" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >O agente pesa no tempo: o mesmo 27B levou 153 min pelo Hermes</text>
-<text x="576.0" y="2083.0" font-size="14" font-weight="600" fill="#f2f2f2" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >sem LoRA e 34–61 com a LoRA hermes.</text>
+<text x="576.0" y="2066.0" font-size="14" font-weight="600" fill="#f2f2f2" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >Antes de novas rodadas: agente em caixa fechada e sessão gravada</text>
+<text x="576.0" y="2083.0" font-size="14" font-weight="600" fill="#f2f2f2" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >(ver README).</text>
 <path d="M560.0,2097 l8,4.5 l-8,4.5 z" fill="#d7262e"/>
 <text x="576.0" y="2106.0" font-size="14" font-weight="600" fill="#f2f2f2" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >Um notebook de 24 GB, sem placa de vídeo, fez 159 na curta com</text>
 <text x="576.0" y="2123.0" font-size="14" font-weight="600" fill="#f2f2f2" text-anchor="start" font-family="'Archivo Narrow','Roboto Condensed','Arial Narrow','Helvetica Neue',Arial,sans-serif" >um 35B em 4 bits (uma rodada).</text>

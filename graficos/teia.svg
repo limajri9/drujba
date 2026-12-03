@@ -74,8 +74,8 @@
 <text x="1361.1" y="445.7" font-size="17" font-weight="600" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >Inkling 2 Mini</text>
 <text x="1361.1" y="466.7" font-size="18" font-weight="800" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >100</text></g>
 <path d="M850,830 C1010,830 1172.0,518.0 1372.0,518.0" fill="none" stroke="#4a5361" stroke-width="1.4"/>
-<g><title>Maxwell: 55 de 100</title><circle cx="1372.0" cy="518.0" r="12.7" fill="#d28e05" stroke="#1f242c" stroke-width="3"/>
-<text x="1394.7" y="515.0" font-size="17" font-weight="600" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >Maxwell</text>
+<g><title>Maxwell (55 = nada feito): 55 de 100</title><circle cx="1372.0" cy="518.0" r="12.7" fill="#d28e05" stroke="#1f242c" stroke-width="3"/>
+<text x="1394.7" y="515.0" font-size="17" font-weight="600" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >Maxwell (55 = nada feito)</text>
 <text x="1394.7" y="536.0" font-size="18" font-weight="800" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >55</text></g>
 <path d="M850,830 C1010,830 1227.7,656.7 1427.7,656.7" fill="none" stroke="#4a5361" stroke-width="1.4"/>
 <g><title>MiniCPM-V 4.7 Q6 ✱: 159 de 169</title><circle cx="1427.7" cy="656.7" r="23.3" fill="#338ced" stroke="#1f242c" stroke-width="3"/>
@@ -116,6 +116,6 @@
 <circle cx="850" cy="830" r="100" fill="#f6f7f9"/>
 <text x="850.0" y="852.0" font-size="88" font-weight="900" fill="#111111" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >ж</text>
 <text x="850.0" y="890.0" font-size="22" font-weight="800" fill="#111111" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" letter-spacing="4">DRUJBA</text>
-<text x="70.0" y="1460.0" font-size="17" font-weight="400" fill="#9aa4b1" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >P4 inteira máx. 474 · curta máx. 169 · Ryū máx. 100 · do 442 ao 460: empate no ruído · ✱ = condições antigas (antes de 24/11 17h30)</text>
+<text x="70.0" y="1460.0" font-size="17" font-weight="400" fill="#9aa4b1" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >P4 inteira máx. 474 · curta máx. 169 · Ryū máx. 100 · pelotão sem diferença clara além do ruído · ✱ = condições antigas (antes de 24/11 17h30)</text>
 <text x="70.0" y="1490.0" font-size="17" font-weight="400" fill="#9aa4b1" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >Fonte: RANKING.md, resultados-mac/ e ryu/LEIA.md deste repositório</text>
 </svg>

@@ -17,8 +17,8 @@ Inkling A1 24/24 (254) · A3 78/86 (900, estouro) · A4 12/12 (347) · B6 45/47 
 Arquivos: `resultados-mac/`.
 
 Referências da estação nos mesmos 4 bugs: Hy4 168 · Flash IQ3_S 166 · Signal 2 163 · **MiniCPM Q6 159 (9 min)** ·
-27B 159 · **Inkling SQ-20 158** · Flash UD-Q4 158. **No notebook, o MiniCPM em 4 bits igualou a nota da estação em
-6 bits, no dobro do tempo, sem placa de vídeo e sem roteador treinado.**
+27B 159 · **Inkling SQ-20 158** · Flash UD-Q4 158. **No notebook, o MiniCPM em 4 bits chegou ao mesmo total da estação em
+6 bits (por bug, os perfis diferem), no dobro do tempo, sem placa de vídeo e sem roteador treinado.**
 
 **Piso da régua:** sem mexer em nada, os testes escondidos já passam 16 + 75 + 8 + 46 = **145** dos 169 (medido direto nos
 commits dos bugs). Na estação, as duas rodadas que não editaram nada deram 144: um teste do B6 oscila (45 ou 46).
