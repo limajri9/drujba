@@ -71,14 +71,14 @@ Propostas para `scripts/rodar.py` (valem para a estação também):
 O formato do prefetchable não carrega LoRA à parte: o caminho é **fundir a LoRA no modelo bf16 e converter de novo**
 (a conversão do MiniCPM está provada: 22 minutos).
 - **Caminho pronto:** existe uma LoRA treinada com RL dentro do pi para o **Inkling 2 Mini**
-  (`harness-hub/Inkling-2-Mini-pi-adapted`). Para o 27B, a família dessas LoRAs foi o que levou o guardião a
-  456 na P4 completa. Teste proposto: fundir na estação, converter para o notebook e rodar a P4 curta contra os 159 do
+  (`harness-hub/Inkling-2-Mini-pi-adapted`). Para o 27B, as LoRAs dessa família (think-pi, hermes) empataram com o guardião sem LoRA
+  (455 × 456, dentro do ruído). Teste proposto: fundir na estação, converter para o notebook e rodar a P4 curta contra os 159 do
   Inkling sem LoRA.
 - **Caminho nosso (MiniCPM):** não há LoRA pública para o MiniCPM-V 4.7 nem para o Qwen3.6-35B-A3B. Proposta: treinar
   na estação (QLoRA, duas placas) com rastros de sessões do agente que deram certo nos repositórios A e B, fundir em
   bf16, levar o modelo fundido para o notebook e converter. **Portão:** passar dos 159 na P4 curta e não piorar a
-  conversa em português. Treinar com o pensamento no mesmo modo em que vai rodar (lição do 27B: LoRA treinada sem
-  pensar perdeu pontos com pensar ligado, e vice-versa).
+  conversa em português. Treinar com o pensamento no mesmo modo em que vai rodar (hipótese, ainda não medida: a LoRA
+  treinada sem pensar ficou 5 pontos abaixo no 27B, dentro do ruído).
 
 ## Limites
 

@@ -15,7 +15,7 @@
 | 19/11 | P4 (12 bugs, **25 min/bug**, régua antiga, uma placa) | 295 (configuração inicial, 10 bugs) e **423/474** (configuração final); na mesma régua: K2 447, MiniCPM 437 |
 | 19/11 | Estabilidade (tela e CUDA na mesma RTX) | **15 erros Xid 8** no motor dele (`CUDA error: the launch timed out`), 3 quedas ou travas da interface |
 | 24/11 | Estabilidade (tela na GPU integrada, duas RTX livres) | **0 Xid em ~65 min**, 72% de VRAM por placa, 71 °C, 170 W no pico somando as duas |
-| 24/11 | **P4 curta** (4 bugs, 15 min/bug) | **146/169**, o último de 11 modelos (os outros: 157–168). Em 3 dos 4 bugs não editou nada e estourou o tempo; no A4 mudou 44 linhas e ganhou 2 testes acima do piso (144). Rodada nas condições antigas (energia Balanced, limite de saída anterior): merece nova rodada |
+| 24/11 | **P4 curta** (4 bugs, 15 min/bug) | **146/169**, 2 pontos acima do piso; abaixo dele no grid só as rodadas que travaram (144). Em 3 dos 4 bugs não editou nada e estourou o tempo; no A4 mudou 44 linhas e ganhou 2 testes acima do piso (144). Rodada nas condições antigas (energia Balanced, limite de saída anterior): merece nova rodada |
 | 24/11 | **Ryū** (arena Criação), tentativa 1 | **55/100**: nenhuma edição; a resposta acabou no limite de 16.384 tokens de saída |
 | 24/11 | Ryū, tentativa 2 (limite igualado em 32.768) | **55/100**: nenhuma edição em 26 minutos; de novo a resposta acabou no limite |
 

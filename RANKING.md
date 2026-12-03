@@ -3,7 +3,7 @@
 Gerado por `scripts/montar.py`. P4 inteira: 12 bugs, máximo 474. P4 curta: A1, A3, A4, B6, máximo 169.
 Quem tem duas rodadas mostra as duas e a média.
 
-**Não há posições numeradas, de propósito.** Rodadas repetidas da mesma configuração variaram 2, 4 e 8 pontos (cerca de 4 pontos de desvio por rodada). Com só três pares medidos, diferenças abaixo de 10 a 17 pontos não se distinguem: todo o pelotão (442–460) está empatado dentro do ruído. Só o laço (417) se separa. Dentro de cada grupo, a ordem é só a da média.
+**Não há posições numeradas, de propósito.** Rodadas repetidas da mesma configuração variaram 2, 4 e 8 pontos (cerca de 4 pontos de desvio por rodada). Com só três pares medidos, diferenças abaixo de 10 a 17 pontos não se distinguem: isso cobre quase todo o pelotão (os extremos, 442 e 460, ficam a 18). Só o laço (417) se separa com clareza. Dentro de cada grupo, a ordem é só a da média.
 
 **✱ = condições antigas:** a rodada começou antes de 24/11/2026 17h30, com energia Balanced e o limite de saída de cada provedor (depois: Performance e 32.768 tokens para todos). Rodadas ✱ precisam ser refeitas antes de comparar.
 
@@ -19,7 +19,7 @@ Quem tem duas rodadas mostra as duas e a média.
 | pelotão | Hy4-Flash Maya-S | Project Maya v1.1.76 | duas, 85% | high | pi | 455✱ | 455.0 | 8 | 120 | 168✱ |
 | pelotão | Qwen3.8-27B UD-Q4_K_M, sem LoRA | llama.cpp 1.0 + MTP | duas | medium | pi | 452✱ | 452.0 | 7 | 59 | 159✱ |
 | pelotão | Qwen3.8-27B UD-Q4_K_M + LoRA pi-adapted | llama.cpp 1.0 + MTP | duas | desligado | pi | 447✱ | 447.0 | 5 | 56 | 157✱ |
-| pelotão | Qwen3.8-27B UD-Q5_K_S, sem LoRA | llama.cpp 1.0 + MTP | duas, 80% | medium | Hermes | 442 | 442.0 | 3 | 153 | 164 |
+| pelotão | Qwen3.8-27B UD-Q5_K_S, sem LoRA (nenhuma edição no repositório B) | llama.cpp 1.0 + MTP | duas, 80% | medium | Hermes | 442 | 442.0 | 3 | 153 | 164 |
 | laço | Qwen3.8-27B UD-Q5_K_S, sem LoRA (TRAVOU: laço, nenhuma edição) | llama.cpp 1.0 + MTP | duas, 80% | low | pi | 417 | 417.0 | 0 | 180 | 144 |
 | laço | Qwen3.8-27B UD-Q5_K_S, sem LoRA (TRAVOU: laço, nenhuma edição) | llama.cpp 1.0 + MTP | duas, 80% | low | Hermes | 417 | 417.0 | 0 | 180 | 144 |
 | só a curta | MiniCPM-V 4.7 Q6 (KV int8, 96K) | Strata 0.2.13.1 + patch KV int8 | uma | medium | pi | — | — | — | — | 159✱ |

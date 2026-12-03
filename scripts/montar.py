@@ -1,15 +1,16 @@
 #!/usr/bin/env python3
 """Monta resultados/ e RANKING.md a partir da bancada local (privada).
 
-Lê os JSON da P4 em ~/.local/share/llms/bancada-2026-11-18/p4/res e a tabela de anonimização
-(~/.local/share/llms/bancada-2026-11-18/anonimizacao-bugs.json, que NÃO entra neste repositório).
+Lê os JSON da P4 da bancada local, na pasta apontada pela variável BANCADA (p4/res), e a tabela de anonimização
+(anonimizacao-bugs.json, que NÃO entra neste repositório).    BANCADA=/caminho/da/bancada python3 scripts/montar.py
 Grava só: código do bug (A1–A6, B1–B6), testes escondidos acertados, testes da pasta, segundos,
 estouro de tempo e linhas mudadas. Caminhos de arquivo, diffs, logs e descrições dos bugs ficam de fora.
 """
 import json
+import os
 from pathlib import Path
 
-BANCADA = Path.home() / ".local/share/llms/bancada-2026-11-18"
+BANCADA = Path(os.environ["BANCADA"])
 RES = BANCADA / "p4/res"
 ANON = json.loads((BANCADA / "anonimizacao-bugs.json").read_text())
 AQUI = Path(__file__).resolve().parent.parent
@@ -25,7 +26,7 @@ MODELOS = {   # rótulo(s) na bancada -> (nome, motor, placas, pensar, agente). 
     ("hy4",): ("Hy4-Flash Maya-S", "Project Maya v1.1.76", "duas, 85%", "high", "pi"),
     ("27b",): ("Qwen3.8-27B UD-Q4_K_M, sem LoRA", "llama.cpp 1.0 + MTP", "duas", "medium", "pi"),
     ("27bpi",): ("Qwen3.8-27B UD-Q4_K_M + LoRA pi-adapted", "llama.cpp 1.0 + MTP", "duas", "desligado", "pi"),
-    ("gmher",): ("Qwen3.8-27B UD-Q5_K_S, sem LoRA", "llama.cpp 1.0 + MTP", "duas, 80%", "medium", "Hermes"),
+    ("gmher",): ("Qwen3.8-27B UD-Q5_K_S, sem LoRA (nenhuma edição no repositório B)", "llama.cpp 1.0 + MTP", "duas, 80%", "medium", "Hermes"),
     ("glpi",): ("Qwen3.8-27B UD-Q5_K_S, sem LoRA (TRAVOU: laço, nenhuma edição)", "llama.cpp 1.0 + MTP", "duas, 80%", "low", "pi"),
     ("glher",): ("Qwen3.8-27B UD-Q5_K_S, sem LoRA (TRAVOU: laço, nenhuma edição)", "llama.cpp 1.0 + MTP", "duas, 80%", "low", "Hermes"),
     ("tpq4",): ("Qwen3.8-27B UD-Q4_K_M + LoRA think-pi", "llama.cpp 1.0 + MTP", "duas", "medium", "pi"),
@@ -98,7 +99,7 @@ def main():
            "Quem tem duas rodadas mostra as duas e a média.", "",
            "**Não há posições numeradas, de propósito.** Rodadas repetidas da mesma configuração variaram 2, 4 e 8 pontos "
            "(cerca de 4 pontos de desvio por rodada). Com só três pares medidos, diferenças abaixo de 10 a 17 pontos não se "
-           "distinguem: todo o pelotão (442–460) está empatado dentro do ruído. Só o laço (417) se separa. "
+           "distinguem: isso cobre quase todo o pelotão (os extremos, 442 e 460, ficam a 18). Só o laço (417) se separa com clareza. "
            "Dentro de cada grupo, a ordem é só a da média.", "",
            "**✱ = condições antigas:** a rodada começou antes de 24/11/2026 17h30, com energia Balanced e o limite de saída de "
            "cada provedor (depois: Performance e 32.768 tokens para todos). Rodadas ✱ precisam ser refeitas antes de comparar.", "",

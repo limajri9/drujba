@@ -2,7 +2,7 @@
 <title id="t">P4 inteira: entrega contra tempo</title><desc id="d">Média da P4 inteira (12 bugs, máximo 474) contra os minutos gastos. Melhor é alto e à esquerda.</desc>
 <rect width="900" height="510" fill="#0d1117"/>
 <text x="24" y="34" font-size="19" font-weight="600" fill="#f0f6fc">P4 inteira: quanto entrega e quanto demora</text>
-<text x="24" y="58" font-size="13" fill="#9198a1">12 bugs reais, máximo 474. Média das rodadas (duas, quando houve). Notas a menos de 10 pontos uma da outra estão empatadas no ruído.</text>
+<text x="24" y="58" font-size="13" fill="#9198a1">12 bugs reais, máximo 474. Média das rodadas (duas, quando houve). Diferenças abaixo de 10 a 17 pontos não se distinguem (RANKING.md).</text>
 <line x1="90" y1="400.0" x2="860" y2="400.0" stroke="#3d444d" stroke-width="1"/>
 <text x="82" y="404.0" font-size="12" text-anchor="end" fill="#9198a1">440</text>
 <line x1="90" y1="345.5" x2="860" y2="345.5" stroke="#3d444d" stroke-width="1"/>

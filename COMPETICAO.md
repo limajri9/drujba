@@ -5,7 +5,7 @@
 ## Regras de entrada
 
 - Roda inteiro na máquina de referência (2× RTX 5060 Ti 16 GB, ~60 GB de RAM), sem nuvem.
-- Respeita a régua: VRAM, RAM e CPU até 75% pelo pico (80% para os MoE e o 27B, por exceção anotada), conferida num ensaio antes da prova.
+- Respeita a régua: VRAM, RAM e CPU até 75% pelo pico (até 80–85% em alguns MoE e no 27B, por exceção anotada; o Hy4 rodou a 85%), conferida num ensaio antes da prova.
 - Zero erro de driver (Xid) e nenhuma parada do vigia (83 °C, 350 W, bomba, CPU 90 °C) durante as provas.
 - Modelo sem censura não compete em prova com terminal ou repositório.
 
@@ -18,7 +18,7 @@
 | **Raciocínio em português** | todos | **P2**: 20 problemas em PT-BR (contas, lógica, regimento) | 10% |
 | **Agente com ferramentas** | todos | **P3**: tarefas em PT-BR pelo Hermes, nota contra a fonte | 15% |
 | **Balcão** (nova) | microempresário e vendas | **PV**: 10 tarefas de negócio: proposta comercial, resposta a cliente insatisfeito, cobrança educada, preço com margem (a conta é conferida por programa), resumo de planilha, post de divulgação | 10% |
-| **Criação** (nova) | estúdio criativo, vitrine, marketing visual | **Ryū**: numa cena voxel pronta (pagode de 5 andares, 21.679 voxels, Three.js), pôr um dragão ryū voando em volta do pagode sem tocar em nada do mundo. Correção por programa: mundo estático idêntico byte a byte, só cores da paleta, teto de 32 mil voxels, abre sem erro no navegador sem tela, dragão inteiro no quadro e em movimento, sem colidir com nuvens. A beleza é nota à parte, dada pelo júri humano | 10% |
+| **Criação** (nova) | estúdio criativo, vitrine, marketing visual | **Ryū**: numa cena voxel pronta (pagode de 5 andares, 21.679 voxels, WebGL2 puro), pôr um dragão ryū voando em volta do pagode sem tocar em nada do mundo. Correção por programa (`ryu/verificar.mjs`, 0–100): abre sem erro 20, mundo estático intacto (mesma assinatura dos voxels por cor) 20, dragão visível 20, em movimento 15, inteiro no quadro 10, só cores da paleta 10, teto de 32 mil voxels 5. A beleza é nota à parte, dada pelo júri humano | 10% |
 | Exibição | — | **Pagoda Defense**: um jogo inteiro numa resposta (não pontua) | — |
 
 ## Como a nota é contada

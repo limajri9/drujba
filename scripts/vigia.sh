@@ -1,7 +1,7 @@
 #!/bin/bash
 # Vigia de teste nas duas placas: CSV a cada 2 s; para a unit se T>83°C, soma das placas > LIMITE_W (padrão 350 W) por 3 amostras seguidas, ou Xid novo no kernel.
 # Desde 24/11: também BOMBA do water cooler (fan3 do nct6799) < BOMBA_MIN (600 rpm) por 3 amostras, ou CPU (k10temp Tctl) > CPU_MAX (90 °C). Grava sistema.csv.
-D=${SAIDA:-$(dirname "$0")}; CSV=$D/gpus.csv; EV=$D/eventos.log; UNIT=${UNIT:-signal2-strata-soneca}
+D=${SAIDA:-$(dirname "$0")}; CSV=$D/gpus.csv; EV=$D/eventos.log; UNIT=${UNIT:?defina UNIT, a unit systemd do modelo}
 echo "ts,idx,temp,power,sm_mhz,mem_mhz,fan,mem_used,util,throttle,pcie_gen" > $CSV
 HW=$(grep -l "^nct6799$" /sys/class/hwmon/hwmon*/name 2>/dev/null | head -1 | xargs -r dirname); HK=$(grep -l "^k10temp$" /sys/class/hwmon/hwmon*/name 2>/dev/null | head -1 | xargs -r dirname)
 echo "ts,bomba_rpm,cpu_c" > $D/sistema.csv

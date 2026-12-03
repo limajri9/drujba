@@ -30,8 +30,8 @@
 <text x="390" y="177.0" font-size="12.5" text-anchor="end" fill="#f0f6fc">Qwen3.8-27B UD-Q5_K_S + LoRA hermes (Hermes, sem pensar)</text>
 <path d="M400,165.0 H724.0 Q728.0,165.0 728.0,169.0 V175.0 Q728.0,179.0 724.0,179.0 H400 Z" fill="#338ced"/>
 <text x="734.0" y="177.0" font-size="12.5" fill="#f0f6fc">164.5</text></g>
-<g><title>Qwen3.8-27B UD-Q5_K_S, sem LoRA (Hermes): 164 de 169 (+20 acima do piso)</title>
-<text x="390" y="201.0" font-size="12.5" text-anchor="end" fill="#f0f6fc">Qwen3.8-27B UD-Q5_K_S, sem LoRA (Hermes)</text>
+<g><title>Qwen3.8-27B UD-Q5_K_S, sem LoRA (nenhuma edição no repositório B) (Hermes): 164 de 169 (+20 acima do piso)</title>
+<text x="390" y="201.0" font-size="12.5" text-anchor="end" fill="#f0f6fc">Qwen3.8-27B UD-Q5_K_S, sem LoRA (nenhuma edição no repos…</text>
 <path d="M400,189.0 H716.0 Q720.0,189.0 720.0,193.0 V199.0 Q720.0,203.0 716.0,203.0 H400 Z" fill="#338ced"/>
 <text x="726.0" y="201.0" font-size="12.5" fill="#f0f6fc">164</text></g>
 <g><title>Signal 2 Flash Next Gyro-S ✱: 163 de 169 (+19 acima do piso)</title>
