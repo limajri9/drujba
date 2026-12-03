@@ -84,6 +84,12 @@ Tudo vem com a configuração do motor e a régua de recursos. Quem tiver uma m�
 - Vídeos e verificação do Ryū rodam com a CPU limitada a 75% (12 de 16 núcleos).
 - Perfil de energia do sistema: **Performance** desde 24/11/2026 16:58 (as rodadas anteriores foram em Balanced; os modelos que dependem de CPU serão refeitos).
 
+## Participação
+
+O drujba é público para ser **lido e conferido**, mas ainda não aceita participação: estamos amadurecendo a régua,
+as arenas e o formato dos resultados. Por enquanto não recebemos modelos para testar, pull requests nem issues.
+Quando abrirmos, as regras vão estar em `CONTRIBUTING.md`.
+
 ## O que está aqui
 
 | | |
