@@ -91,7 +91,8 @@ def main():
             c = [d[b] for b in CURTA if b in d]
             return sum(x["escondidos"][0] for x in c) if len(c) == 4 else None
         inteiras = [f'{sum(x["escondidos"][0] for x in d.values())}{k}' for d, k in zip(rodadas, conds) if len(d) == 12]
-        inteiros = [sum(x["escondidos"][0] == x["escondidos"][1] for x in d.values()) for d in rodadas if len(d) == 12]
+        # 0 de 0 = os testes escondidos nem carregaram (ex.: o agente apagou um export que eles usam): não é bug inteiro.
+        inteiros = [sum(0 < x["escondidos"][1] == x["escondidos"][0] for x in d.values()) for d in rodadas if len(d) == 12]
         minutos = [round(sum(x["seg"] for x in d.values()) / 60) for d in rodadas if len(d) == 12]
         cs = [f"{curta(d)}{k}" for d, k in zip(rodadas, conds) if curta(d) is not None]
         notas = [sum(x["escondidos"][0] for x in d.values()) for d in rodadas if len(d) == 12]
