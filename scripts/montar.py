@@ -33,7 +33,7 @@ MODELOS = {   # rótulo(s) na bancada -> (nome, motor, placas, pensar, agente). 
     ("ink",): ("Inkling 2 Mini SQ-20", "Strata 0.2.21", "duas", "medium", "pi"),
     ("ud",): ("Qwen3.8-Flash-Next UD-Q4_K_XL", "Strata 0.2.21 + SSD", "duas, 80%", "medium", "pi"),
     ("k2c",): ("K2 Horizon (k2-mova), experts na CPU", "llama.cpp b12017", "duas", "medium→high", "pi"),
-    ("minic",): ("MiniCPM-V 4.7 Q6 (KV int8, 96K)", "Strata 0.2.13.1 + patch KV int8", "uma", "medium", "pi"),
+    ("minic", "mcpm47"): ("MiniCPM-V 4.7 Q6 (KV int8, 96K)", "Strata 0.2.13.1 + patch KV int8", "uma", "medium", "pi"),
     ("hemc",): ("Hemmingway-1 IQ3_XS", "llama.cpp 0.9", "duas", "medium", "pi"),
     ("maxc",): ("Maxwell-V1-Flash AD-Q6_K-Q5_K (DESCLASSIFICADO)", "llama.cpp 1.0 + porte maxwell-moe", "duas", "medium", "pi"),
     ("mcpm5",): ("MiniCPM5-15B-A2.5B Q8_0 (oficial)", "llama.cpp b12973", "duas", "ligado (padrão)", "pi"),

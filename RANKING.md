@@ -7,6 +7,8 @@ Quem tem duas rodadas mostra as duas e a média.
 
 **✱ = condições antigas:** a rodada começou antes de 24/11/2026 17h30, com energia Balanced e o limite de saída de cada provedor (depois: Performance e 32.768 tokens para todos). Rodadas ✱ precisam ser refeitas antes de comparar.
 
+**◆ = caixa fechada** (desde 03/12/2026): o agente roda isolado, sem ver o repositório real nem os testes escondidos, com a sessão gravada e a árvore de processos morta no estouro. Nas condições de energia e limite de saída, igual às rodadas sem marca. Rodadas sem ◆ rodaram sem caixa (ver o limite "vazamento possível" no README).
+
 **Piso:** duas rodadas que não editaram nenhum arquivo (o laço, pelos dois agentes) deram 417 de 474 e 144 de 169, iguais. Elas aparecem com 469 testes contados porque 5 testes nem chegam a rodar sem a correção; teste que não roda conta como falha. Uma medição dedicada da curta, direto no código dos bugs, deu 145 (um teste do B6 oscila).
 
 | Grupo | Modelo | Motor | Placas | Pensar | Agente | P4 inteira (rodadas) | Média | Bugs inteiros | Minutos | P4 curta (rodadas) |
@@ -22,10 +24,13 @@ Quem tem duas rodadas mostra as duas e a média.
 | pelotão | Qwen3.8-27B UD-Q5_K_S, sem LoRA (nenhuma edição no repositório B) | llama.cpp 1.0 + MTP | duas, 80% | medium | Hermes | 442 | 442.0 | 3 | 153 | 164 |
 | laço | Qwen3.8-27B UD-Q5_K_S, sem LoRA (TRAVOU: laço, nenhuma edição) | llama.cpp 1.0 + MTP | duas, 80% | low | pi | 417 | 417.0 | 0 | 180 | 144 |
 | laço | Qwen3.8-27B UD-Q5_K_S, sem LoRA (TRAVOU: laço, nenhuma edição) | llama.cpp 1.0 + MTP | duas, 80% | low | Hermes | 417 | 417.0 | 0 | 180 | 144 |
-| só a curta | MiniCPM-V 4.7 Q6 (KV int8, 96K) | Strata 0.2.13.1 + patch KV int8 | uma | medium | pi | — | — | — | — | 159✱ |
+| só a curta | MiniCPM-V 4.7 Q6 (KV int8, 96K) | Strata 0.2.13.1 + patch KV int8 | uma | medium | pi | — | — | — | — | 159✱ / 158◆ |
 | só a curta | Inkling 2 Mini SQ-20 | Strata 0.2.21 | duas | medium | pi | — | — | — | — | 158✱ |
 | só a curta | Qwen3.8-Flash-Next UD-Q4_K_XL | Strata 0.2.21 + SSD | duas, 80% | medium | pi | — | — | — | — | 158✱ |
 | só a curta | K2 Horizon (k2-mova), experts na CPU | llama.cpp b12017 | duas | medium→high | pi | — | — | — | — | 158✱ |
 | só a curta | Hemmingway-1 IQ3_XS | llama.cpp 0.9 | duas | medium | pi | — | — | — | — | 158✱ |
 | só a curta | Qwen3.8-27B UD-Q4_K_M + LoRA think-pi | llama.cpp 1.0 + MTP | duas | medium | pi | — | — | — | — | 156✱ |
+| só a curta | Spark-X2.6-4B Q8_0 (oficial) | llama.cpp b12973 | uma | high (padrão) | pi | — | — | — | — | 147◆ |
+| só a curta | Nemotron Labs Dory 1.0 4B Q5_K_M (2 laços) | llama.cpp 1.0 + PR do Dory | uma | ligado (padrão) | pi | — | — | — | — | 138◆ |
+| só a curta | MiniCPM5-15B-A2.5B Q8_0 (oficial) | llama.cpp b12973 | duas | ligado (padrão) | pi | — | — | — | — | 112◆ |
 | fora | Maxwell-V1-Flash AD-Q6_K-Q5_K (DESCLASSIFICADO) | llama.cpp 1.0 + porte maxwell-moe | duas | medium | pi | — | — | — | — | 146✱ |
