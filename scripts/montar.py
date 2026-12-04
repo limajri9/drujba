@@ -36,6 +36,9 @@ MODELOS = {   # rótulo(s) na bancada -> (nome, motor, placas, pensar, agente). 
     ("minic",): ("MiniCPM-V 4.7 Q6 (KV int8, 96K)", "Strata 0.2.13.1 + patch KV int8", "uma", "medium", "pi"),
     ("hemc",): ("Hemmingway-1 IQ3_XS", "llama.cpp 0.9", "duas", "medium", "pi"),
     ("maxc",): ("Maxwell-V1-Flash AD-Q6_K-Q5_K (DESCLASSIFICADO)", "llama.cpp 1.0 + porte maxwell-moe", "duas", "medium", "pi"),
+    ("mcpm5",): ("MiniCPM5-15B-A2.5B Q8_0 (oficial)", "llama.cpp b12973", "duas", "ligado (padrão)", "pi"),
+    ("spark",): ("Spark-X2.6-4B Q8_0 (oficial)", "llama.cpp b12973", "uma", "high (padrão)", "pi"),
+    ("dory",): ("Nemotron Labs Dory 1.0 4B Q5_K_M (2 laços)", "llama.cpp 1.0 + PR do Dory", "uma", "ligado (padrão)", "pi"),
 }
 
 
@@ -64,6 +67,8 @@ def carregar(rot):
             for h, v in json.loads(f.read_text()).items():
                 d[ANON[h]] = {"escondidos": v["escondidos"], "pasta": v["pasta"], "seg": v["seg"],
                               "estouro": v["estouro"], "linhas": v["linhas"]}
+                if "caixa" in v:   # desde 03/12: agente em caixa fechada (scripts/rodar.py)
+                    d[ANON[h]].update(caixa=v["caixa"], sobreviventes=v["sobreviventes"])
     return d
 
 
@@ -78,7 +83,8 @@ def main():
                 continue
             (AQUI / "resultados" / f"{r}-60.json").write_text(json.dumps(dict(sorted(d.items())), indent=1) + "\n")
             rodadas.append(d)
-            conds.append("" if r in ATUAIS else "✱")
+            fechada = all("caixa" in x for x in d.values())
+            conds.append("◆" if fechada else ("" if r in ATUAIS else "✱"))
         if not rodadas:
             continue
         def curta(d):
@@ -103,6 +109,9 @@ def main():
            "Dentro de cada grupo, a ordem é só a da média.", "",
            "**✱ = condições antigas:** a rodada começou antes de 24/11/2026 17h30, com energia Balanced e o limite de saída de "
            "cada provedor (depois: Performance e 32.768 tokens para todos). Rodadas ✱ precisam ser refeitas antes de comparar.", "",
+           "**◆ = caixa fechada** (desde 03/12/2026): o agente roda isolado, sem ver o repositório real nem os testes "
+           "escondidos, com a sessão gravada e a árvore de processos morta no estouro. Nas condições de energia e limite de saída, "
+           "igual às rodadas sem marca. Rodadas sem ◆ rodaram sem caixa (ver o limite \"vazamento possível\" no README).", "",
            "**Piso:** duas rodadas que não editaram nenhum arquivo (o laço, pelos dois agentes) deram 417 de 474 e 144 de 169, "
            "iguais. Elas aparecem com 469 testes contados porque 5 testes nem chegam a rodar sem a correção; teste que não roda "
            "conta como falha. Uma medição dedicada da curta, direto no código dos bugs, deu 145 (um teste do B6 oscila).", "",

@@ -83,8 +83,9 @@ Tudo vem com a configuração do motor e a régua de recursos. Quem tiver uma m�
 
 - **Amostra pequena:** quase tudo tem uma rodada. O ruído vem de três pares, todos do 27B denso (e um par mistura condições). Com tão poucos pares, o desvio real pode estar entre ~2 e ~14 pontos.
 - **Peso dos bugs:** a nota soma testes, então A3 (86 testes) e B3 (92) pesam 37% do total. B1 e B3 nunca passam de 23/27 e 88/92 para ninguém, o que pode ser teste que falha pelo ambiente.
-- **Estouro de tempo:** no estouro, o executor mata o agente, mas processos abertos por ele podem sobreviver e mexer na árvore durante a correção (caso visto no Mac). Isso pode afetar as rodadas com estouro; a correção do executor vem antes das próximas rodadas.
-- **Vazamento possível da solução:** a pasta do agente é uma cópia do código no commit do bug, sem histórico. Mas o agente roda com terminal e sem sandbox, e o repositório real (que tem a correção no histórico) está na mesma máquina, inclusive por um link do `node_modules`. Os registros guardam só a resposta final, não os comandos, então não dá para provar nem descartar que algum modelo olhou ali. Antes das próximas rodadas: agente em caixa fechada, sem acesso ao repositório real, e sessão gravada.
+- **Estouro de tempo (rodadas sem ◆):** no estouro, o executor antigo matava o agente, mas processos abertos por ele podiam sobreviver e mexer na árvore durante a correção (caso visto no Mac). Isso pode afetar as rodadas antigas com estouro. Desde 03/12/2026 a caixa fechada mata a árvore inteira antes do diff e registra quantos processos sobraram (`sobreviventes`, esperado 0).
+- **Vazamento possível da solução (rodadas sem ◆):** a pasta do agente era uma cópia do código no commit do bug, sem histórico. Mas o agente rodava com terminal e sem sandbox, e o repositório real (que tem a correção no histórico) estava na mesma máquina, inclusive por um link do `node_modules`. Os registros dessas rodadas guardam só a resposta final, então não dá para provar nem descartar que algum modelo olhou ali.
+- **Caixa fechada (rodadas ◆, desde 03/12/2026):** o agente roda num bubblewrap com home vazia; vê só a pasta do bug e um `node_modules` congelado em camada temporária. O repositório real, os testes escondidos e o resto da máquina não existem lá dentro. A sessão inteira do agente fica gravada (privada, porque tem o código). Antes da primeira rodada ◆, os testes escondidos rodados pela caixa no código sem correção deram, bug a bug, o mesmo das rodadas sem edição (417): a caixa não muda a nota. Limite que fica: a rede é a da máquina (o agente precisa do modelo em 127.0.0.1); sem credenciais na caixa, os repositórios privados não abrem.
 - **Uma rodada = duas execuções:** o repositório A e o B rodam em execuções separadas, e a rodada soma as duas.
 - **As penalidades da `COMPETICAO.md` ainda não são aplicadas na P4:** quem quebra um teste que já passava só perde aquele ponto.
 - **Configurações, não modelos:** motor, quantização, placas, modo de pensar, agente e LoRA mudam juntos. Temperatura e amostragem por modelo ainda não estão publicadas. Só um tipo de código (Next.js/TypeScript, dois repositórios).
@@ -120,7 +121,7 @@ Quando abrirmos, as regras vão estar em `CONTRIBUTING.md`.
 |---|---|
 | `RANKING.md` | a tabela, gerada a partir dos resultados |
 | `resultados/*.json` | nota por bug (código A1–B6), testes da pasta, segundos, estouro e linhas mudadas |
-| `scripts/rodar.py` | o executor da P4 (precisa dos repositórios e dos testes, que não são públicos) |
+| `scripts/rodar.py` | o executor da P4, em caixa fechada desde 03/12/2026 (precisa dos repositórios e dos testes, que não são públicos) |
 | `scripts/vigia.sh` | vigia de temperatura, consumo, Xid, bomba e CPU |
 | `scripts/vel.py` | teste de velocidade (código, texto, JSON e um prompt de 44 mil tokens) |
 | `scripts/montar.py` | gera `resultados/` e `RANKING.md` |
