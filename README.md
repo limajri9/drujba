@@ -31,7 +31,8 @@ Seis configurações, uma por vez, na mesma madrugada. Detalhes, medidas e limit
 ![Signal 2 e Qwen4 FITQ: leitura do prompt 923 contra 3.367 tok/s (2.542 contra 4.846 em prompts de 8 mil+ tokens), geração 99,7 contra 126,1 tok/s, placas a 73%/76% contra 72%/71%, e a configuração de cada um.](graficos/p4-2026-12-11-2-signal2-fitq-ptbr.png)
 
 - **Parciais:** o Hy4 parou em 10 de 12 bugs (CPU a 91–92 °C na carga do modelo) e o guardião em 8 de 12 (dois erros
-  Xid 8 do driver no llama.cpp do ramo maxwell; reteste em andamento em outro llama.cpp). O Ling só roda numa placa:
+  Xid 8 do driver no llama.cpp do ramo maxwell; no reteste no llama.cpp b12973, outro Xid 8 na mesma placa: o 27B
+  denso derruba a placa nos dois motores e saiu de serviço). O FITQ virou o Qwen4 da casa. O Ling só roda numa placa:
   em duas, o motor cai.
 
 ![Testes escondidos por bug e por modelo: ninguém fecha o B1 (23 de 27) nem o B3 (88 de 92); e os cinco problemas da noite (Ling em duas placas, reserva de VRAM, CPU do Hy4, Xid 8 do guardião, limites da casa).](graficos/p4-2026-12-11-3-desafios-ptbr.png)
