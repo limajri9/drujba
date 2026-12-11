@@ -39,6 +39,13 @@ MODELOS = {   # rótulo(s) na bancada -> (nome, motor, placas, pensar, agente). 
     ("mcpm5",): ("MiniCPM5-15B-A2.5B Q8_0 (oficial)", "llama.cpp b12973", "duas", "ligado (padrão)", "pi"),
     ("spark",): ("Spark-X2.6-4B Q8_0 (oficial)", "llama.cpp b12973", "uma", "high (padrão)", "pi"),
     ("dory",): ("Nemotron Labs Dory 1.0 4B Q5_K_M (2 laços)", "llama.cpp 1.0 + PR do Dory", "uma", "ligado (padrão)", "pi"),
+    # Rodada de 11/12/2026 (P4 inteira, caixa fechada, um modelo por vez; ver casos/p4-2026-12-11.md).
+    ("sigb",): ("Signal 2 Flash Next Gyro-S", "Strata 0.2.28 (motor 0.1.73)", "duas", "medium", "pi"),
+    ("q4b",): ("Qwen4-35B-A3B IQ3_XXS (GSQ-RCO)", "llama.cpp b12973 + MTP", "duas", "medium", "pi"),
+    ("fitqm",): ("Qwen4-35B-A3B FITQ 4.0 bpw (candidato)", "Project Maya 1.2.11 (maya-qwen4moe)", "duas, até 85%", "medium", "pi"),
+    ("lingm",): ("Ling-3.2-air Maya-L (candidato)", "Project Maya 1.2.11 (maya-ling)", "uma", "medium", "pi"),
+    ("hy4m",): ("Hy4-Flash Maya-S (candidato; PARCIAL: parado em 10 de 12 bugs, CPU a 91 °C)", "Project Maya 1.2.11 (maya-hy4)", "duas, até 85%", "medium", "pi"),
+    ("guardb",): ("GUARDIÃO: Qwen3.8-27B UD-Q5_K_S, sem LoRA (PARCIAL: parado em 8 de 12 bugs, erro Xid 8 do driver)", "llama.cpp, ramo maxwell", "duas", "medium", "pi"),
 }
 
 
@@ -52,6 +59,8 @@ ATUAIS = {"gmpi", "gmpi2", "tpq5r2", "herher", "herher2", "gmher", "glpi", "glhe
 
 
 def grupo(nome, media, curta_so):
+    if "PARCIAL" in nome:
+        return "parcial"
     if "DESCLASSIFICADO" in nome:
         return "fora"
     if "TRAVOU" in nome:
@@ -94,19 +103,33 @@ def main():
         # 0 de 0 = os testes escondidos nem carregaram (ex.: o agente apagou um export que eles usam): não é bug inteiro.
         inteiros = [sum(0 < x["escondidos"][1] == x["escondidos"][0] for x in d.values()) for d in rodadas if len(d) == 12]
         minutos = [round(sum(x["seg"] for x in d.values()) / 60) for d in rodadas if len(d) == 12]
+        # Rodada parcial (parou antes dos 12 bugs): mostra quanto fez nos bugs que rodou; não entra na média.
+        for d, k in zip(rodadas, conds):
+            if len(d) < 12 and curta(d) is None:
+                feitos, total = (sum(x["escondidos"][i] for x in d.values()) for i in (0, 1))
+                inteiras.append(f"parcial: {feitos} de {total} em {len(d)} bugs{k}")
+                inteiros.append(sum(0 < x["escondidos"][1] == x["escondidos"][0] for x in d.values()))
+                minutos.append(round(sum(x["seg"] for x in d.values()) / 60))
         cs = [f"{curta(d)}{k}" for d, k in zip(rodadas, conds) if curta(d) is not None]
         notas = [sum(x["escondidos"][0] for x in d.values()) for d in rodadas if len(d) == 12]
         media = round(sum(notas) / len(notas), 1) if notas else None
-        ordem = media if media is not None else curta(rodadas[0]) * 474 / 169
+        if media is not None:
+            ordem = media
+        elif curta(rodadas[0]) is not None:
+            ordem = curta(rodadas[0]) * 474 / 169
+        else:   # só rodada parcial: proporção dos testes escondidos nos bugs que rodou
+            d = rodadas[0]
+            ordem = sum(x["escondidos"][0] for x in d.values()) / sum(x["escondidos"][1] for x in d.values()) * 474
         linhas.append((ordem, grupo(nome, media, media is None), nome, motor, placas, pensar, agente, cs, inteiras, media, inteiros, minutos))
-    ordem_grupo = {"pelotão": 0, "laço": 1, "só a curta": 2, "fora": 3}
+    ordem_grupo = {"pelotão": 0, "parcial": 1, "laço": 2, "só a curta": 3, "fora": 4}
     linhas.sort(key=lambda x: (ordem_grupo[x[1]], -x[0]))
     out = ["# Ranking — P4 (bugs reais, testes escondidos, 15 min por bug)", "",
            "Gerado por `scripts/montar.py`. P4 inteira: 12 bugs, máximo 474. P4 curta: A1, A3, A4, B6, máximo 169.",
            "Quem tem duas rodadas mostra as duas e a média.", "",
            "**Não há posições numeradas, de propósito.** Rodadas repetidas da mesma configuração variaram 2, 4 e 8 pontos "
            "(cerca de 4 pontos de desvio por rodada). Com só três pares medidos, diferenças abaixo de 10 a 17 pontos não se "
-           "distinguem: isso cobre quase todo o pelotão (os extremos, 442 e 460, ficam a 18). Só o laço (417) se separa com clareza. "
+           "distinguem: isso cobre quase todo o pelotão. Os extremos (442 e 463) ficam a 21, mas o 442 é a rodada que não editou "
+           "nada no repositório B. Só o laço (417) se separa com clareza. "
            "Dentro de cada grupo, a ordem é só a da média.", "",
            "**✱ = condições antigas:** a rodada começou antes de 24/11/2026 17h30, com energia Balanced e o limite de saída de "
            "cada provedor (depois: Performance e 32.768 tokens para todos). Rodadas ✱ precisam ser refeitas antes de comparar.", "",
@@ -116,6 +139,8 @@ def main():
            "**Piso:** duas rodadas que não editaram nenhum arquivo (o laço, pelos dois agentes) deram 417 de 474 e 144 de 169, "
            "iguais. Elas aparecem com 469 testes contados porque 5 testes nem chegam a rodar sem a correção; teste que não roda "
            "conta como falha. Uma medição dedicada da curta, direto no código dos bugs, deu 145 (um teste do B6 oscila).", "",
+           "**Parcial:** a rodada parou antes dos 12 bugs (a vigia derrubou o modelo). Mostra o que fez nos bugs que rodou, "
+           "fica fora da média e do pelotão e precisa ser refeita.", "",
            "| Grupo | Modelo | Motor | Placas | Pensar | Agente | P4 inteira (rodadas) | Média | Bugs inteiros | Minutos | P4 curta (rodadas) |",
            "|---|---|---|---|---|---|---|---|---|---|---|"]
     for _, g, nome, motor, placas, pensar, agente, cs, inteiras, media, inteiros, minutos in linhas:

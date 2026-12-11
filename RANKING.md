@@ -3,7 +3,7 @@
 Gerado por `scripts/montar.py`. P4 inteira: 12 bugs, máximo 474. P4 curta: A1, A3, A4, B6, máximo 169.
 Quem tem duas rodadas mostra as duas e a média.
 
-**Não há posições numeradas, de propósito.** Rodadas repetidas da mesma configuração variaram 2, 4 e 8 pontos (cerca de 4 pontos de desvio por rodada). Com só três pares medidos, diferenças abaixo de 10 a 17 pontos não se distinguem: isso cobre quase todo o pelotão (os extremos, 442 e 460, ficam a 18). Só o laço (417) se separa com clareza. Dentro de cada grupo, a ordem é só a da média.
+**Não há posições numeradas, de propósito.** Rodadas repetidas da mesma configuração variaram 2, 4 e 8 pontos (cerca de 4 pontos de desvio por rodada). Com só três pares medidos, diferenças abaixo de 10 a 17 pontos não se distinguem: isso cobre quase todo o pelotão. Os extremos (442 e 463) ficam a 21, mas o 442 é a rodada que não editou nada no repositório B. Só o laço (417) se separa com clareza. Dentro de cada grupo, a ordem é só a da média.
 
 **✱ = condições antigas:** a rodada começou antes de 24/11/2026 17h30, com energia Balanced e o limite de saída de cada provedor (depois: Performance e 32.768 tokens para todos). Rodadas ✱ precisam ser refeitas antes de comparar.
 
@@ -11,8 +11,13 @@ Quem tem duas rodadas mostra as duas e a média.
 
 **Piso:** duas rodadas que não editaram nenhum arquivo (o laço, pelos dois agentes) deram 417 de 474 e 144 de 169, iguais. Elas aparecem com 469 testes contados porque 5 testes nem chegam a rodar sem a correção; teste que não roda conta como falha. Uma medição dedicada da curta, direto no código dos bugs, deu 145 (um teste do B6 oscila).
 
+**Parcial:** a rodada parou antes dos 12 bugs (a vigia derrubou o modelo). Mostra o que fez nos bugs que rodou, fica fora da média e do pelotão e precisa ser refeita.
+
 | Grupo | Modelo | Motor | Placas | Pensar | Agente | P4 inteira (rodadas) | Média | Bugs inteiros | Minutos | P4 curta (rodadas) |
 |---|---|---|---|---|---|---|---|---|---|---|
+| pelotão | Qwen4-35B-A3B FITQ 4.0 bpw (candidato) | Project Maya 1.2.11 (maya-qwen4moe) | duas, até 85% | medium | pi | 463◆ | 463.0 | 8 | 29 | 167◆ |
+| pelotão | Signal 2 Flash Next Gyro-S | Strata 0.2.28 (motor 0.1.73) | duas | medium | pi | 462◆ | 462.0 | 7 | 30 | 166◆ |
+| pelotão | Qwen4-35B-A3B IQ3_XXS (GSQ-RCO) | llama.cpp b12973 + MTP | duas | medium | pi | 460◆ | 460.0 | 6 | 20 | 166◆ |
 | pelotão | Signal 2 Flash Next Gyro-S | Strata 0.2.13.1 | uma (20/11) | medium | pi | 459✱ | 459.0 | 6 | 40 | 163✱ |
 | pelotão | Qwen3.8-Flash-Next IQ3_S (ISTA GSQ-RCO) | Strata 0.2.13.1 | uma | medium | pi | 459✱ | 459.0 | 7 | 70 | 166✱ |
 | pelotão | GUARDIÃO: Qwen3.8-27B UD-Q5_K_S, sem LoRA | llama.cpp 1.0 + MTP | duas, 80% | medium | pi | 460 / 452 | 456.0 | 7 / 7 | 54 / 53 | 163 / 159 |
@@ -21,7 +26,10 @@ Quem tem duas rodadas mostra as duas e a média.
 | pelotão | Hy4-Flash Maya-S | Project Maya v1.1.76 | duas, 85% | high | pi | 455✱ | 455.0 | 8 | 120 | 168✱ |
 | pelotão | Qwen3.8-27B UD-Q4_K_M, sem LoRA | llama.cpp 1.0 + MTP | duas | medium | pi | 452✱ | 452.0 | 7 | 59 | 159✱ |
 | pelotão | Qwen3.8-27B UD-Q4_K_M + LoRA pi-adapted | llama.cpp 1.0 + MTP | duas | desligado | pi | 447✱ | 447.0 | 5 | 56 | 157✱ |
+| pelotão | Ling-3.2-air Maya-L (candidato) | Project Maya 1.2.11 (maya-ling) | uma | medium | pi | 445◆ | 445.0 | 6 | 115 | 155◆ |
 | pelotão | Qwen3.8-27B UD-Q5_K_S, sem LoRA (nenhuma edição no repositório B) | llama.cpp 1.0 + MTP | duas, 80% | medium | Hermes | 442 | 442.0 | 3 | 153 | 164 |
+| parcial | Hy4-Flash Maya-S (candidato; PARCIAL: parado em 10 de 12 bugs, CPU a 91 °C) | Project Maya 1.2.11 (maya-hy4) | duas, até 85% | medium | pi | parcial: 342 de 364 em 10 bugs◆ | — | 5 | 77 | — |
+| parcial | GUARDIÃO: Qwen3.8-27B UD-Q5_K_S, sem LoRA (PARCIAL: parado em 8 de 12 bugs, erro Xid 8 do driver) | llama.cpp, ramo maxwell | duas | medium | pi | parcial: 232 de 248 em 8 bugs◆ | — | 4 | 22 | — |
 | laço | Qwen3.8-27B UD-Q5_K_S, sem LoRA (TRAVOU: laço, nenhuma edição) | llama.cpp 1.0 + MTP | duas, 80% | low | pi | 417 | 417.0 | 0 | 180 | 144 |
 | laço | Qwen3.8-27B UD-Q5_K_S, sem LoRA (TRAVOU: laço, nenhuma edição) | llama.cpp 1.0 + MTP | duas, 80% | low | Hermes | 417 | 417.0 | 0 | 180 | 144 |
 | só a curta | MiniCPM-V 4.7 Q6 (KV int8, 96K) | Strata 0.2.13.1 + patch KV int8 | uma | medium | pi | — | — | — | — | 159✱ / 158◆ |

@@ -17,6 +17,27 @@ Pequenos estúdios de software, microempresas, sindicatos e associações querem
 
 Tabela de fabricante não responde isso. Aqui cada modelo resolve bugs reais, com testes que ele não vê, dentro de limites de tempo, memória e temperatura que um pequeno negócio aguenta. A nota é o que passou nos testes. O tempo e o consumo vêm junto.
 
+## Rodada de 11/12/2026: P4 inteira na caixa fechada
+
+Seis configurações, uma por vez, na mesma madrugada. Detalhes, medidas e limites em `casos/p4-2026-12-11.md`.
+
+![Placar da P4 de 11/12: Qwen4 FITQ 4.0 bpw no Maya 463 (8 bugs inteiros, 28,6 min); Signal 2 no Strata 462 (7, 29,6 min); Qwen4 IQ3_XXS no llama.cpp 460 (6, 20,1 min); Ling-3.2-air numa placa 445 (6, 114,8 min); Hy4-Flash parcial, 342 de 364 em 10 bugs; guardião 27B parcial, 232 de 248 em 8 bugs.](graficos/p4-2026-12-11-1-placar-ptbr.png)
+
+- **Nota empatada:** 463, 462 e 460 ficam dentro do ruído (~4 pontos por rodada; uma rodada cada). O que separa é o
+  número de bugs fechados por inteiro (8, 7 e 6) e o tempo (28,6, 29,6 e 20,1 minutos).
+- **Signal 2 × Qwen4 FITQ:** durante a rodada, o FITQ (tudo nas placas, 4 bits por peso) leu o prompt a 3.367 tok/s e
+  gerou a 126 tok/s; o Signal 2 (59,5 GB, parte dos experts na RAM e no SSD) leu a 923 tok/s e gerou a 100 tok/s.
+
+![Signal 2 e Qwen4 FITQ: leitura do prompt 923 contra 3.367 tok/s (2.542 contra 4.846 em prompts de 8 mil+ tokens), geração 99,7 contra 126,1 tok/s, placas a 73%/76% contra 72%/71%, e a configuração de cada um.](graficos/p4-2026-12-11-2-signal2-fitq-ptbr.png)
+
+- **Parciais:** o Hy4 parou em 10 de 12 bugs (CPU a 91–92 °C na carga do modelo) e o guardião em 8 de 12 (dois erros
+  Xid 8 do driver no llama.cpp do ramo maxwell; reteste em andamento em outro llama.cpp). O Ling só roda numa placa:
+  em duas, o motor cai.
+
+![Testes escondidos por bug e por modelo: ninguém fecha o B1 (23 de 27) nem o B3 (88 de 92); e os cinco problemas da noite (Ling em duas placas, reserva de VRAM, CPU do Hy4, Xid 8 do guardião, limites da casa).](graficos/p4-2026-12-11-3-desafios-ptbr.png)
+
+Versões em inglês: `graficos/p4-2026-12-11-*-en.png`. Os gráficos das seções abaixo são de antes desta rodada.
+
 ## A corrida, explicada
 
 ![Infográfico em seis quadros: a régua com os 12 bugs; o pelotão da P4 inteira, do 442 ao 460, empatado dentro do ruído; o ruído medido em rodadas repetidas (8, 4 e 2 pontos); o laço do pensar baixo (417, nenhuma edição, o piso); o desclassificado (Maxwell, 146 na curta, a refazer, e 55 no Ryū); e quem só correu a curta, incluindo o notebook de 24 GB com 159.](graficos/corrida.svg)
@@ -128,7 +149,7 @@ Quando abrirmos, as regras vão estar em `CONTRIBUTING.md`.
 | `scripts/graficos.py`, `scripts/artes.py`, `scripts/estilo.py` | geram os gráficos e as artes de `graficos/` a partir dos resultados; o padrão visual está em `graficos/PADRAO.md` |
 | `balcao/` | arena Balcão: 10 tarefas de negócio (empresas fictícias) e o corretor automático |
 | `ryu/` | arena Criação: enunciado e verificador do dragão (a cena é privada) |
-| `casos/` | casos de uso: o 27B guardião de 3 para 5 bits; o Maxwell, estável e desclassificado; **35B num notebook de 24 GB** (`mac-m5pro-24gb.md`); **Inkling 2 Mini, uma placa ou duas** (`inkling-2-mini.md`) |
+| `casos/` | casos de uso: **a rodada de 11/12/2026** (`p4-2026-12-11.md`); o 27B guardião de 3 para 5 bits; o Maxwell, estável e desclassificado; **35B num notebook de 24 GB** (`mac-m5pro-24gb.md`); **Inkling 2 Mini, uma placa ou duas** (`inkling-2-mini.md`) |
 | `resultados-mac/` | P4 curta no MacBook Pro M5 Pro 24 GB (fora do RANKING, que é da estação) |
 
 ## O que NÃO está aqui, de propósito
