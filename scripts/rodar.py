@@ -9,6 +9,9 @@ Desde 03/12/2026 o agente roda numa CAIXA FECHADA (bubblewrap):
   da nota; o resultado registra quantos processos sobreviveram (o esperado é 0);
 - a sessão do agente fica gravada (JSONL do pi, escrita aos poucos) e a saída inteira também, ao lado do resultado.
 Os testes escondidos também rodam numa caixa (o código do agente executa neles), sem o agente.
+Agentes: pi (padrão) e, desde 16/12/2026, AGENTE=dsh (DeepSeek Harness). O dsh pede Node >= 24 (DSH_NODE) e um
+DSH_HOME modelo (DSH_HOME_MODELO, com provedor e modelo no cordis.patch.yml do perfil headless), copiado por bug; roda
+sem sandbox próprio e sem aprovação, porque a caixa é o isolamento. O node da bancada (vitest) continua o de DRUJBA_NODE.
 Limite conhecido: a rede é a da máquina (o agente precisa da porta do modelo em 127.0.0.1). Sem credenciais na caixa,
 repositório privado não abre; a página pública do drujba não tem as correções.
 """
@@ -159,8 +162,13 @@ def main():
     rot, prov, mod = sys.argv[1:4]
     T = json.load(open(R / os.environ.get('TAREFAS', 'tarefas.json')))
     casos = sys.argv[4:] or list(T)
-    if os.environ.get('CMD_REAL') or os.environ.get('AGENTE', 'pi') != 'pi':
-        sys.exit('caixa fechada: só o agente pi por enquanto (Hermes e CMD_REAL ainda sem caixa)')
+    agente_nome = os.environ.get('AGENTE', 'pi')
+    if os.environ.get('CMD_REAL') or agente_nome not in ('pi', 'dsh'):
+        sys.exit('caixa fechada: só os agentes pi e dsh (Hermes e CMD_REAL ainda sem caixa)')
+    if agente_nome == 'dsh':
+        # DeepSeek Harness pede Node >= 24; o node da bancada (vitest) continua o de DRUJBA_NODE.
+        dsh_node = Path(os.environ['DSH_NODE']).resolve()
+        dsh_modelo = Path(os.environ['DSH_HOME_MODELO']).resolve()
     congelar_nm()
     (R / 'res').mkdir(exist_ok=True)
     saida = R / 'res' / f'{rot}.json'
@@ -176,16 +184,29 @@ def main():
         sess = R / 'res' / f'{rot}-{h}.sessao'
         shutil.rmtree(sess, ignore_errors=True); sess.mkdir()
         agente = R / 'w' / rot / (h + '-agente')                       # cópia por bug: o agente não suja o original
-        shutil.rmtree(agente, ignore_errors=True); shutil.copytree(R / 'agent', agente)
-        env = {'PATH': f'{NODE}/bin:/usr/bin:/bin', 'HOME': '/home/agente', 'LANG': 'C.UTF-8', 'TERM': 'dumb',
-               'PI_CODING_AGENT_DIR': '/home/agente/pi', 'PI_OFFLINE': '1', 'PI_TELEMETRY': '0'}
-        cmd = ['pi', '-p', '--mode', 'json', '--session-dir', '/home/agente/sessao',
-               '--provider', prov, '--model', mod, '--thinking', os.environ.get('THINKING', 'medium'),
-               '--no-skills', '--no-prompt-templates', '--no-mcp', '--tools', 'read,bash,edit,write,grep,find,ls',
-               PED.format(txt=txt)]
-        extra = ['--bind', str(agente), '/home/agente/pi', '--bind', str(sess), '/home/agente/sessao']
+        shutil.rmtree(agente, ignore_errors=True)
+        if agente_nome == 'dsh':
+            # prov/mod ficam no perfil (cordis.patch.yml do DSH_HOME_MODELO); a caixa bwrap é o isolamento,
+            # por isso o DSH roda sem sandbox próprio e sem pedir aprovação (o pi também não tem).
+            shutil.copytree(dsh_modelo, agente)
+            env = {'PATH': f'{dsh_node}/bin:/usr/bin:/bin', 'HOME': '/home/agente', 'LANG': 'C.UTF-8',
+                   'TERM': 'dumb', 'DSH_HOME': '/home/agente/dsh', 'MAYA_API_KEY': 'sk-local'}
+            cmd = ['dsh', '--profile', 'headless', '--json', '--permission-mode', 'danger-full-access',
+                   '--approval-policy', 'never', PED.format(txt=txt)]
+            extra = ['--ro-bind', str(dsh_node), str(dsh_node), '--bind', str(agente), '/home/agente/dsh']
+        else:
+            shutil.copytree(R / 'agent', agente)
+            env = {'PATH': f'{NODE}/bin:/usr/bin:/bin', 'HOME': '/home/agente', 'LANG': 'C.UTF-8', 'TERM': 'dumb',
+                   'PI_CODING_AGENT_DIR': '/home/agente/pi', 'PI_OFFLINE': '1', 'PI_TELEMETRY': '0'}
+            cmd = ['pi', '-p', '--mode', 'json', '--session-dir', '/home/agente/sessao',
+                   '--provider', prov, '--model', mod, '--thinking', os.environ.get('THINKING', 'medium'),
+                   '--no-skills', '--no-prompt-templates', '--no-mcp', '--tools', 'read,bash,edit,write,grep,find,ls',
+                   PED.format(txt=txt)]
+            extra = ['--bind', str(agente), '/home/agente/pi', '--bind', str(sess), '/home/agente/sessao']
         bruto = R / 'res' / f'{rot}-{h}.saida.jsonl'
         estouro, seg, vivos = rodar_caixa(caixa(d, cmd, env, extra), bruto, TETO)
+        if agente_nome == 'dsh' and (agente / 'sessions').is_dir():
+            shutil.copytree(agente / 'sessions', sess, dirs_exist_ok=True)
         shutil.rmtree(agente, ignore_errors=True)
         (R / 'res' / f'{rot}-{h}.log').write_text(bruto.read_text(errors='replace')[-20000:])
         base = R / 'w' / rot / (h + '-base'); arvore(h + '~1', base)
