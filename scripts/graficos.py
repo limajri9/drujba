@@ -54,7 +54,7 @@ def grafico_curta(tema):
 
     W, ESQ, LARG, LIN, BAR = 900, 400, 400, 24, 14
     TOPO = 112
-    H = TOPO + LIN * len(itens) + 86
+    H = TOPO + LIN * len(itens) + 112
     escala = LARG / (MAX_CURTA - PISO)
     s = svg_abre(W, H, tema, "P4 curta: pontos acima do piso",
                  "Nota de cada modelo nos quatro bugs da P4 curta (máximo 169). A barra começa no piso de 144, "
@@ -80,32 +80,48 @@ def grafico_curta(tema):
         y = TOPO + k * LIN + (LIN - BAR) / 2
         w = (i["nota"] - PISO) * escala
         nome = i["nome"] if len(i["nome"]) <= 58 else i["nome"][:56] + "…"
-        s.append(f'<g><title>{escape(i["nome"])}: {i["nota"]:g} de 169 (+{i["nota"] - PISO:g} acima do piso)</title>')
+        delta = i["nota"] - PISO
+        conta = f"+{delta:g} acima do piso" if delta >= 0 else f"{-delta:g} abaixo do piso"
+        s.append(f'<g><title>{escape(i["nome"])}: {i["nota"]:g} de 169 ({conta})</title>')
         s.append(f'<text x="{ESQ - 10}" y="{y + BAR - 2}" font-size="12.5" text-anchor="end" fill="{t["texto"]}">{escape(nome)}</text>')
-        s.append(barra(ESQ, y, w, BAR, t[i["onde"]]))
-        s.append(f'<text x="{ESQ + w + 6:.1f}" y="{y + BAR - 2}" font-size="12.5" fill="{t["texto"]}">{i["nota"]:g}</text></g>')
-    s.append(f'<text x="24" y="{H - 28}" font-size="11.5" fill="{t["texto2"]}">✱ = ao menos uma rodada nas condições antigas (antes de 24/11 17h30). Com duas rodadas, a média. Poucos pontos de diferença são ruído.</text>')
-    s.append(f'<text x="24" y="{H - 12}" font-size="11.5" fill="{t["texto2"]}">Fora do gráfico: as rodadas que travaram (144, o piso) e o modelo desclassificado (ver RANKING.md).</text>')
+        if w > 0:
+            s.append(barra(ESQ, y, w, BAR, t[i["onde"]]))
+            nx = ESQ + w + 6
+        else:
+            nx = ESQ + 6
+        s.append(f'<text x="{nx:.1f}" y="{y + BAR - 2}" font-size="12.5" fill="{t["texto"]}">{i["nota"]:g}</text></g>')
+    s.append(f'<text x="24" y="{H - 44}" font-size="11.5" fill="{t["texto2"]}">✱ = ao menos uma rodada nas condições antigas (antes de 24/11 17h30). Com duas rodadas, a média. Poucos pontos de diferença são ruído.</text>')
+    s.append(f'<text x="24" y="{H - 28}" font-size="11.5" fill="{t["texto2"]}">Fora do gráfico: as rodadas que travaram (144, o piso) e o modelo desclassificado (ver RANKING.md).</text>')
+    s.append(f'<text x="24" y="{H - 12}" font-size="11.5" fill="{t["texto2"]}">Abaixo do piso, sem barra: Dory 138 e MiniCPM5 112.</text>')
     s.append("</svg>")
     return "\n".join(s)
 
 
 # posição do rótulo de cada ponto (dx, dy, âncora), escolhida à mão para não colidir
 POS = {
-    "Signal 2": (-10, 4, "end"), "Flash IQ3_S": (10, 4, "start"), "Guardião 27B Q5": (10, -2, "start"),
+    "Signal 2": (-16, -12, "end"), "Signal 2 ✱": (12, -18, "start"),
+    "Flash IQ3_S": (10, 4, "start"), "Guardião 27B Q5": (10, -2, "start"),
     "27B Q5 + think-pi": (10, 14, "start"), "27B Q5 + hermes": (-10, 4, "end"),
     "Hy4-Flash": (10, 4, "start"), "27B Q4 sem LoRA": (10, 4, "start"), "27B Q4 + pi-adapted": (10, 4, "start"),
     "27B Q5 sem LoRA · Hermes": (-10, 4, "end"),
+    "Qwen4 FITQ": (10, -14, "start"), "Qwen4 IQ3_XXS": (10, 18, "start"),
+    "Ling-3.2-air": (-8, 14, "end"), "DeepSeek Maya-XS": (-8, 16, "end"),
 }
 
 
 def grafico_entrega(tema):
     t = TEMAS[tema]
-    pts = [dict(nome=curto(r), media=float(r["media"]), min=media_minutos(r["minutos"]), antiga=r["antiga"])
-           for r in ler_ranking() if tem_nota(r["media"]) and r["grupo"] == "pelotão"]
+    pts = []
+    for r in ler_ranking():
+        if not (tem_nota(r["media"]) and r["grupo"] == "pelotão"):
+            continue
+        nome = curto(r)
+        if nome == "Signal 2" and r["antiga"]:
+            nome = "Signal 2 ✱"
+        pts.append(dict(nome=nome, media=float(r["media"]), min=media_minutos(r["minutos"]), antiga=r["antiga"]))
     W, H = 900, 510
     X0, X1, Y0, Y1 = 90, 860, 100, 400
-    XMAX, YMIN, YMAX = 160, 440, 462
+    XMAX, YMIN, YMAX = 160, 428, 468
     sx = lambda v: X0 + v / XMAX * (X1 - X0)
     sy = lambda v: Y1 - (v - YMIN) / (YMAX - YMIN) * (Y1 - Y0)
     s = svg_abre(W, H, tema, "P4 inteira: entrega contra tempo",
@@ -135,7 +151,7 @@ def grafico_entrega(tema):
     s.append(f'<text x="24" y="{H - 30}" font-size="11.5" fill="{t["texto2"]}">Ponto cheio: rodadas nas condições atuais. Ponto vazado: ao menos uma rodada nas condições antigas '
              f'(antes de 24/11 17h30), a refazer.</text>')
     s.append(f'<text x="24" y="{H - 12}" font-size="11.5" fill="{t["texto2"]}">Estação com 2× RTX 5060 Ti 16 GB, agente pi salvo indicação. '
-             f'Fora: as rodadas que travaram (417, o piso). Ver RANKING.md.</text>')
+             f'Fora: as rodadas que travaram (417, o piso), três no total. Ver RANKING.md.</text>')
     s.append("</svg>")
     return "\n".join(s)
 

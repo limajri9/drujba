@@ -37,11 +37,21 @@ Seis configurações, uma por vez, na mesma madrugada. Detalhes, medidas e limit
 
 ![Testes escondidos por bug e por modelo: ninguém fecha o B1 (23 de 27) nem o B3 (88 de 92); e os cinco problemas da noite (Ling em duas placas, reserva de VRAM, CPU do Hy4, Xid 8 do guardião, limites da casa).](graficos/p4-2026-12-11-3-desafios-ptbr.png)
 
-Versões em inglês: `graficos/p4-2026-12-11-*-en.png`. Os gráficos das seções abaixo são de antes desta rodada.
+Versões em inglês: `graficos/p4-2026-12-11-*-en.png`. Os gráficos das seções abaixo incluem as rodadas de 11/12 e de 15/12.
+
+## Rodada de 15/12/2026: dois DeepSeek contra o campeão
+
+Nenhum dos dois passou o Qwen4 FITQ (463). O Maya-XS ficou em 435, 28 abaixo do campeão. O UD-IQ1_M repetiu o piso, 417, com estouro nos 12 bugs e nenhuma edição. Detalhe, carga e o Ryū em `casos/p4-2026-12-15.md`.
+
+![Grade da P4 de 15/12: Qwen4 FITQ 463 de 474 (8 bugs inteiros, 29 min); DeepSeek Maya-XS 435 (5 bugs inteiros, 136 min, 28 abaixo do campeão); DeepSeek UD-IQ1_M 417, o piso (12 estouros, 0 linhas, 180 min, Ryū 55 de 100).](graficos/p4-2026-12-15-desafios-ptbr.svg)
+
+Versão em inglês: `graficos/p4-2026-12-15-desafios-en.svg`.
 
 ## A corrida, explicada
 
 ![Infográfico em seis quadros: a régua com os 12 bugs; o pelotão da P4 inteira, do 442 ao 460, empatado dentro do ruído; o ruído medido em rodadas repetidas (8, 4 e 2 pontos); o laço do pensar baixo (417, nenhuma edição, o piso); o desclassificado (Maxwell, 146 na curta, a refazer, e 55 no Ryū); e quem só correu a curta, incluindo o notebook de 24 GB com 159.](graficos/corrida.svg)
+
+O cartaz é anterior a 15/12. O Maya-XS (435) e o piso do UD-IQ1_M (417) estão na seção acima e no `RANKING.md`.
 
 ## Como funciona
 
@@ -60,7 +70,7 @@ Uma rodada da **P4 curta** leva até uma hora (4 bugs; nas rodadas medidas, de 9
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="graficos/p4-curta-escuro.svg">
-  <img alt="P4 curta: nota de cada modelo acima do piso de 144, de 169 possíveis. Hy4-Flash 168, Flash IQ3_S 166, 27B com LoRA hermes 164,5 (média de duas), 27B pelo agente Hermes 164, Signal 2 163, guardião 27B 161 (média de duas); MiniCPM-V 4.7 e Inkling 2 Mini no notebook de 24 GB 159, empatados com o MiniCPM Q6 da estação." src="graficos/p4-curta-claro.svg">
+  <img alt="P4 curta: nota de cada modelo acima do piso de 144, de 169 possíveis. Hy4-Flash 168, Qwen4 FITQ 167, Flash IQ3_S, Qwen4 IQ3_XXS e Signal 2 em 166; DeepSeek Maya-XS 156; Ling-3.2-air 155. Abaixo do piso, sem barra: Dory 138 e MiniCPM5 112. O UD-IQ1_M travou em 144 e fica fora do gráfico." src="graficos/p4-curta-claro.svg">
 </picture>
 
 - **Sem nenhuma edição, os testes escondidos já dão 144 dos 169.** É o que fizeram as duas rodadas que travaram sem tocar em arquivo. A disputa real é nos 25 pontos de cima, e a barra começa ali.
@@ -69,10 +79,10 @@ Uma rodada da **P4 curta** leva até uma hora (4 bugs; nas rodadas medidas, de 9
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="graficos/entrega-tempo-escuro.svg">
-  <img alt="P4 inteira: média de testes escondidos (de 474) contra minutos. Signal 2 459 em 40 min; Flash IQ3_S 459 em 70 min; guardião 27B 456 em 54 min; 27B com LoRAs 455; Hy4-Flash 455 em 120 min; 27B Q4 452; 27B Q4 com LoRA pi-adapted 447; 27B pelo agente Hermes 442 em 153 min. Pontos vazados têm rodada nas condições antigas. Do 442 ao 460, as notas estão empatadas dentro do ruído." src="graficos/entrega-tempo-claro.svg">
+  <img alt="P4 inteira: média de testes escondidos (de 474) contra minutos. Qwen4 FITQ 463 em 29 min; Signal 2 462 em 30 min; Qwen4 IQ3_XXS 460 em 20 min; Signal 2 nas condições antigas 459 em 40 min; Flash IQ3_S 459 em 70 min; guardião 27B 456; Hy4-Flash 455 em 120 min; Ling-3.2-air 445 em 115 min; 27B pelo agente Hermes 442 em 153 min; DeepSeek Maya-XS 435 em 136 min. O UD-IQ1_M ficou no piso 417 e fora do gráfico." src="graficos/entrega-tempo-claro.svg">
 </picture>
 
-- **Na nota, ninguém se separa ainda:** no pelotão, nenhuma diferença passa claramente do ruído (os extremos, 442 e 460, ficam no limite; ver abaixo). O tempo varia mais, de 34 a 153 minutos, mas também é quase sempre uma rodada só e pesa muito o número de estouros de 15 minutos.
+- **435 separa do campeão e não separa do 442.** O Maya-XS ficou 28 abaixo de 463 (passa do ruído de 10 a 17 pontos) e 7 abaixo de 442 (não separa). Do 442 ao 463 o miolo continua uma rodada só. O tempo varia de 20 a 153 minutos, e pesa o número de estouros de 15 minutos.
 - **Tempo:** o mesmo 27B levou 153 min pelo agente Hermes sem LoRA, contra 53–54 pelo pi e 34–61 pelo Hermes com a LoRA hermes. Agente, LoRA e modo de pensar mudam juntos nessas linhas, então isso não isola o agente. O 442 dessa rodada também tem ressalva: no repositório B ela não editou nada.
 
 ### Todos de uma vez
@@ -114,7 +124,7 @@ Tudo vem com a configuração do motor e a régua de recursos. Quem tiver uma m�
 - **Monitor:** até 22/11 a tela ficava numa das RTX; desde então, na GPU integrada. Isso afeta as rodadas do Signal 2 e do Flash (19–20/11), já marcadas com ✱.
 - **Ninguém de fora reproduz as notas:** os bugs e os testes são privados. O que é público é o método, os resultados por bug e os scripts.
 
-- **Ruído medido:** três configurações rodaram duas vezes e variaram 8 (460/452), 4 (453/457) e 2 pontos (456/454): cerca de **4 pontos de desvio por rodada**. Com só três pares, diferenças **abaixo de 10 a 17 pontos não se distinguem**. Isso cobre quase todo o pelotão (os extremos, 442 e 460, ficam a 18). Só o laço (417) se separa com clareza.
+- **Ruído medido:** três configurações rodaram duas vezes e variaram 8 (460/452), 4 (453/457) e 2 pontos (456/454): cerca de **4 pontos de desvio por rodada**. Com só três pares, diferenças **abaixo de 10 a 17 pontos não se distinguem**. Isso cobre o miolo. Os extremos de antes, 442 e 460, ficam a 18. O campeão agora é 463 e o Maya-XS é 435: 28 pontos, fora desse ruído. O 435 contra o 442 são 7, e 7 não separa. O laço (417) continua separado.
 - **Condições:** em 24/11/2026 mudamos o perfil de energia (Balanced → Performance, 16:58) e igualamos o limite de saída em 32.768 tokens (~17h30). As rodadas anteriores levam **✱** no `RANKING.md`. Entre elas estão as do Signal 2, do Flash e do Hy4.
 - **Piso:** duas rodadas que não editaram nenhum arquivo (o laço, pelos agentes pi e Hermes) deram 417 de 474 e 144 de 169, iguais nas duas. Elas mostram 469 testes contados porque 5 testes nem chegam a rodar sem a correção, e teste que não roda conta como falha. Na curta, uma medição dedicada (os testes rodados direto no código dos bugs, em `casos/mac-m5pro-24gb.md`) deu 145: um teste do B6 oscila. As barras começam no menor valor, 144. Falta a medição dedicada da P4 inteira.
 - **Linhas mudadas = 1** quer dizer diff vazio, ou seja, nenhuma edição.

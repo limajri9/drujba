@@ -3,7 +3,7 @@
 Gerado por `scripts/montar.py`. P4 inteira: 12 bugs, máximo 474. P4 curta: A1, A3, A4, B6, máximo 169.
 Quem tem duas rodadas mostra as duas e a média.
 
-**Não há posições numeradas, de propósito.** Rodadas repetidas da mesma configuração variaram 2, 4 e 8 pontos (cerca de 4 pontos de desvio por rodada). Com só três pares medidos, diferenças abaixo de 10 a 17 pontos não se distinguem: isso cobre quase todo o pelotão. Os extremos (442 e 463) ficam a 21, mas o 442 é a rodada que não editou nada no repositório B. Só o laço (417) se separa com clareza. Dentro de cada grupo, a ordem é só a da média.
+**Não há posições numeradas, de propósito.** Rodadas repetidas da mesma configuração variaram 2, 4 e 8 pontos (cerca de 4 pontos de desvio por rodada). Com só três pares medidos, diferenças abaixo de 10 a 17 pontos não se distinguem: isso cobre quase todo o pelotão. Os extremos antigos (442 e 463) ficam a 21, mas o 442 é a rodada que não editou nada no repositório B. Em 15/12 o DeepSeek Maya-XS fez 435, 28 abaixo de 463: isso passa do ruído. Contra o 442 a diferença é 7, e 7 não se distingue. O laço (417) continua no piso; nessa data o DeepSeek UD-IQ1_M repetiu o piso, com estouro nos 12 bugs e nenhuma edição. Dentro de cada grupo, a ordem é só a da média.
 
 **✱ = condições antigas:** a rodada começou antes de 24/11/2026 17h30, com energia Balanced e o limite de saída de cada provedor (depois: Performance e 32.768 tokens para todos). Rodadas ✱ precisam ser refeitas antes de comparar.
 
@@ -28,10 +28,12 @@ Quem tem duas rodadas mostra as duas e a média.
 | pelotão | Qwen3.8-27B UD-Q4_K_M + LoRA pi-adapted | llama.cpp 1.0 + MTP | duas | desligado | pi | 447✱ | 447.0 | 5 | 56 | 157✱ |
 | pelotão | Ling-3.2-air Maya-L (candidato) | Project Maya 1.2.11 (maya-ling) | uma | medium | pi | 445◆ | 445.0 | 6 | 115 | 155◆ |
 | pelotão | Qwen3.8-27B UD-Q5_K_S, sem LoRA (nenhuma edição no repositório B) | llama.cpp 1.0 + MTP | duas, 80% | medium | Hermes | 442 | 442.0 | 3 | 153 | 164 |
+| pelotão | DeepSeek-V4.1-Flash-1214 Maya-XS | Project Maya 1.2.18 (maya-ds4) | duas, até 85% | high | pi | 435◆ | 435.0 | 5 | 136 | 156◆ |
 | parcial | Hy4-Flash Maya-S (candidato; PARCIAL: parado em 10 de 12 bugs, CPU a 91 °C) | Project Maya 1.2.11 (maya-hy4) | duas, até 85% | medium | pi | parcial: 342 de 364 em 10 bugs◆ | — | 5 | 77 | — |
 | parcial | GUARDIÃO: Qwen3.8-27B UD-Q5_K_S, sem LoRA (PARCIAL: parado em 8 de 12 bugs, erro Xid 8 do driver) | llama.cpp, ramo maxwell | duas | medium | pi | parcial: 232 de 248 em 8 bugs◆ | — | 4 | 22 | — |
 | laço | Qwen3.8-27B UD-Q5_K_S, sem LoRA (TRAVOU: laço, nenhuma edição) | llama.cpp 1.0 + MTP | duas, 80% | low | pi | 417 | 417.0 | 0 | 180 | 144 |
 | laço | Qwen3.8-27B UD-Q5_K_S, sem LoRA (TRAVOU: laço, nenhuma edição) | llama.cpp 1.0 + MTP | duas, 80% | low | Hermes | 417 | 417.0 | 0 | 180 | 144 |
+| laço | DeepSeek-V4.1-Flash-1214 UD-IQ1_M (TRAVOU: estouro nos 12, nenhuma edição) | llama.cpp b12973 | duas, até 85% | high | pi | 417◆ | 417.0 | 0 | 180 | 144◆ |
 | só a curta | MiniCPM-V 4.7 Q6 (KV int8, 96K) | Strata 0.2.13.1 + patch KV int8 | uma | medium | pi | — | — | — | — | 159✱ / 158◆ |
 | só a curta | Inkling 2 Mini SQ-20 | Strata 0.2.21 | duas | medium | pi | — | — | — | — | 158✱ |
 | só a curta | Qwen3.8-Flash-Next UD-Q4_K_XL | Strata 0.2.21 + SSD | duas, 80% | medium | pi | — | — | — | — | 158✱ |

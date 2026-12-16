@@ -23,3 +23,11 @@ Calibração (24/11/2026): original contra ele mesmo = 0 pixels de diferença, n
 | Maxwell-V1-Flash (tentativa 1, limite 16k) | 55 | 490 s | nenhum (resposta cortada no limite, arquivo intacto) |
 | Maxwell-V1-Flash (tentativa 2, limite 32k) | 55 | 1.572 s | nenhum (idem) |
 | Referência: Qwen3.8-Flash-Next IQ3_S (12/10) | 100 | — | 1.233 voxels, vermelho, serpenteante |
+
+## Resultado (15/12/2026)
+
+| Modelo | Nota | Tempo | Dragão |
+|---|---|---|---|
+| DeepSeek-V4.1-Flash-1214 UD-IQ1_M (llama.cpp b12973, duas placas, pensar high) | 55 | 2.700 s | nenhum (arquivo intacto, 21.679 voxels dos dois lados) |
+
+O relógio de 45 minutos estourou. A nota 55 é a da cena sem dragão, a mesma da calibração do original contra ele mesmo. O Maya-XS desta data não fez a prova. Contexto da P4: `casos/p4-2026-12-15.md`.

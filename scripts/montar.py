@@ -46,6 +46,9 @@ MODELOS = {   # rótulo(s) na bancada -> (nome, motor, placas, pensar, agente). 
     ("lingm",): ("Ling-3.2-air Maya-L (candidato)", "Project Maya 1.2.11 (maya-ling)", "uma", "medium", "pi"),
     ("hy4m",): ("Hy4-Flash Maya-S (candidato; PARCIAL: parado em 10 de 12 bugs, CPU a 91 °C)", "Project Maya 1.2.11 (maya-hy4)", "duas, até 85%", "medium", "pi"),
     ("guardb",): ("GUARDIÃO: Qwen3.8-27B UD-Q5_K_S, sem LoRA (PARCIAL: parado em 8 de 12 bugs, erro Xid 8 do driver)", "llama.cpp, ramo maxwell", "duas", "medium", "pi"),
+    # Rodada de 15/12/2026 (DeepSeek-V4.1-Flash-1214, caixa fechada, pensar high; ver casos/p4-2026-12-15.md).
+    ("dsm",): ("DeepSeek-V4.1-Flash-1214 Maya-XS", "Project Maya 1.2.18 (maya-ds4)", "duas, até 85%", "high", "pi"),
+    ("dsuc",): ("DeepSeek-V4.1-Flash-1214 UD-IQ1_M (TRAVOU: estouro nos 12, nenhuma edição)", "llama.cpp b12973", "duas, até 85%", "high", "pi"),
 }
 
 
@@ -128,8 +131,9 @@ def main():
            "Quem tem duas rodadas mostra as duas e a média.", "",
            "**Não há posições numeradas, de propósito.** Rodadas repetidas da mesma configuração variaram 2, 4 e 8 pontos "
            "(cerca de 4 pontos de desvio por rodada). Com só três pares medidos, diferenças abaixo de 10 a 17 pontos não se "
-           "distinguem: isso cobre quase todo o pelotão. Os extremos (442 e 463) ficam a 21, mas o 442 é a rodada que não editou "
-           "nada no repositório B. Só o laço (417) se separa com clareza. "
+           "distinguem: isso cobre quase todo o pelotão. Os extremos antigos (442 e 463) ficam a 21, mas o 442 é a rodada que não editou "
+           "nada no repositório B. Em 15/12 o DeepSeek Maya-XS fez 435, 28 abaixo de 463: isso passa do ruído. Contra o 442 a diferença é 7, "
+           "e 7 não se distingue. O laço (417) continua no piso; nessa data o DeepSeek UD-IQ1_M repetiu o piso, com estouro nos 12 bugs e nenhuma edição. "
            "Dentro de cada grupo, a ordem é só a da média.", "",
            "**✱ = condições antigas:** a rodada começou antes de 24/11/2026 17h30, com energia Balanced e o limite de saída de "
            "cada provedor (depois: Performance e 32.768 tokens para todos). Rodadas ✱ precisam ser refeitas antes de comparar.", "",

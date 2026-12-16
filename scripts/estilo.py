@@ -35,14 +35,17 @@ FONTE_CARTAZ = "font-family=\"'Archivo Narrow','Roboto Condensed','Arial Narrow'
 FONTE_DADOS = "font-family=\"-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif\""
 
 # Nome curto de cada modelo: primeiro prefixo que casar. Os 27B caem na regra geral de curto().
-NOMES = [("Signal 2", "Signal 2"), ("Qwen3.8-Flash-Next IQ3_S", "Flash IQ3_S"), ("Qwen3.8-Flash-Next UD-Q4", "Flash UD-Q4"),
+NOMES = [("Signal 2", "Signal 2"), ("Qwen4-35B-A3B FITQ", "Qwen4 FITQ"), ("Qwen4-35B-A3B IQ3", "Qwen4 IQ3_XXS"),
+         ("Ling-3.2", "Ling-3.2-air"), ("DeepSeek-V4.1-Flash-1214 Maya", "DeepSeek Maya-XS"),
+         ("Qwen3.8-Flash-Next IQ3_S", "Flash IQ3_S"), ("Qwen3.8-Flash-Next UD-Q4", "Flash UD-Q4"),
          ("GUARDIÃO", "Guardião 27B Q5"), ("Hy4", "Hy4-Flash"), ("MiniCPM", "MiniCPM-V 4.7 Q6"),
          ("Inkling", "Inkling 2 Mini"), ("K2", "K2 Horizon"), ("Hemmingway", "Hemmingway-1"), ("Maxwell", "Maxwell")]
 
 
 def numeros(texto):
-    """'460 / 452✱' -> [460.0, 452.0]; '—' -> []."""
-    return [float(x.strip().rstrip(ANTIGA)) for x in texto.split("/") if x.strip().rstrip(ANTIGA) not in SEM_NOTA]
+    """'460 / 452✱' ou '167◆' -> [460.0, 452.0] ou [167.0]; '—' -> []."""
+    limpo = texto.replace(ANTIGA, "").replace("◆", "")
+    return [float(x.strip()) for x in limpo.split("/") if x.strip() not in SEM_NOTA]
 
 
 def ranking():
