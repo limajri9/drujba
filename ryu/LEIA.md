@@ -31,3 +31,11 @@ Calibração (24/11/2026): original contra ele mesmo = 0 pixels de diferença, n
 | DeepSeek-V4.1-Flash-1214 UD-IQ1_M (llama.cpp b12973, duas placas, pensar high) | 55 | 2.700 s | nenhum (arquivo intacto, 21.679 voxels dos dois lados) |
 
 O relógio de 45 minutos estourou. A nota 55 é a da cena sem dragão, a mesma da calibração do original contra ele mesmo. O Maya-XS desta data não fez a prova. Contexto da P4: `casos/p4-2026-12-15.md`.
+
+## Resultado (17/12/2026) — rodada especial, FORA da régua
+
+| Modelo | Nota | Tempo | Dragão |
+|---|---|---|---|
+| DeepSeek-V4.1-Flash-1214 Maya-XS (DSH, orçamento de raciocínio 8192, prompt especial, 60 min) | **100** | 2.831 s | 2.007 voxels, vermelho com barriga creme, crista e chifres dourados, bigodes que ondulam; órbita de 0,68 rad/s |
+
+Fora da régua porque o prompt teve um guia de engenharia (estrutura da cena, armadilhas, método "escreva cedo, teste a cada passo"), a ferramenta `testar-ryu` (o verificador) dentro da caixa e 60 minutos em vez de 45. As três tentativas anteriores do DeepSeek (15–16/12) deram 55: o orçamento de raciocínio de 32k, igual ao limite de saída, consumia a resposta inteira. Rodou 8 testes até fechar.
