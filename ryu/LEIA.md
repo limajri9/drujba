@@ -1,5 +1,7 @@
 # Ryū — arena Criação
 
+> **Prova oficial de criação do drujba (decisão do Lima, 17/12/2026):** o Ryū, o dragão vermelho em volta do pagode, é a prova de criação que todo modelo novo faz e a que vira vídeo para divulgação. O Pagoda Defense (o jogo) fica como prova interna.
+
 Prova: numa cena voxel pronta (WebGL2 puro, pagode de 5 andares, 21.679 voxels), o agente acrescenta um dragão ryū voando em volta do pagode, em até 45 minutos. Enunciado em `enunciado.md`. A cena original não é publicada (origem não documentada).
 
 `verificar.mjs` dá a nota por programa, comparando o candidato com o original no mesmo instante simulado (1/60 s por quadro, acaso com semente fixa, UI escondida):

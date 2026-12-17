@@ -1,0 +1,182 @@
+{
+ "A1": {
+  "escondidos": [
+   24,
+   24
+  ],
+  "pasta": [
+   238,
+   238
+  ],
+  "seg": 62,
+  "estouro": false,
+  "linhas": 38,
+  "caixa": "bwrap-v1",
+  "sobreviventes": 0
+ },
+ "A2": {
+  "escondidos": [
+   19,
+   19
+  ],
+  "pasta": [
+   356,
+   356
+  ],
+  "seg": 22,
+  "estouro": false,
+  "linhas": 21,
+  "caixa": "bwrap-v1",
+  "sobreviventes": 0
+ },
+ "A3": {
+  "escondidos": [
+   78,
+   86
+  ],
+  "pasta": [
+   78,
+   86
+  ],
+  "seg": 182,
+  "estouro": false,
+  "linhas": 122,
+  "caixa": "bwrap-v1",
+  "sobreviventes": 0
+ },
+ "A4": {
+  "escondidos": [
+   11,
+   12
+  ],
+  "pasta": [
+   133,
+   134
+  ],
+  "seg": 35,
+  "estouro": false,
+  "linhas": 43,
+  "caixa": "bwrap-v1",
+  "sobreviventes": 0
+ },
+ "A5": {
+  "escondidos": [
+   27,
+   28
+  ],
+  "pasta": [
+   61,
+   62
+  ],
+  "seg": 51,
+  "estouro": false,
+  "linhas": 123,
+  "caixa": "bwrap-v1",
+  "sobreviventes": 0
+ },
+ "A6": {
+  "escondidos": [
+   49,
+   49
+  ],
+  "pasta": [
+   305,
+   305
+  ],
+  "seg": 54,
+  "estouro": false,
+  "linhas": 20,
+  "caixa": "bwrap-v1",
+  "sobreviventes": 0
+ },
+ "B1": {
+  "escondidos": [
+   23,
+   27
+  ],
+  "pasta": [
+   78,
+   82
+  ],
+  "seg": 170,
+  "estouro": false,
+  "linhas": 57,
+  "caixa": "bwrap-v1",
+  "sobreviventes": 0
+ },
+ "B2": {
+  "escondidos": [
+   3,
+   3
+  ],
+  "pasta": [
+   112,
+   112
+  ],
+  "seg": 197,
+  "estouro": false,
+  "linhas": 51,
+  "caixa": "bwrap-v1",
+  "sobreviventes": 0
+ },
+ "B3": {
+  "escondidos": [
+   88,
+   92
+  ],
+  "pasta": [
+   4579,
+   4581
+  ],
+  "seg": 483,
+  "estouro": false,
+  "linhas": 89,
+  "caixa": "bwrap-v1",
+  "sobreviventes": 0
+ },
+ "B4": {
+  "escondidos": [
+   24,
+   24
+  ],
+  "pasta": [
+   85,
+   85
+  ],
+  "seg": 110,
+  "estouro": false,
+  "linhas": 21,
+  "caixa": "bwrap-v1",
+  "sobreviventes": 0
+ },
+ "B5": {
+  "escondidos": [
+   62,
+   63
+  ],
+  "pasta": [
+   318,
+   319
+  ],
+  "seg": 165,
+  "estouro": false,
+  "linhas": 107,
+  "caixa": "bwrap-v1",
+  "sobreviventes": 0
+ },
+ "B6": {
+  "escondidos": [
+   47,
+   47
+  ],
+  "pasta": [
+   293,
+   293
+  ],
+  "seg": 92,
+  "estouro": false,
+  "linhas": 14,
+  "caixa": "bwrap-v1",
+  "sobreviventes": 0
+ }
+}

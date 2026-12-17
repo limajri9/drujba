@@ -64,9 +64,15 @@
 <g><title>Hy4-Flash: média 455.0 de 474 em 120 min</title>
 <circle cx="667.5" cy="197.5" r="5" fill="#0d1117" stroke="#338ced" stroke-width="2.5"/>
 <text x="677.5" y="201.5" font-size="12.5" text-anchor="start" fill="#f0f6fc">Hy4-Flash</text></g>
+<g><title>Qwen4 Swift: média 455.0 de 474 em 27 min</title>
+<circle cx="219.9" cy="197.5" r="5.5" fill="#338ced" stroke="#0d1117" stroke-width="2"/>
+<text x="229.9" y="201.5" font-size="12.5" text-anchor="start" fill="#f0f6fc">Qwen4 Swift</text></g>
 <g><title>27B Q4 sem LoRA: média 452.0 de 474 em 59 min</title>
 <circle cx="373.9" cy="220.0" r="5" fill="#0d1117" stroke="#338ced" stroke-width="2.5"/>
 <text x="383.9" y="224.0" font-size="12.5" text-anchor="start" fill="#f0f6fc">27B Q4 sem LoRA</text></g>
+<g><title>Qwen4 Atomic: média 449.0 de 474 em 33 min</title>
+<circle cx="248.8" cy="242.5" r="5.5" fill="#338ced" stroke="#0d1117" stroke-width="2"/>
+<text x="258.8" y="246.5" font-size="12.5" text-anchor="start" fill="#f0f6fc">Qwen4 Atomic</text></g>
 <g><title>27B Q4 + pi-adapted: média 447.0 de 474 em 56 min</title>
 <circle cx="359.5" cy="257.5" r="5" fill="#0d1117" stroke="#338ced" stroke-width="2.5"/>
 <text x="369.5" y="261.5" font-size="12.5" text-anchor="start" fill="#f0f6fc">27B Q4 + pi-adapted</text></g>
@@ -76,6 +82,9 @@
 <g><title>27B Q5 sem LoRA · Hermes: média 442.0 de 474 em 153 min</title>
 <circle cx="826.3" cy="295.0" r="5.5" fill="#338ced" stroke="#0d1117" stroke-width="2"/>
 <text x="816.3" y="299.0" font-size="12.5" text-anchor="end" fill="#f0f6fc">27B Q5 sem LoRA · Hermes</text></g>
+<g><title>DeepSeek Maya-XS · DSH: média 442.0 de 474 em 107 min</title>
+<circle cx="604.9" cy="295.0" r="5.5" fill="#338ced" stroke="#0d1117" stroke-width="2"/>
+<text x="614.9" y="299.0" font-size="12.5" text-anchor="start" fill="#f0f6fc">DeepSeek Maya-XS · DSH</text></g>
 <g><title>DeepSeek Maya-XS: média 435.0 de 474 em 136 min</title>
 <circle cx="744.5" cy="347.5" r="5.5" fill="#338ced" stroke="#0d1117" stroke-width="2"/>
 <text x="736.5" y="363.5" font-size="12.5" text-anchor="end" fill="#f0f6fc">DeepSeek Maya-XS</text></g>

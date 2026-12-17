@@ -49,6 +49,11 @@ MODELOS = {   # rótulo(s) na bancada -> (nome, motor, placas, pensar, agente). 
     # Rodada de 15/12/2026 (DeepSeek-V4.1-Flash-1214, caixa fechada, pensar high; ver casos/p4-2026-12-15.md).
     ("dsm",): ("DeepSeek-V4.1-Flash-1214 Maya-XS", "Project Maya 1.2.18 (maya-ds4)", "duas, até 85%", "high", "pi"),
     ("dsuc",): ("DeepSeek-V4.1-Flash-1214 UD-IQ1_M (TRAVOU: estouro nos 12, nenhuma edição)", "llama.cpp b12973", "duas, até 85%", "high", "pi"),
+    # 16/12/2026: o mesmo DeepSeek no DeepSeek Harness (dsh --profile headless), mesma caixa fechada (scripts/rodar.py AGENTE=dsh).
+    ("dshm2",): ("DeepSeek-V4.1-Flash-1214 Maya-XS", "Project Maya 1.2.18 (maya-ds4)", "duas, até 85%", "high", "DSH"),
+    # Rodada de 17/12/2026 (llama.cpp b13407, contexto 131k, MTP; ver casos/p4-2026-12-17.md).
+    ("swc",): ("Qwen4-35B-A3B Swift GSQ-RCO (candidato)", "llama.cpp b13407 + MTP", "duas, até 85%", "medium", "pi"),
+    ("atc",): ("Qwen4-35B-A3B Atomic Uncensored AD-IQ4_XS (sem censura)", "llama.cpp b13407 + MTP", "duas, até 85%", "medium", "pi"),
 }
 
 

@@ -35,10 +35,11 @@ FONTE_CARTAZ = "font-family=\"'Archivo Narrow','Roboto Condensed','Arial Narrow'
 FONTE_DADOS = "font-family=\"-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif\""
 
 # Nome curto de cada modelo: primeiro prefixo que casar. Os 27B caem na regra geral de curto().
-NOMES = [("Signal 2", "Signal 2"), ("Qwen4-35B-A3B FITQ", "Qwen4 FITQ"), ("Qwen4-35B-A3B IQ3", "Qwen4 IQ3_XXS"),
+NOMES = [("Signal 2", "Signal 2"), ("Qwen4-35B-A3B FITQ", "Qwen4 FITQ"), ("Qwen4-35B-A3B IQ3", "Qwen4 IQ3_XXS"), ("Qwen4-35B-A3B Swift", "Qwen4 Swift"),
+         ("Qwen4-35B-A3B Atomic", "Qwen4 Atomic"),
          ("Ling-3.2", "Ling-3.2-air"), ("DeepSeek-V4.1-Flash-1214 Maya", "DeepSeek Maya-XS"),
          ("Qwen3.8-Flash-Next IQ3_S", "Flash IQ3_S"), ("Qwen3.8-Flash-Next UD-Q4", "Flash UD-Q4"),
-         ("GUARDIÃO", "Guardião 27B Q5"), ("Hy4", "Hy4-Flash"), ("MiniCPM", "MiniCPM-V 4.7 Q6"),
+         ("GUARDIÃO", "Guardião 27B Q5"), ("Hy4", "Hy4-Flash"), ("MiniCPM5", "MiniCPM5 15B"), ("MiniCPM", "MiniCPM-V 4.7 Q6"),
          ("Inkling", "Inkling 2 Mini"), ("K2", "K2 Horizon"), ("Hemmingway", "Hemmingway-1"), ("Maxwell", "Maxwell")]
 
 
@@ -85,7 +86,7 @@ def curto(r):
     m = r["modelo"]
     for prefixo, nome in NOMES:
         if m.startswith(prefixo):
-            return nome
+            return nome + (" · DSH" if r["agente"] == "DSH" else "")
     q = "Q5" if "Q5" in m else "Q4"
     lora = m.split("+ LoRA ")[1].split(" ")[0] if "+ LoRA " in m else ""
     nome = f"27B {q}" + (f" + {lora}" if lora else " sem LoRA")
@@ -105,6 +106,12 @@ def grupos():
     for r in ranking():
         g[chave[r["grupo"]]].append(r)
     return g
+
+
+def top7():
+    """Os 7 melhores da P4 inteira na régua atual (caixa fechada ◆, rodada inteira), sem o Ling (decisão do Lima, 17/12)."""
+    atuais = [r for r in grupos()["pelotao"] if "◆" in r["rodadas"] and not r["modelo"].startswith("Ling")]
+    return sorted(atuais, key=lambda r: -float(r["media"]))[:7]
 
 
 def quebra(texto, chars):
