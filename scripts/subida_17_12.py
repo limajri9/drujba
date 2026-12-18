@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Atualiza as caixas de texto da ilustração "a subida do estúdio" (desenho da equipe, 25/11) para o top 7 de 17/12/2026.
+"""Atualiza as caixas de texto da ilustração "a subida do estúdio" (desenho da equipe, 25/11) para o top 7 da régua atual (17/12/2026; revisto em 18/12 com o Mistral 5 Nano).
 
 O desenho fica; as caixas são redesenhadas por cima, no estilo do original (creme, tinta preta, vermelho do ж, Fira Sans
 Condensed). Em pt-BR só mudam o pelotão, o "foram ficando" e o rodapé; em inglês também o título, o DSQ e o laço, que vêm
@@ -20,23 +20,23 @@ T = {
     "pt": dict(
         pelotao=("1º PELOTÃO", "· top 7 na caixa fechada"), uma="placa", dsh_pi=" · PI",
         ficando=("FORAM FICANDO", [("Ling-3.2-air (1 placa)", "445", "115 min"),
-                                   ("Hy4-Flash (parou: CPU 91 °C)", "10/12", "bugs"),
-                                   ("Guardião 27B (Xid 8)", "8/12", "bugs")]),
-        rodape=("amizade é amizade, mas o tabaco é separado · Fonte: RANKING.md deste repositório (17/12/2026) · "
+                                   ("DeepSeek Maya-XS · PI", "435", "136 min"),
+                                   ("Hy4-Flash (parou: CPU 91 °C)", "10/12", "bugs")]),
+        rodape=("amizade é amizade, mas o tabaco é separado · Fonte: RANKING.md deste repositório (18/12/2026) · "
                 "top 7 com agente em caixa fechada, 1 rodada cada",
-                "Régua: 75% de pico (80–85% anotado) · 1 modelo nas placas por vez · ruído ~4 pontos: 463, 462 e 460 "
-                "empatam · Ryū (dragão) é a prova oficial de criação: DeepSeek 100/100 · ilustração da equipe drujba"),
+                "Régua: 75% de pico (80–85% anotado) · 1 modelo nas placas por vez · ruído ~4 pontos: 463, 462, 462 e 460 "
+                "empatam · Ryū (dragão), a prova oficial de criação: Mistral 5 Nano 100/100 na régua · ilustração da equipe drujba"),
         saida="subida.png", traduzir=False,
     ),
     "en": dict(
         pelotao=("1ST PELOTON", "· top 7, sandboxed agent"), uma="GPU", dsh_pi=" · PI",
         ficando=("DROPPED BACK", [("Ling-3.2-air (1 GPU)", "445", "115 min"),
-                                  ("Hy4-Flash (stopped: CPU 91 °C)", "10/12", "bugs"),
-                                  ("Guardian 27B (Xid 8)", "8/12", "bugs")]),
-        rodape=("friendship is friendship, but tobacco is separate · Source: RANKING.md in this repo (Dec 17 2026) · "
+                                  ("DeepSeek Maya-XS · PI", "435", "136 min"),
+                                  ("Hy4-Flash (stopped: CPU 91 °C)", "10/12", "bugs")]),
+        rodape=("friendship is friendship, but tobacco is separate · Source: RANKING.md in this repo (Dec 18 2026) · "
                 "top 7 with a sandboxed agent, 1 run each",
-                "Rules: 75% peak (80–85% noted) · 1 model on the GPUs at a time · noise ~4 points: 463, 462 and 460 "
-                "are a tie · Ryū (the dragon) is the official creative test: DeepSeek 100/100 · art by the drujba team"),
+                "Rules: 75% peak (80–85% noted) · 1 model on the GPUs at a time · noise ~4 points: 463, 462, 462 and 460 "
+                "are a tie · Ryū (the dragon), the official creative test: Mistral 5 Nano 100/100 under the rules · art by the drujba team"),
         titulo=("THE STUDIO CLIMB", "P4 · 12 real bugs · hidden tests · 15 min per bug · max 474"),
         dsq=("DSQ", "MAXWELL", "short 146 · Ryū 55×2 · weights deleted"),
         laco=("THE LOOP — low thinking", "27B Q5 no LoRA · pi and Hermes", "417",
