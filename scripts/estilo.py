@@ -36,7 +36,7 @@ FONTE_DADOS = "font-family=\"-apple-system,BlinkMacSystemFont,'Segoe UI',Helveti
 
 # Nome curto de cada modelo: primeiro prefixo que casar. Os 27B caem na regra geral de curto().
 NOMES = [("Signal 2", "Signal 2"), ("Qwen4-35B-A3B FITQ", "Qwen4 FITQ"), ("Qwen4-35B-A3B IQ3", "Qwen4 IQ3_XXS"), ("Qwen4-35B-A3B Swift", "Qwen4 Swift"),
-         ("Qwen4-35B-A3B Atomic", "Qwen4 Atomic"),
+         ("Qwen4-35B-A3B Atomic", "Qwen4 Atomic"), ("Mistral 5 Nano", "Mistral 5 Nano"),
          ("Ling-3.2", "Ling-3.2-air"), ("DeepSeek-V4.1-Flash-1214 Maya", "DeepSeek Maya-XS"),
          ("Qwen3.8-Flash-Next IQ3_S", "Flash IQ3_S"), ("Qwen3.8-Flash-Next UD-Q4", "Flash UD-Q4"),
          ("GUARDIÃO", "Guardião 27B Q5"), ("Hy4", "Hy4-Flash"), ("MiniCPM5", "MiniCPM5 15B"), ("MiniCPM", "MiniCPM-V 4.7 Q6"),

@@ -17,6 +17,7 @@ Quem tem duas rodadas mostra as duas e a média.
 |---|---|---|---|---|---|---|---|---|---|---|
 | pelotão | Qwen4-35B-A3B FITQ 4.0 bpw (candidato) | Project Maya 1.2.11 (maya-qwen4moe) | duas, até 85% | medium | pi | 463◆ | 463.0 | 8 | 29 | 167◆ |
 | pelotão | Signal 2 Flash Next Gyro-S | Strata 0.2.28 (motor 0.1.73) | duas | medium | pi | 462◆ | 462.0 | 7 | 30 | 166◆ |
+| pelotão | Mistral 5 Nano (NemoChonk-Nano-95B-A7B-Preview) Maya-M (candidato) | Project Maya 1.2.28 (maya-nemochonk) | duas, até 85% | medium | pi | 462◆ | 462.0 | 7 | 50 | 165◆ |
 | pelotão | Qwen4-35B-A3B IQ3_XXS (GSQ-RCO) | llama.cpp b12973 + MTP | duas | medium | pi | 460◆ | 460.0 | 6 | 20 | 166◆ |
 | pelotão | Signal 2 Flash Next Gyro-S | Strata 0.2.13.1 | uma (20/11) | medium | pi | 459✱ | 459.0 | 6 | 40 | 163✱ |
 | pelotão | Qwen3.8-Flash-Next IQ3_S (ISTA GSQ-RCO) | Strata 0.2.13.1 | uma | medium | pi | 459✱ | 459.0 | 7 | 70 | 166✱ |

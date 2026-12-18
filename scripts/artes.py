@@ -109,7 +109,7 @@ def q_pelotao(y0, h, pelotao):
         yy += 56
     s += eixo(X2 + 22, yy - 6, PISO_INTEIRA, MAX_INTEIRA, 19)
     p, _ = paragrafo(X2 + 22, yy + 28, "Os 7 melhores com o agente em caixa fechada (◆), a régua desde 03/12; o Ling (445, uma placa) fica de fora. "
-                     "463, 462 e 460 empatam no ruído (quadro 3). O mesmo DeepSeek aparece duas vezes: com o agente "
+                     "463, 462, 462 e 460 empatam no ruído (quadro 3). O mesmo DeepSeek aparece duas vezes: com o agente "
                      "DSH rendeu 7 pontos a mais que com o pi.", CHARS, 13.5)
     return s + p
 
@@ -192,12 +192,12 @@ def chegada(y0):
     h = 210
     s = [f'<rect x="24" y="{y0}" width="{W_CARTAZ - 48}" height="{h}" fill="{TINTA}"/>',
          texto(48, y0 + 40, f'A CHEGADA <tspan fill="{VERMELHO}">ж</tspan> — o que dá para afirmar até aqui', 24, "#fff", 800)]
-    licoes = ["Top 7: FITQ 463, Signal 2 462 e IQ3_XXS 460 empatam no ruído.",
-              "O FITQ virou o Qwen4 da casa (11/12): 8 bugs inteiros em 29 min.",
+    licoes = ["Top: FITQ 463, Signal 2 e Mistral 5 Nano 462 empatam no ruído.",
+              "Mistral 5 Nano (18/12): 0 estouros na P4 e Ryū 100/100 na régua.",
+              "O FITQ segue o Qwen4 da casa: 8 bugs inteiros em 29 min.",
               "Mesmo DeepSeek, outro agente: DSH 442 contra pi 435.",
               "Swift 455 e Atomic (sem censura) 449 no llama.cpp b13407.",
-              "Pensando baixo, o 27B não edita nada (417, o piso).",
-              "Ryū, o dragão, é a prova oficial de criação: DeepSeek 100/100."]
+              "Pensando baixo, o 27B não edita nada (417, o piso)."]
     for i, licao in enumerate(licoes):
         x, y = (48 if i < 3 else W_CARTAZ / 2 + 10), y0 + 74 + (i % 3) * 40
         s.append(f'<path d="M{x},{y - 9} l8,4.5 l-8,4.5 z" fill="{VERMELHO}"/>')
@@ -238,7 +238,7 @@ def nos_da_teia():
     g = grupos()
     nos = {k: [] for k, _, _ in LEGENDA}
     nos["pelotao"] = [(curto(r), float(r["media"]), MAX_INTEIRA) for r in top7()]
-    nos["ryu"] = [("DeepSeek Maya-XS · DSH (especial)", 100, 100), ("Flash IQ3_S (ref.)", 100, 100), ("27B Q5 + think-pi", 100, 100), ("Inkling 2 Mini", 100, 100), ("Maxwell (55 = nada feito)", 55, 100)]
+    nos["ryu"] = [("Mistral 5 Nano", 100, 100), ("DeepSeek Maya-XS · DSH (especial)", 100, 100), ("Flash IQ3_S (ref.)", 100, 100), ("27B Q5 + think-pi", 100, 100), ("Inkling 2 Mini", 100, 100), ("Maxwell (55 = nada feito)", 55, 100)]
     nos["curta"] = [(curto(r) + " ✱", float(r["curta"]), MAX_CURTA) for r in sorted(g["curta"], key=lambda r: -float(r["curta"]))]
     nos["notebook"] = [(m["nome"], m["curta"], MAX_CURTA) for m in notebook()]
     nos["dsq"] = [("Maxwell ✱", float(r["curta"]), MAX_CURTA) for r in g["dsq"]]
@@ -293,7 +293,7 @@ def teia():
     s.append(f'<circle cx="{cx}" cy="{cy}" r="100" fill="#f6f7f9"/>')
     s.append(texto(cx, cy + 22, "ж", 88, TINTA, 900, "middle", FONTE_DADOS))
     s.append(texto(cx, cy + 60, "DRUJBA", 22, TINTA, 800, "middle", FONTE_DADOS, 'letter-spacing="4"'))
-    s.append(texto(70, H - 60, "P4 inteira máx. 474 · curta máx. 169 · Ryū máx. 100 · top 7 na caixa fechada (17/12/2026) · "
+    s.append(texto(70, H - 60, "P4 inteira máx. 474 · curta máx. 169 · Ryū máx. 100 · top 7 na caixa fechada (18/12/2026) · "
                    "✱ = condições antigas (antes de 24/11 17h30)", 17, TXT2_T, fonte=FONTE_DADOS))
     s.append(texto(70, H - 30, "Fonte: RANKING.md, resultados-mac/ e ryu/LEIA.md deste repositório", 17, TXT2_T, fonte=FONTE_DADOS))
     return "\n".join(s + ["</svg>"])

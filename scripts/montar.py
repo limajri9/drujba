@@ -54,6 +54,7 @@ MODELOS = {   # rótulo(s) na bancada -> (nome, motor, placas, pensar, agente). 
     # Rodada de 17/12/2026 (llama.cpp b13407, contexto 131k, MTP; ver casos/p4-2026-12-17.md).
     ("swc",): ("Qwen4-35B-A3B Swift GSQ-RCO (candidato)", "llama.cpp b13407 + MTP", "duas, até 85%", "medium", "pi"),
     ("atc",): ("Qwen4-35B-A3B Atomic Uncensored AD-IQ4_XS (sem censura)", "llama.cpp b13407 + MTP", "duas, até 85%", "medium", "pi"),
+    ("m5n",): ("Mistral 5 Nano (NemoChonk-Nano-95B-A7B-Preview) Maya-M (candidato)", "Project Maya 1.2.28 (maya-nemochonk)", "duas, até 85%", "medium", "pi"),
 }
 
 

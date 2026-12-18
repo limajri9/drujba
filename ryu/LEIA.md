@@ -41,3 +41,12 @@ O relógio de 45 minutos estourou. A nota 55 é a da cena sem dragão, a mesma d
 | DeepSeek-V4.1-Flash-1214 Maya-XS (DSH, orçamento de raciocínio 8192, prompt especial, 60 min) | **100** | 2.831 s | 2.007 voxels, vermelho com barriga creme, crista e chifres dourados, bigodes que ondulam; órbita de 0,68 rad/s |
 
 Fora da régua porque o prompt teve um guia de engenharia (estrutura da cena, armadilhas, método "escreva cedo, teste a cada passo"), a ferramenta `testar-ryu` (o verificador) dentro da caixa e 60 minutos em vez de 45. As três tentativas anteriores do DeepSeek (15–16/12) deram 55: o orçamento de raciocínio de 32k, igual ao limite de saída, consumia a resposta inteira. Rodou 8 testes até fechar.
+
+## Resultado (18/12/2026) — na régua
+
+| Modelo | Nota | Tempo | Dragão |
+|---|---|---|---|
+| Mistral 5 Nano (NemoChonk-Nano-95B-A7B-Preview) Maya-M IQ3_S (Project Maya 1.2.28, duas placas até 85%, pi, pensar medium) | **100** | 1.084 s | 797 voxels, verde com espinhos dourados, voando ao lado do pagode |
+
+Enunciado padrão, 45 minutos, sem guia nem verificador na caixa. Mundo estático intacto (21.679 voxels iguais).
+Contexto da P4 do mesmo dia: `casos/mistral-5-nano.md`.

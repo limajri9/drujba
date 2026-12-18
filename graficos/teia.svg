@@ -26,25 +26,25 @@
 <text x="371.2" y="411.0" font-size="17" font-weight="600" fill="#f0f6fc" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >Signal 2</text>
 <text x="371.2" y="432.0" font-size="18" font-weight="800" fill="#f0f6fc" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >462</text></g>
 <path d="M850,830 C690,830 528.0,518.0 328.0,518.0" fill="none" stroke="#4a5361" stroke-width="1.4"/>
-<g><title>Qwen4 IQ3_XXS: 460 de 474</title><circle cx="328.0" cy="518.0" r="24.6" fill="#00a888" stroke="#1f242c" stroke-width="3"/>
-<text x="293.4" y="515.0" font-size="17" font-weight="600" fill="#f0f6fc" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >Qwen4 IQ3_XXS</text>
-<text x="293.4" y="536.0" font-size="18" font-weight="800" fill="#f0f6fc" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >460</text></g>
+<g><title>Mistral 5 Nano: 462 de 474</title><circle cx="328.0" cy="518.0" r="24.8" fill="#00a888" stroke="#1f242c" stroke-width="3"/>
+<text x="293.2" y="515.0" font-size="17" font-weight="600" fill="#f0f6fc" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >Mistral 5 Nano</text>
+<text x="293.2" y="536.0" font-size="18" font-weight="800" fill="#f0f6fc" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >462</text></g>
 <path d="M850,830 C690,830 482.6,622.0 282.6,622.0" fill="none" stroke="#4a5361" stroke-width="1.4"/>
-<g><title>Qwen4 Swift: 455 de 474</title><circle cx="282.6" cy="622.0" r="24.2" fill="#00a888" stroke="#1f242c" stroke-width="3"/>
-<text x="248.4" y="619.0" font-size="17" font-weight="600" fill="#f0f6fc" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >Qwen4 Swift</text>
-<text x="248.4" y="640.0" font-size="18" font-weight="800" fill="#f0f6fc" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >455</text></g>
+<g><title>Qwen4 IQ3_XXS: 460 de 474</title><circle cx="282.6" cy="622.0" r="24.6" fill="#00a888" stroke="#1f242c" stroke-width="3"/>
+<text x="247.9" y="619.0" font-size="17" font-weight="600" fill="#f0f6fc" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >Qwen4 IQ3_XXS</text>
+<text x="247.9" y="640.0" font-size="18" font-weight="800" fill="#f0f6fc" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >460</text></g>
 <path d="M850,830 C690,830 457.9,726.0 257.9,726.0" fill="none" stroke="#4a5361" stroke-width="1.4"/>
-<g><title>Qwen4 Atomic: 449 de 474</title><circle cx="257.9" cy="726.0" r="23.6" fill="#00a888" stroke="#1f242c" stroke-width="3"/>
-<text x="224.3" y="723.0" font-size="17" font-weight="600" fill="#f0f6fc" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >Qwen4 Atomic</text>
-<text x="224.3" y="744.0" font-size="18" font-weight="800" fill="#f0f6fc" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >449</text></g>
+<g><title>Qwen4 Swift: 455 de 474</title><circle cx="257.9" cy="726.0" r="24.2" fill="#00a888" stroke="#1f242c" stroke-width="3"/>
+<text x="223.7" y="723.0" font-size="17" font-weight="600" fill="#f0f6fc" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >Qwen4 Swift</text>
+<text x="223.7" y="744.0" font-size="18" font-weight="800" fill="#f0f6fc" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >455</text></g>
 <path d="M850,830 C690,830 450.0,830.0 250.0,830.0" fill="none" stroke="#4a5361" stroke-width="1.4"/>
-<g><title>DeepSeek Maya-XS · DSH: 442 de 474</title><circle cx="250.0" cy="830.0" r="23.0" fill="#00a888" stroke="#1f242c" stroke-width="3"/>
-<text x="217.0" y="827.0" font-size="17" font-weight="600" fill="#f0f6fc" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >DeepSeek Maya-XS · DSH</text>
-<text x="217.0" y="848.0" font-size="18" font-weight="800" fill="#f0f6fc" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >442</text></g>
+<g><title>Qwen4 Atomic: 449 de 474</title><circle cx="250.0" cy="830.0" r="23.6" fill="#00a888" stroke="#1f242c" stroke-width="3"/>
+<text x="216.4" y="827.0" font-size="17" font-weight="600" fill="#f0f6fc" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >Qwen4 Atomic</text>
+<text x="216.4" y="848.0" font-size="18" font-weight="800" fill="#f0f6fc" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >449</text></g>
 <path d="M850,830 C690,830 457.9,934.0 257.9,934.0" fill="none" stroke="#4a5361" stroke-width="1.4"/>
-<g><title>DeepSeek Maya-XS: 435 de 474</title><circle cx="257.9" cy="934.0" r="22.4" fill="#00a888" stroke="#1f242c" stroke-width="3"/>
-<text x="225.5" y="931.0" font-size="17" font-weight="600" fill="#f0f6fc" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >DeepSeek Maya-XS</text>
-<text x="225.5" y="952.0" font-size="18" font-weight="800" fill="#f0f6fc" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >435</text></g>
+<g><title>DeepSeek Maya-XS · DSH: 442 de 474</title><circle cx="257.9" cy="934.0" r="23.0" fill="#00a888" stroke="#1f242c" stroke-width="3"/>
+<text x="224.9" y="931.0" font-size="17" font-weight="600" fill="#f0f6fc" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >DeepSeek Maya-XS · DSH</text>
+<text x="224.9" y="952.0" font-size="18" font-weight="800" fill="#f0f6fc" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >442</text></g>
 <path d="M850,830 C690,830 528.0,1142.0 328.0,1142.0" fill="none" stroke="#4a5361" stroke-width="1.4"/>
 <g><title>27B Q5 · pi: 417 de 474</title><circle cx="328.0" cy="1142.0" r="20.9" fill="#9887ef" stroke="#1f242c" stroke-width="3"/>
 <text x="297.1" y="1139.0" font-size="17" font-weight="600" fill="#f0f6fc" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >27B Q5 · pi</text>
@@ -58,69 +58,73 @@
 <text x="609.1" y="1347.0" font-size="17" font-weight="600" fill="#f0f6fc" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >27B Q5 · pi</text>
 <text x="609.1" y="1368.0" font-size="18" font-weight="800" fill="#f0f6fc" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >417</text></g>
 <path d="M850,830 C1010,830 860.0,310.0 1060.0,310.0" fill="none" stroke="#4a5361" stroke-width="1.4"/>
-<g><title>DeepSeek Maya-XS · DSH (especial): 100 de 100</title><circle cx="1060.0" cy="310.0" r="26.0" fill="#d28e05" stroke="#1f242c" stroke-width="3"/>
-<text x="1096.0" y="307.0" font-size="17" font-weight="600" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >DeepSeek Maya-XS · DSH (especial)</text>
+<g><title>Mistral 5 Nano: 100 de 100</title><circle cx="1060.0" cy="310.0" r="26.0" fill="#d28e05" stroke="#1f242c" stroke-width="3"/>
+<text x="1096.0" y="307.0" font-size="17" font-weight="600" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >Mistral 5 Nano</text>
 <text x="1096.0" y="328.0" font-size="18" font-weight="800" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >100</text></g>
-<path d="M850,830 C1010,830 1034.2,364.7 1234.2,364.7" fill="none" stroke="#4a5361" stroke-width="1.4"/>
-<g><title>Flash IQ3_S (ref.): 100 de 100</title><circle cx="1234.2" cy="364.7" r="26.0" fill="#d28e05" stroke="#1f242c" stroke-width="3"/>
-<text x="1270.2" y="361.7" font-size="17" font-weight="600" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >Flash IQ3_S (ref.)</text>
-<text x="1270.2" y="382.7" font-size="18" font-weight="800" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >100</text></g>
-<path d="M850,830 C1010,830 1099.4,419.5 1299.4,419.5" fill="none" stroke="#4a5361" stroke-width="1.4"/>
-<g><title>27B Q5 + think-pi: 100 de 100</title><circle cx="1299.4" cy="419.5" r="26.0" fill="#d28e05" stroke="#1f242c" stroke-width="3"/>
-<text x="1335.4" y="416.5" font-size="17" font-weight="600" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >27B Q5 + think-pi</text>
-<text x="1335.4" y="437.5" font-size="18" font-weight="800" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >100</text></g>
-<path d="M850,830 C1010,830 1144.4,474.2 1344.4,474.2" fill="none" stroke="#4a5361" stroke-width="1.4"/>
-<g><title>Inkling 2 Mini: 100 de 100</title><circle cx="1344.4" cy="474.2" r="26.0" fill="#d28e05" stroke="#1f242c" stroke-width="3"/>
-<text x="1380.4" y="471.2" font-size="17" font-weight="600" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >Inkling 2 Mini</text>
-<text x="1380.4" y="492.2" font-size="18" font-weight="800" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >100</text></g>
-<path d="M850,830 C1010,830 1178.0,528.9 1378.0,528.9" fill="none" stroke="#4a5361" stroke-width="1.4"/>
-<g><title>Maxwell (55 = nada feito): 55 de 100</title><circle cx="1378.0" cy="528.9" r="12.7" fill="#d28e05" stroke="#1f242c" stroke-width="3"/>
-<text x="1400.7" y="525.9" font-size="17" font-weight="600" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >Maxwell (55 = nada feito)</text>
-<text x="1400.7" y="546.9" font-size="18" font-weight="800" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >55</text></g>
-<path d="M850,830 C1010,830 1222.6,638.4 1422.6,638.4" fill="none" stroke="#4a5361" stroke-width="1.4"/>
-<g><title>MiniCPM-V 4.7 Q6 ✱: 158.5 de 169</title><circle cx="1422.6" cy="638.4" r="23.2" fill="#338ced" stroke="#1f242c" stroke-width="3"/>
-<text x="1455.8" y="635.4" font-size="17" font-weight="600" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >MiniCPM-V 4.7 Q6 ✱</text>
-<text x="1455.8" y="656.4" font-size="18" font-weight="800" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >158.5</text></g>
-<path d="M850,830 C1010,830 1236.3,693.2 1436.3,693.2" fill="none" stroke="#4a5361" stroke-width="1.4"/>
-<g><title>Inkling 2 Mini ✱: 158 de 169</title><circle cx="1436.3" cy="693.2" r="23.1" fill="#338ced" stroke="#1f242c" stroke-width="3"/>
-<text x="1469.3" y="690.2" font-size="17" font-weight="600" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >Inkling 2 Mini ✱</text>
-<text x="1469.3" y="711.2" font-size="18" font-weight="800" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >158</text></g>
-<path d="M850,830 C1010,830 1245.1,747.9 1445.1,747.9" fill="none" stroke="#4a5361" stroke-width="1.4"/>
-<g><title>Flash UD-Q4 ✱: 158 de 169</title><circle cx="1445.1" cy="747.9" r="23.1" fill="#338ced" stroke="#1f242c" stroke-width="3"/>
-<text x="1478.2" y="744.9" font-size="17" font-weight="600" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >Flash UD-Q4 ✱</text>
-<text x="1478.2" y="765.9" font-size="18" font-weight="800" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >158</text></g>
-<path d="M850,830 C1010,830 1249.5,802.6 1449.5,802.6" fill="none" stroke="#4a5361" stroke-width="1.4"/>
-<g><title>K2 Horizon ✱: 158 de 169</title><circle cx="1449.5" cy="802.6" r="23.1" fill="#338ced" stroke="#1f242c" stroke-width="3"/>
-<text x="1482.5" y="799.6" font-size="17" font-weight="600" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >K2 Horizon ✱</text>
-<text x="1482.5" y="820.6" font-size="18" font-weight="800" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >158</text></g>
-<path d="M850,830 C1010,830 1249.5,857.4 1449.5,857.4" fill="none" stroke="#4a5361" stroke-width="1.4"/>
-<g><title>Hemmingway-1 ✱: 158 de 169</title><circle cx="1449.5" cy="857.4" r="23.1" fill="#338ced" stroke="#1f242c" stroke-width="3"/>
-<text x="1482.5" y="854.4" font-size="17" font-weight="600" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >Hemmingway-1 ✱</text>
-<text x="1482.5" y="875.4" font-size="18" font-weight="800" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >158</text></g>
-<path d="M850,830 C1010,830 1245.1,912.1 1445.1,912.1" fill="none" stroke="#4a5361" stroke-width="1.4"/>
-<g><title>27B Q4 + think-pi ✱: 156 de 169</title><circle cx="1445.1" cy="912.1" r="22.6" fill="#338ced" stroke="#1f242c" stroke-width="3"/>
-<text x="1477.7" y="909.1" font-size="17" font-weight="600" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >27B Q4 + think-pi ✱</text>
-<text x="1477.7" y="930.1" font-size="18" font-weight="800" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >156</text></g>
-<path d="M850,830 C1010,830 1236.3,966.8 1436.3,966.8" fill="none" stroke="#4a5361" stroke-width="1.4"/>
-<g><title>27B Q4 sem LoRA ✱: 147 de 169</title><circle cx="1436.3" cy="966.8" r="20.5" fill="#338ced" stroke="#1f242c" stroke-width="3"/>
-<text x="1466.8" y="963.8" font-size="17" font-weight="600" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >27B Q4 sem LoRA ✱</text>
-<text x="1466.8" y="984.8" font-size="18" font-weight="800" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >147</text></g>
-<path d="M850,830 C1010,830 1222.6,1021.6 1422.6,1021.6" fill="none" stroke="#4a5361" stroke-width="1.4"/>
-<g><title>27B Q5 sem LoRA ✱: 138 de 169</title><circle cx="1422.6" cy="1021.6" r="18.7" fill="#338ced" stroke="#1f242c" stroke-width="3"/>
-<text x="1451.3" y="1018.6" font-size="17" font-weight="600" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >27B Q5 sem LoRA ✱</text>
-<text x="1451.3" y="1039.6" font-size="18" font-weight="800" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >138</text></g>
-<path d="M850,830 C1010,830 1203.5,1076.3 1403.5,1076.3" fill="none" stroke="#4a5361" stroke-width="1.4"/>
-<g><title>MiniCPM5 15B ✱: 112 de 169</title><circle cx="1403.5" cy="1076.3" r="14.7" fill="#338ced" stroke="#1f242c" stroke-width="3"/>
-<text x="1428.1" y="1073.3" font-size="17" font-weight="600" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >MiniCPM5 15B ✱</text>
-<text x="1428.1" y="1094.3" font-size="18" font-weight="800" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >112</text></g>
-<path d="M850,830 C1010,830 1144.4,1185.8 1344.4,1185.8" fill="none" stroke="#4a5361" stroke-width="1.4"/>
-<g><title>MiniCPM-V 4.7 int4: 159 de 169</title><circle cx="1344.4" cy="1185.8" r="23.3" fill="#e76624" stroke="#1f242c" stroke-width="3"/>
-<text x="1377.7" y="1182.8" font-size="17" font-weight="600" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >MiniCPM-V 4.7 int4</text>
-<text x="1377.7" y="1203.8" font-size="18" font-weight="800" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >159</text></g>
-<path d="M850,830 C1010,830 1099.4,1240.5 1299.4,1240.5" fill="none" stroke="#4a5361" stroke-width="1.4"/>
-<g><title>Inkling 2 Mini: 159 de 169</title><circle cx="1299.4" cy="1240.5" r="23.3" fill="#e76624" stroke="#1f242c" stroke-width="3"/>
-<text x="1332.7" y="1237.5" font-size="17" font-weight="600" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >Inkling 2 Mini</text>
-<text x="1332.7" y="1258.5" font-size="18" font-weight="800" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >159</text></g>
+<path d="M850,830 C1010,830 1030.0,362.0 1230.0,362.0" fill="none" stroke="#4a5361" stroke-width="1.4"/>
+<g><title>DeepSeek Maya-XS · DSH (especial): 100 de 100</title><circle cx="1230.0" cy="362.0" r="26.0" fill="#d28e05" stroke="#1f242c" stroke-width="3"/>
+<text x="1266.0" y="359.0" font-size="17" font-weight="600" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >DeepSeek Maya-XS · DSH (especial)</text>
+<text x="1266.0" y="380.0" font-size="18" font-weight="800" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >100</text></g>
+<path d="M850,830 C1010,830 1094.0,414.0 1294.0,414.0" fill="none" stroke="#4a5361" stroke-width="1.4"/>
+<g><title>Flash IQ3_S (ref.): 100 de 100</title><circle cx="1294.0" cy="414.0" r="26.0" fill="#d28e05" stroke="#1f242c" stroke-width="3"/>
+<text x="1330.0" y="411.0" font-size="17" font-weight="600" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >Flash IQ3_S (ref.)</text>
+<text x="1330.0" y="432.0" font-size="18" font-weight="800" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >100</text></g>
+<path d="M850,830 C1010,830 1138.5,466.0 1338.5,466.0" fill="none" stroke="#4a5361" stroke-width="1.4"/>
+<g><title>27B Q5 + think-pi: 100 de 100</title><circle cx="1338.5" cy="466.0" r="26.0" fill="#d28e05" stroke="#1f242c" stroke-width="3"/>
+<text x="1374.5" y="463.0" font-size="17" font-weight="600" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >27B Q5 + think-pi</text>
+<text x="1374.5" y="484.0" font-size="18" font-weight="800" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >100</text></g>
+<path d="M850,830 C1010,830 1172.0,518.0 1372.0,518.0" fill="none" stroke="#4a5361" stroke-width="1.4"/>
+<g><title>Inkling 2 Mini: 100 de 100</title><circle cx="1372.0" cy="518.0" r="26.0" fill="#d28e05" stroke="#1f242c" stroke-width="3"/>
+<text x="1408.0" y="515.0" font-size="17" font-weight="600" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >Inkling 2 Mini</text>
+<text x="1408.0" y="536.0" font-size="18" font-weight="800" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >100</text></g>
+<path d="M850,830 C1010,830 1197.7,570.0 1397.7,570.0" fill="none" stroke="#4a5361" stroke-width="1.4"/>
+<g><title>Maxwell (55 = nada feito): 55 de 100</title><circle cx="1397.7" cy="570.0" r="12.7" fill="#d28e05" stroke="#1f242c" stroke-width="3"/>
+<text x="1420.4" y="567.0" font-size="17" font-weight="600" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >Maxwell (55 = nada feito)</text>
+<text x="1420.4" y="588.0" font-size="18" font-weight="800" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >55</text></g>
+<path d="M850,830 C1010,830 1232.0,674.0 1432.0,674.0" fill="none" stroke="#4a5361" stroke-width="1.4"/>
+<g><title>MiniCPM-V 4.7 Q6 ✱: 158.5 de 169</title><circle cx="1432.0" cy="674.0" r="23.2" fill="#338ced" stroke="#1f242c" stroke-width="3"/>
+<text x="1465.2" y="671.0" font-size="17" font-weight="600" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >MiniCPM-V 4.7 Q6 ✱</text>
+<text x="1465.2" y="692.0" font-size="18" font-weight="800" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >158.5</text></g>
+<path d="M850,830 C1010,830 1242.1,726.0 1442.1,726.0" fill="none" stroke="#4a5361" stroke-width="1.4"/>
+<g><title>Inkling 2 Mini ✱: 158 de 169</title><circle cx="1442.1" cy="726.0" r="23.1" fill="#338ced" stroke="#1f242c" stroke-width="3"/>
+<text x="1475.2" y="723.0" font-size="17" font-weight="600" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >Inkling 2 Mini ✱</text>
+<text x="1475.2" y="744.0" font-size="18" font-weight="800" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >158</text></g>
+<path d="M850,830 C1010,830 1248.0,778.0 1448.0,778.0" fill="none" stroke="#4a5361" stroke-width="1.4"/>
+<g><title>Flash UD-Q4 ✱: 158 de 169</title><circle cx="1448.0" cy="778.0" r="23.1" fill="#338ced" stroke="#1f242c" stroke-width="3"/>
+<text x="1481.1" y="775.0" font-size="17" font-weight="600" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >Flash UD-Q4 ✱</text>
+<text x="1481.1" y="796.0" font-size="18" font-weight="800" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >158</text></g>
+<path d="M850,830 C1010,830 1250.0,830.0 1450.0,830.0" fill="none" stroke="#4a5361" stroke-width="1.4"/>
+<g><title>K2 Horizon ✱: 158 de 169</title><circle cx="1450.0" cy="830.0" r="23.1" fill="#338ced" stroke="#1f242c" stroke-width="3"/>
+<text x="1483.1" y="827.0" font-size="17" font-weight="600" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >K2 Horizon ✱</text>
+<text x="1483.1" y="848.0" font-size="18" font-weight="800" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >158</text></g>
+<path d="M850,830 C1010,830 1248.0,882.0 1448.0,882.0" fill="none" stroke="#4a5361" stroke-width="1.4"/>
+<g><title>Hemmingway-1 ✱: 158 de 169</title><circle cx="1448.0" cy="882.0" r="23.1" fill="#338ced" stroke="#1f242c" stroke-width="3"/>
+<text x="1481.1" y="879.0" font-size="17" font-weight="600" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >Hemmingway-1 ✱</text>
+<text x="1481.1" y="900.0" font-size="18" font-weight="800" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >158</text></g>
+<path d="M850,830 C1010,830 1242.1,934.0 1442.1,934.0" fill="none" stroke="#4a5361" stroke-width="1.4"/>
+<g><title>27B Q4 + think-pi ✱: 156 de 169</title><circle cx="1442.1" cy="934.0" r="22.6" fill="#338ced" stroke="#1f242c" stroke-width="3"/>
+<text x="1474.7" y="931.0" font-size="17" font-weight="600" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >27B Q4 + think-pi ✱</text>
+<text x="1474.7" y="952.0" font-size="18" font-weight="800" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >156</text></g>
+<path d="M850,830 C1010,830 1232.0,986.0 1432.0,986.0" fill="none" stroke="#4a5361" stroke-width="1.4"/>
+<g><title>27B Q4 sem LoRA ✱: 147 de 169</title><circle cx="1432.0" cy="986.0" r="20.5" fill="#338ced" stroke="#1f242c" stroke-width="3"/>
+<text x="1462.6" y="983.0" font-size="17" font-weight="600" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >27B Q4 sem LoRA ✱</text>
+<text x="1462.6" y="1004.0" font-size="18" font-weight="800" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >147</text></g>
+<path d="M850,830 C1010,830 1217.4,1038.0 1417.4,1038.0" fill="none" stroke="#4a5361" stroke-width="1.4"/>
+<g><title>27B Q5 sem LoRA ✱: 138 de 169</title><circle cx="1417.4" cy="1038.0" r="18.7" fill="#338ced" stroke="#1f242c" stroke-width="3"/>
+<text x="1446.2" y="1035.0" font-size="17" font-weight="600" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >27B Q5 sem LoRA ✱</text>
+<text x="1446.2" y="1056.0" font-size="18" font-weight="800" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >138</text></g>
+<path d="M850,830 C1010,830 1197.7,1090.0 1397.7,1090.0" fill="none" stroke="#4a5361" stroke-width="1.4"/>
+<g><title>MiniCPM5 15B ✱: 112 de 169</title><circle cx="1397.7" cy="1090.0" r="14.7" fill="#338ced" stroke="#1f242c" stroke-width="3"/>
+<text x="1422.4" y="1087.0" font-size="17" font-weight="600" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >MiniCPM5 15B ✱</text>
+<text x="1422.4" y="1108.0" font-size="18" font-weight="800" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >112</text></g>
+<path d="M850,830 C1010,830 1138.5,1194.0 1338.5,1194.0" fill="none" stroke="#4a5361" stroke-width="1.4"/>
+<g><title>MiniCPM-V 4.7 int4: 159 de 169</title><circle cx="1338.5" cy="1194.0" r="23.3" fill="#e76624" stroke="#1f242c" stroke-width="3"/>
+<text x="1371.8" y="1191.0" font-size="17" font-weight="600" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >MiniCPM-V 4.7 int4</text>
+<text x="1371.8" y="1212.0" font-size="18" font-weight="800" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >159</text></g>
+<path d="M850,830 C1010,830 1094.0,1246.0 1294.0,1246.0" fill="none" stroke="#4a5361" stroke-width="1.4"/>
+<g><title>Inkling 2 Mini: 159 de 169</title><circle cx="1294.0" cy="1246.0" r="23.3" fill="#e76624" stroke="#1f242c" stroke-width="3"/>
+<text x="1327.3" y="1243.0" font-size="17" font-weight="600" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >Inkling 2 Mini</text>
+<text x="1327.3" y="1264.0" font-size="18" font-weight="800" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >159</text></g>
 <path d="M850,830 C1010,830 860.0,1350.0 1060.0,1350.0" fill="none" stroke="#4a5361" stroke-width="1.4"/>
 <g><title>Maxwell ✱: 146 de 169</title><circle cx="1060.0" cy="1350.0" r="20.3" fill="#e24d8b" stroke="#1f242c" stroke-width="3"/>
 <text x="1090.3" y="1347.0" font-size="17" font-weight="600" fill="#f0f6fc" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >Maxwell ✱</text>
@@ -128,6 +132,6 @@
 <circle cx="850" cy="830" r="100" fill="#f6f7f9"/>
 <text x="850.0" y="852.0" font-size="88" font-weight="900" fill="#111111" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >ж</text>
 <text x="850.0" y="890.0" font-size="22" font-weight="800" fill="#111111" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" letter-spacing="4">DRUJBA</text>
-<text x="70.0" y="1460.0" font-size="17" font-weight="400" fill="#9aa4b1" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >P4 inteira máx. 474 · curta máx. 169 · Ryū máx. 100 · top 7 na caixa fechada (17/12/2026) · ✱ = condições antigas (antes de 24/11 17h30)</text>
+<text x="70.0" y="1460.0" font-size="17" font-weight="400" fill="#9aa4b1" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >P4 inteira máx. 474 · curta máx. 169 · Ryū máx. 100 · top 7 na caixa fechada (18/12/2026) · ✱ = condições antigas (antes de 24/11 17h30)</text>
 <text x="70.0" y="1490.0" font-size="17" font-weight="400" fill="#9aa4b1" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" >Fonte: RANKING.md, resultados-mac/ e ryu/LEIA.md deste repositório</text>
 </svg>
