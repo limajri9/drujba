@@ -26,12 +26,14 @@ Quem tem duas rodadas mostra as duas e a média.
 | pelotão | Qwen3.8-27B UD-Q5_K_S + LoRA hermes | llama.cpp 1.0 + MTP | duas, 80% | desligado | Hermes | 456 / 454 | 455.0 | 4 / 5 | 34 / 61 | 165 / 164 |
 | pelotão | Hy4-Flash Maya-S | Project Maya v1.1.76 | duas, 85% | high | pi | 455✱ | 455.0 | 8 | 120 | 168✱ |
 | pelotão | Qwen4-35B-A3B Swift GSQ-RCO (candidato) | llama.cpp b13407 + MTP | duas, até 85% | medium | pi | 455◆ | 455.0 | 6 | 27 | 160◆ |
+| pelotão | Muse Glimmer 1.5 30B UD-Q4_K_XL (candidato) | llama.cpp 055a5ff (19/12) | duas, até 85% | medium | pi | 453◆ | 453.0 | 5 | 43 | 158◆ |
 | pelotão | Qwen3.8-27B UD-Q4_K_M, sem LoRA | llama.cpp 1.0 + MTP | duas | medium | pi | 452✱ | 452.0 | 7 | 59 | 159✱ |
 | pelotão | Qwen4-35B-A3B Atomic Uncensored AD-IQ4_XS (sem censura) | llama.cpp b13407 + MTP | duas, até 85% | medium | pi | 449◆ | 449.0 | 5 | 33 | 157◆ |
 | pelotão | Qwen3.8-27B UD-Q4_K_M + LoRA pi-adapted | llama.cpp 1.0 + MTP | duas | desligado | pi | 447✱ | 447.0 | 5 | 56 | 157✱ |
 | pelotão | Ling-3.2-air Maya-L (candidato) | Project Maya 1.2.11 (maya-ling) | uma | medium | pi | 445◆ | 445.0 | 6 | 115 | 155◆ |
 | pelotão | Qwen3.8-27B UD-Q5_K_S, sem LoRA (nenhuma edição no repositório B) | llama.cpp 1.0 + MTP | duas, 80% | medium | Hermes | 442 | 442.0 | 3 | 153 | 164 |
 | pelotão | DeepSeek-V4.1-Flash-1214 Maya-XS | Project Maya 1.2.18 (maya-ds4) | duas, até 85% | high | DSH | 442◆ | 442.0 | 6 | 107 | 155◆ |
+| pelotão | Nemotron Labs Cascade 3 30B-A3B Q4_K_XL (candidato; freio de raciocínio 8192) | llama.cpp 055a5ff (19/12) | duas, até 85% | ligado (padrão) | pi | 440◆ | 440.0 | 3 | 148 | 157◆ |
 | pelotão | DeepSeek-V4.1-Flash-1214 Maya-XS | Project Maya 1.2.18 (maya-ds4) | duas, até 85% | high | pi | 435◆ | 435.0 | 5 | 136 | 156◆ |
 | parcial | Hy4-Flash Maya-S (candidato; PARCIAL: parado em 10 de 12 bugs, CPU a 91 °C) | Project Maya 1.2.11 (maya-hy4) | duas, até 85% | medium | pi | parcial: 342 de 364 em 10 bugs◆ | — | 5 | 77 | — |
 | parcial | GUARDIÃO: Qwen3.8-27B UD-Q5_K_S, sem LoRA (PARCIAL: parado em 8 de 12 bugs, erro Xid 8 do driver) | llama.cpp, ramo maxwell | duas | medium | pi | parcial: 232 de 248 em 8 bugs◆ | — | 4 | 22 | — |

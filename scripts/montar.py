@@ -55,6 +55,8 @@ MODELOS = {   # rótulo(s) na bancada -> (nome, motor, placas, pensar, agente). 
     ("swc",): ("Qwen4-35B-A3B Swift GSQ-RCO (candidato)", "llama.cpp b13407 + MTP", "duas, até 85%", "medium", "pi"),
     ("atc",): ("Qwen4-35B-A3B Atomic Uncensored AD-IQ4_XS (sem censura)", "llama.cpp b13407 + MTP", "duas, até 85%", "medium", "pi"),
     ("m5n",): ("Mistral 5 Nano (NemoChonk-Nano-95B-A7B-Preview) Maya-M (candidato)", "Project Maya 1.2.28 (maya-nemochonk)", "duas, até 85%", "medium", "pi"),
+    ("gli15",): ("Muse Glimmer 1.5 30B UD-Q4_K_XL (candidato)", "llama.cpp 055a5ff (19/12)", "duas, até 85%", "medium", "pi"),
+    ("cas3o",): ("Nemotron Labs Cascade 3 30B-A3B Q4_K_XL (candidato; freio de raciocínio 8192)", "llama.cpp 055a5ff (19/12)", "duas, até 85%", "ligado (padrão)", "pi"),
 }
 
 
