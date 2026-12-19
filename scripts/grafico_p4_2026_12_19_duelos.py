@@ -33,6 +33,7 @@ MODELOS = {
     "q4b": ("Qwen4 IQ3_XXS", "GSQ-RCO · llama.cpp", SAIU),
     "swc": ("Qwen4 Swift", "GSQ-RCO · llama.cpp", CANDIDATO),
     "gli15": ("Glimmer 1.5 30B", "Q4_K_XL · llama.cpp", CANDIDATO),
+    "gli15h": ("Glimmer 1.5 30B", "high · llama.cpp", CANDIDATO),
     "atc": ("Qwen4 Atomic", "IQ4_XS · llama.cpp", EM_USO),
 }
 
@@ -40,7 +41,7 @@ T = {
     "pt": dict(
         kicker="DRUJBA · P4 · 19/12/2026 · MESMA CAIXA FECHADA, MESMOS BUGS, MESMO AVALIADOR",
         titulo="Os seis primeiros da P4, dois a dois",
-        sub="12 bugs reais · 474 testes escondidos · 15 min por bug · duas RTX 5060 Ti 16 GB · agente pi, pensar medium",
+        sub="12 bugs reais · 474 testes escondidos · 15 min por bug · duas RTX 5060 Ti 16 GB · agente pi, pensar medium (Glimmer 1.5: high)",
         duelo="{a}º × {b}º", linhas=(
             ("P4 inteira", "de 474 · piso 417"),
             ("Bugs inteiros", "de 12"),
@@ -61,7 +62,7 @@ T = {
     "en": dict(
         kicker="DRUJBA · P4 · 2026-12-19 · SAME SANDBOX, SAME BUGS, SAME GRADER",
         titulo="The P4 top six, head to head",
-        sub="12 real bugs · 474 hidden tests · 15 min per bug · two RTX 5060 Ti 16 GB · pi agent, medium thinking",
+        sub="12 real bugs · 474 hidden tests · 15 min per bug · two RTX 5060 Ti 16 GB · pi agent, medium thinking (Glimmer 1.5: high)",
         duelo="#{a} vs #{b}", linhas=(
             ("Full P4", "of 474 · floor 417"),
             ("Bugs fully fixed", "of 12"),

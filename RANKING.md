@@ -21,6 +21,7 @@ Quem tem duas rodadas mostra as duas e a média.
 | pelotão | Qwen4-35B-A3B IQ3_XXS (GSQ-RCO) | llama.cpp b12973 + MTP | duas | medium | pi | 460◆ | 460.0 | 6 | 20 | 166◆ |
 | pelotão | Signal 2 Flash Next Gyro-S | Strata 0.2.13.1 | uma (20/11) | medium | pi | 459✱ | 459.0 | 6 | 40 | 163✱ |
 | pelotão | Qwen3.8-Flash-Next IQ3_S (ISTA GSQ-RCO) | Strata 0.2.13.1 | uma | medium | pi | 459✱ | 459.0 | 7 | 70 | 166✱ |
+| pelotão | Muse Glimmer 1.5 30B UD-Q4_K_XL (candidato) | llama.cpp 055a5ff (19/12) | duas, até 85% | high | pi | 459◆ | 459.0 | 7 | 80 | 163◆ |
 | pelotão | GUARDIÃO: Qwen3.8-27B UD-Q5_K_S, sem LoRA | llama.cpp 1.0 + MTP | duas, 80% | medium | pi | 460 / 452 | 456.0 | 7 / 7 | 54 / 53 | 163 / 159 |
 | pelotão | Qwen3.8-27B UD-Q5_K_S + LoRA think-pi | llama.cpp 1.0 + MTP | duas, 80% | medium | pi | 453✱ / 457 | 455.0 | 7 / 7 | 45 / 57 | 160✱ / 164 |
 | pelotão | Qwen3.8-27B UD-Q5_K_S + LoRA hermes | llama.cpp 1.0 + MTP | duas, 80% | desligado | Hermes | 456 / 454 | 455.0 | 4 / 5 | 34 / 61 | 165 / 164 |
